@@ -104,11 +104,9 @@
 
 ##56## Medio día. \n Mucho tiempo, una eternidad (exageración). \n Estructura: Verbo + 了 + **	半天 (bàn tiān) \n 我说了半天，但是没有任何效果。- Hablé un buen rato, pero no tuvo ningún efecto.
 
-##57## v. ayudar (forma simple)	帮 (bāng)
+##57## v. ayudar \n Ej: ¿Puedes hacerme un favor? \n Ej: Al encontrarte con un problema legal tan complejo, lo mejor será que contrates a un abogado profesional para que te ayude. \n Ej: Él es una persona muy servicial, a menudo ayuda a los vecinos.	你能帮我一个忙吗？ (Nǐ néng bāng wǒ yí gè máng ma?) \n 遇到这么复杂的法律问题，你最好还是请一位专业的律师来帮忙。(Yùdào zhème fùzá de fǎlǜ wèntí, nǐ zuìhǎo háishi qǐng yī wèi zhuānyè de lǜshī lái bāngmáng) \n 他是一个非常热心的人，经常帮助邻居。(Tā shì yí gè fēicháng rèxīn de rén, jīngcháng bāngzhù línjū)
 
-##58## Ayudar, echar una mano (favor específico).	帮忙 (bāng máng) \n Es un verbo objeto (V-O). No puedes decir "bāngmáng wǒ". Debes decir: 帮我的忙 (bāng wǒ de máng) o simplemente 帮我 (bāng wǒ).
-
-##59## Ayuda, asistir (más general y formal). \n Puede ser sustantivo o verbo.	帮助 (bāng zhù)
+adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los vecinos.	热心 rèxīn \n 他是一个非常热心的人，经常帮助邻居。(Tā shì yí gè fēicháng rèxīn de rén, jīngcháng bāngzhù línjū)
 
 ##60## s. Bolsa	包 (bāo)
 
@@ -394,11 +392,9 @@
 
 ##217## Año Nuevo Chino. \n Matiz: El festival más importante del calendario lunar.	春节 (chūn jié)
 
-##219## Palabra / Término. \n Matiz: La unidad mínima de significado en el idioma.	词 (cí)
-
 ##220## Diccionario. \n Matiz: Libro o recurso que recopila y define palabras.	词典 (cí diǎn)
 
-##221## Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas.	词语 (cí yǔ)
+##221## (2 - simple:armónico) Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas.	词 (cí) / 词语 (cí yǔ)
 
 ##222## Este / Esto. \n Matiz: Versión formal y escrita de "这" (zhè).	此 (cǐ)
 
@@ -473,8 +469,6 @@
 ##264## s. Naturaleza.	大自然 (dà zì rán)
 
 ##266## Es el verbo que usas para "llevar", "traer" o "portar". Se utiliza cuando tú tienes la posesión física de un objeto o cuando guías a una persona, de modo que ese objeto o persona viaja contigo de un lugar a otro como si fueran una misma unidad.	带 (dài) \n 记得带伞 (jìde dài sǎn - recuerda llevar paraguas)
-
-##267## Traer. \n Matiz: Traer algo hacia la posición del hablante.	带来 (dài lái)
 
 ##269## Ponerse / Usar. \n Matiz: Solo para accesorios (gorros, gafas, relojes, anillos). Para ropa se usa 穿 (chuān).	戴 (dài)
 
@@ -679,6 +673,8 @@ s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que
 ##379## La mayoría. \n Matiz: La mayor parte de un grupo de personas o cosas.	多数 (duō shù)
 
 ##380## variado / diverso (como cualidad) \n Matiz: Se usa para describir que algo tiene variedad en su naturaleza o forma. \n Funciona más como adjetivo descriptivo	多样 (duō yàng) \n 这个地方的食物很多样。
+
+s. Punto (significado abstracto) \n Ej: Este texto (lección) tiene algunos puntos que no entiendo, así que leí la primera lección dos veces de principio a fin.	地方 (dì fang) \n 这篇课文有几个不懂的地方，所以我把第一课读了两遍。(Zhè piān kèwén yǒu jǐ gè bù dǒng de dìfang, suǒyǐ wǒ bǎ dì-yī kè dú le liǎng biàn)
 
 ##381## Nublado. \n Matiz: Estado del tiempo con presencia de nubes en el cielo.	多云 (duō yún)
 
@@ -1830,7 +1826,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##984## Etnia / Nacionalidad. \n Matiz: Se refiere a los grupos étnicos (como la etnia Han, Tibetana, etc.).	民族 (mín zú)
 
-##985## Nombre / Clasificador. \n Matiz: Unidad para personas (formal) o posición en un ranking.	名 (míng)
+##985## Nombre / Clasificador para profesiones. \n Matiz: Unidad para personas (formal) o posición en un ranking. \n Ej: Nuestra empresa recibió tres ingenieros nuevos.	名 (míng) \n 我们公司新来了三名工程师。(Wǒmen gōngsī xīn láile sān míng gōngchéngshī.)
 
 ##986## Lista de nombres / Nómina. \n Matiz: Documento que enumera personas inscritas o invitadas.	名单 (míng dān)
 
@@ -1978,7 +1974,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1061## Cerveza.	啤酒 (pí jiǔ)
 
-##1062## Clasificador para artículos, capítulos o escritos.	篇 (piān)
+##1062## Clasificador para artículos, capítulos o escritos. \n Ej: Este texto (lección) tiene algunos puntos que no entiendo, así que leí la primera lección dos veces de principio a fin.	篇 (piān) \n 这篇课文有几个不懂的地方，所以我把第一课读了两遍。(Zhè piān kèwén yǒu jǐ gè bù dǒng de dìfang, suǒyǐ wǒ bǎ dì-yī kè dú le liǎng biàn)
 
 ##1063## Rebanada / Trozo plano. \n Matiz: Objetos delgados y planos (fotos, hojas, pastillas).	片 (piàn)
 
@@ -2790,8 +2786,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1491## Cámara fotográfica.	相机 (xiàng jī)
 
-##1492## Foto / Fotografía (física).	相片 (xiàng piān)
-
 ##1493## Idéntico / Mismo. \n Matiz: Igual en todos los aspectos.	相同 (xiāng tóng)
 
 ##1494## Creer / Confiar. \n Matiz: Tener fe en algo o en la palabra de alguien. \n Funciona como un verbo	相信 (xiāng xìn)
@@ -2969,8 +2963,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1581## Medicina / Medicamento / Fármaco.	药 (yào)
 
 ##1582## Farmacia / Botica.	药店 (yào diàn)
-
-##1583## Pastilla / Comprimido / Tableta.	药片 (yào piàn)
 
 ##1584## Medicina líquida / Jarabe / Solución.	药水 (yào shuǐ)
 
@@ -3197,8 +3189,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1699## Adiós. \n Matiz: Despedida común (lit. "volver a verse"). 	再见 (zài jiàn)
 
 ##1700## Estar en / En. \n Matiz: Indica ubicación física o que una acción está en progreso. 	在 (zài)
-
-##1702## Patrocinar / Ayudar. \n Matiz: Brindar apoyo financiero o material a una causa o evento. 	赞助 (zàn zhù)
 
 ##1703## Sucio. \n Matiz: Que tiene manchas o falta de higiene. 	脏 (zàng)
 
