@@ -394,7 +394,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##220## Diccionario. \n Matiz: Libro o recurso que recopila y define palabras.	词典 (cí diǎn)
 
-##221## (2 - simple:armónico) Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas.	词 (cí) / 词语 (cí yǔ)
+##221## (2 - simple:armónico) Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas. \n Ej: En este artículo hay muchos términos con los que no estoy familiarizado, así que los anoté todos en mi cuaderno.	词 (cí) / 词语 (cí yǔ) \n 这篇文章里有很多我不熟悉的词语，所以我把它们都记在笔记本上了。
 
 ##222## Este / Esto. \n Matiz: Versión formal y escrita de "这" (zhè).	此 (cǐ)
 
@@ -1222,7 +1222,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##665## Estación del año. \n Matiz: Se refiere a las cuatro estaciones climáticas (primavera, verano, etc.).	季节 (jì jié)
 
-##666## Tanto... (como). \n Matiz: Conector formal; a menudo en la estructura "__...又..." (tanto A como B).	既 (jì)
+##666## "Tanto... como...", "a la vez... y..." o "no solo..., sino también...". \n Matiz: En el día a día, 既 rara vez funciona solo como un adverbio suelto. Su función más frecuente en el chino moderno es formar estructuras correlativas para sumar dos cualidades, estados o acciones que ocurren de forma simultánea y se complementan. \n Ej: Él tanto sabe hablar inglés como sabe hablar chino.	既 (jì) \n 他既会说英语，也会说汉语。(Tā jì huì shuō Yīngyǔ, yě huì shuō Hànyǔ)
 
 ##667## Ya que / Puesto que. \n Matiz: Introduce una premisa lógica basada en un hecho ya aceptado.	既然 (jì rán)
 
@@ -1614,7 +1614,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##871## Regalo / Obsequio. \n Matiz: Objeto que se entrega para mostrar afecto o cortesía.	礼物 (lǐ wù)
 
-##872## Cortarse el pelo / Peluquería.	理发 (lǐ fà)
+##872## Cortarse el pelo. \n Ej: Mañana por la tarde voy a cortarme el pelo, lo tengo demasiado largo. \n Ej: Peluquería.	理发 (lǐ fà) \n 我明天下午要去理发,头发太长了。Wǒ míngtiān xiàwǔ yào qù lǐfà, tóufa tài cháng le. \n 理发店 (lǐ fà diàn)
 
 ##873## Comprender. \n Matiz: Entendimiento racional, empático o de conceptos profundos.	理解 (lǐ jiě) \n 我理解你的意思。- Entiendo lo que quieres decir.
 
