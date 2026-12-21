@@ -39,153 +39,19 @@
             padding: 20px;
         }
 
-        header { margin-bottom: 16px; text-align: center; }
+        header { margin-bottom: 20px; text-align: center; }
         h1 { color: var(--primary-color); font-size: 2.2rem; margin-bottom: 5px; }
         .subtitle { color: #7F8C8D; font-size: 0.9rem; }
 
         .main-container { width: 100%; max-width: 800px; display: flex; flex-direction: column; align-items: center; }
 
-        /* BARRA DE SELECCIÓN DE MAZO */
-        .deck-bar {
-            width: 100%;
-            background: var(--card-bg);
-            border-radius: var(--border-radius);
-            padding: 14px 16px;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 10px var(--shadow-color);
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 10px;
-        }
-        .deck-bar-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex: 1 1 240px;
-            min-width: 0;
-        }
-        .deck-bar label {
-            font-size: 0.85rem;
-            font-weight: 700;
-            color: #5D6D7E;
-            white-space: nowrap;
-        }
-        .deck-select {
-            flex: 1;
-            min-width: 160px;
-            padding: 9px 12px;
-            border-radius: 8px;
-            border: 2px solid #D5DBDB;
-            background: #F8F9FA;
-            color: var(--text-color);
-            font-family: var(--font-family);
-            font-size: 0.92rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: border-color 0.2s;
-        }
-        .deck-select:focus { outline: none; border-color: var(--secondary-color); }
-        .subdeck-group {
-            display: none;
-            align-items: center;
-            gap: 8px;
-            flex: 1 1 200px;
-            min-width: 0;
-        }
-        .subdeck-group.visible { display: flex; }
-        .btn-upload {
-            background-color: #8E44AD;
-            white-space: nowrap;
-            padding: 9px 14px;
-            font-size: 0.88rem;
-        }
-        .btn-upload:hover { background-color: #732D91; }
-        .deck-meta-row {
-            width: 100%;
-            display: none;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 8px;
-            padding-top: 8px;
-            border-top: 1px solid #EDF0F2;
-            font-size: 0.82rem;
-            color: #7F8C8D;
-        }
-        .deck-meta-row.visible { display: flex; }
-        .deck-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            background: #EEF5FC;
-            color: #2471A3;
-            padding: 3px 10px;
-            border-radius: 999px;
-            font-weight: 600;
-        }
-
-        /* OVERLAY GLOBAL DE DRAG & DROP */
-        .global-drop-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(44, 62, 80, 0.82);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 9999;
-            padding: 20px;
-            pointer-events: none;
-        }
-        .global-drop-overlay.active { display: flex; }
-        .global-drop-box {
-            border: 3px dashed #FFFFFF;
-            border-radius: 18px;
-            padding: 48px 36px;
-            text-align: center;
-            color: #FFFFFF;
-            max-width: 480px;
-            background: rgba(255, 255, 255, 0.08);
-        }
-        .global-drop-box h2 { font-size: 1.6rem; margin-bottom: 10px; }
-        .global-drop-box p { font-size: 1rem; opacity: 0.9; }
-
-        /* ESTADO DE CARGA */
+        /* ESTADO DE CARGA (fetch automático de anki.txt) */
         .loading-zone {
             width: 100%; background: var(--card-bg); border-radius: var(--border-radius);
-            padding: 36px 24px; text-align: center; margin-bottom: 20px;
+            padding: 40px 20px; text-align: center; margin-bottom: 20px;
             box-shadow: 0 4px 10px var(--shadow-color);
         }
-        .loading-zone p { color: #5D6D7E; font-size: 1.02rem; margin-bottom: 12px; }
-        .load-progress-wrap {
-            width: 100%;
-            max-width: 420px;
-            margin: 12px auto 0;
-            display: none;
-        }
-        .load-progress-bg {
-            width: 100%;
-            height: 10px;
-            background: #E5E8E8;
-            border-radius: 999px;
-            overflow: hidden;
-        }
-        .load-progress-fill {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, var(--secondary-color), var(--color-mastered));
-            transition: width 0.2s ease;
-        }
-        .load-progress-text {
-            margin-top: 8px;
-            font-size: 0.85rem;
-            color: #7F8C8D;
-        }
-        .loading-actions {
-            margin-top: 16px;
-            display: none;
-            justify-content: center;
-        }
+        .loading-zone p { color: #7F8C8D; font-size: 1.05rem; }
 
         /* ZONA DE CARGA MANUAL (respaldo si falla el fetch) */
         .file-upload-zone {
@@ -254,10 +120,6 @@
         .btn-success:hover { background-color: #27AE60; }
         .btn-info { background-color: var(--color-new); }
         .btn-info:hover { background-color: #2980B9; }
-        .btn-muted { background-color: #7F8C8D; }
-        .btn-muted:hover { background-color: #626F70; }
-        .btn-auto-audio-on { background-color: #16A085; }
-        .btn-auto-audio-on:hover { background-color: #138D75; }
         button:disabled { background-color: #BDC3C7; cursor: not-allowed; box-shadow: none; transform: none; }
         button svg { width: 18px; height: 18px; fill: white; }
 
@@ -288,73 +150,14 @@
             display: flex; flex-direction: column; justify-content: center; align-items: center;
             padding: 40px; border-radius: var(--border-radius); font-size: 22px; text-align: center;
             word-break: break-word;
-            overflow: hidden;
         }
         .front-face { background: var(--card-bg); color: var(--text-color); }
         .back-face { background: #2C3E50; color: #ECF0F1; transform: rotateY(180deg); }
         .back-face strong { color: var(--accent-color); font-size: 1.2em; }
 
-        /* Estilo adaptado cuando se renderizan tarjetas HTML de Anki (.apkg) */
-        .flashcard.anki-mode .card-face {
-            padding: 0;
-            justify-content: space-between;
-            background: #1E1E2E;
-            color: #ECF0F1;
-        }
-        .anki-shadow-host {
-            width: 100%;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: stretch;
-        }
-        .flashcard.anki-mode .hint-flip {
-            margin: 0;
-            padding: 10px 16px;
-            width: 100%;
-            background: rgba(0, 0, 0, 0.25);
-            color: #BDC3C7;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-        }
-        .flashcard.anki-mode .back-footer-controls {
-            width: 100%;
-            padding: 10px 16px;
-            background: rgba(0, 0, 0, 0.25);
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 12px;
-        }
-        .flashcard.anki-mode .btn-audio {
-            margin-top: 0;
-            padding: 8px 14px;
-            border-radius: 999px;
-            font-size: 0.85rem;
-        }
-        .back-footer-controls {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .card-deck-tag {
-            display: none;
-            width: 100%;
-            padding: 7px 14px;
-            font-size: 0.78rem;
-            font-weight: 600;
-            color: #B0BEC5;
-            background: rgba(0, 0, 0, 0.28);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            text-align: left;
-            letter-spacing: 0.2px;
-        }
-        .flashcard.anki-mode .card-deck-tag.visible { display: block; }
-
-        .btn-audio { background-color: rgba(255, 255, 255, 0.12); border-radius: 50%; padding: 12px; margin-top: 20px; box-shadow: none; }
-        .btn-audio:hover { background-color: rgba(255, 255, 255, 0.28); }
-        .btn-audio svg { width: 24px; height: 24px; margin: 0; }
+        .btn-audio { background-color: rgba(255, 255, 255, 0.1); border-radius: 50%; padding: 12px; margin-top: 20px; box-shadow: none; }
+        .btn-audio:hover { background-color: rgba(255, 255, 255, 0.3); }
+        .btn-audio svg { width: 26px; height: 26px; margin: 0; }
 
         .hint-flip { font-size: 14px; color: #95A5A6; margin-top: 25px; display: flex; align-items: center; gap: 5px; justify-content: center;}
         .hint-flip-dark { color: #BDC3C7; }
@@ -390,100 +193,53 @@
         textarea { width: 100%; height: 400px; padding: 15px; font-family: 'Courier New', Courier, monospace; font-size: 14px; border: 2px solid #BDC3C7; border-radius: 8px; resize: vertical; box-sizing: border-box; background: #F9F9F9; }
         textarea:focus { outline: none; border-color: var(--secondary-color); }
         .editor-actions { display: flex; justify-content: flex-end; gap: 10px; }
-
-        @media (max-width: 600px) {
-            body { padding: 12px; }
-            h1 { font-size: 1.75rem; }
-            .card-face { padding: 24px 18px; font-size: 19px; }
-            .stats-bar { font-size: 0.85rem; padding: 10px 12px; }
-            .rate-controls { flex-direction: column; }
-        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1 id="page-title">🇨🇳 Flashcards Chino</h1>
-        <p class="subtitle" id="page-subtitle">Aprendizaje Inteligente con Repetición Espaciada</p>
+        <h1>🇨🇳 Flashcards Chino</h1>
+        <p class="subtitle">Aprendizaje Inteligente con Repetición Espaciada</p>
     </header>
 
     <div class="main-container">
 
-        <!-- BARRA DE SELECCIÓN DE MAZO (anki.txt, carpeta ankis/, y subida propia) -->
-        <div class="deck-bar" id="deck-bar">
-            <div class="deck-bar-group">
-                <label for="deck-select">📂 Mazo:</label>
-                <select id="deck-select" class="deck-select" aria-label="Seleccionar mazo de estudio">
-                    <optgroup label="Por defecto">
-                        <option value="default:anki.txt">🇨🇳 anki.txt (Por defecto)</option>
-                    </optgroup>
-                    <optgroup label="Carpeta ankis/ (.apkg)" id="optgroup-ankis">
-                        <option value="" disabled>Buscando mazos en ankis/...</option>
-                    </optgroup>
-                    <optgroup label="Subidos en esta sesión" id="optgroup-uploaded" style="display:none;"></optgroup>
-                </select>
-            </div>
-
-            <div class="subdeck-group" id="subdeck-group">
-                <label for="subdeck-select">📑 Lección:</label>
-                <select id="subdeck-select" class="deck-select" aria-label="Filtrar por submazo"></select>
-            </div>
-
-            <button type="button" class="btn-upload" id="btn-upload-deck" onclick="document.getElementById('deckUploadInput').click()">
-                📤 Subir .apkg / .txt
-            </button>
-            <input type="file" id="deckUploadInput" accept=".apkg,.txt" style="display:none;">
-
-            <div class="deck-meta-row" id="deck-meta-row">
-                <span class="deck-badge" id="deck-badge">📄 anki.txt</span>
-                <span id="deck-card-count">0 tarjetas</span>
-            </div>
-        </div>
-
-        <!-- ESTADO DE CARGA -->
+        <!-- ESTADO DE CARGA AUTOMÁTICA -->
         <div class="loading-zone" id="loading-zone">
-            <p id="loading-text">⏳ Cargando <code>anki.txt</code> del repositorio...</p>
-            <div class="load-progress-wrap" id="load-progress-wrap">
-                <div class="load-progress-bg">
-                    <div class="load-progress-fill" id="load-progress-fill"></div>
-                </div>
-                <div class="load-progress-text" id="load-progress-text"></div>
-            </div>
-            <div class="loading-actions" id="loading-actions">
-                <button type="button" class="btn-muted" onclick="cancelActiveLoad()">✖ Cancelar</button>
-            </div>
+            <p>⏳ Cargando <code>anki.txt</code> del repositorio...</p>
         </div>
 
-        <!-- ZONA DE CARGA MANUAL (respaldo si falla el fetch automático) -->
+        <!-- ZONA DE CARGA MANUAL (solo se muestra si falla el fetch automático) -->
         <div class="file-upload-zone" id="drop-zone" style="display:none;" onclick="document.getElementById('fileInput').click()">
             <div class="load-error" id="load-error"></div>
             <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
-            <p>Arrastra tu archivo (.apkg o .txt) de Anki aquí</p>
+            <p>Arrastra tu archivo (.txt) de Anki aquí</p>
             <p>o haz clic para buscarlo</p>
 
             <div class="format-help">
-                <strong>💡 Formatos compatibles:</strong><br><br>
-                • <strong>Paquetes Anki (<code>.apkg</code>)</strong>: compatibles con Anki 2.0, 2.1 y 23.10+ (incluye audio, imágenes, submazos y estilos).<br>
-                • <strong>Texto plano (<code>.txt</code>)</strong>: dos columnas separadas por <code>[Tab]</code> y una línea en blanco entre tarjetas.<br>
+                <strong>💡 Formato requerido del archivo:</strong><br><br>
+                1. El archivo debe ser de texto plano (<code>.txt</code>).<br>
+                2. Cada tarjeta debe tener dos columnas separadas por una <strong>tabulación</strong>:<br>
+                &nbsp;&nbsp;&nbsp;Cara frontal <code>[Tab]</code> Cara posterior<br>
+                3. Deja una <strong>línea en blanco</strong> entre cada tarjeta.<br>
 
                 <div class="example">
-                    <em>Ejemplo (.txt):</em><br>
+                    <em>Ejemplo:</em><br>
                     Hola <code>[Tabulador]</code> 你好 (nǐ hǎo)<br>
                     <br>
                     Adiós <code>[Tabulador]</code> 再见 (zàijiàn)
                 </div>
             </div>
 
-            <input type="file" id="fileInput" accept=".txt,.apkg">
+            <input type="file" id="fileInput" accept=".txt">
         </div>
 
         <!-- PANELES DE MODO -->
         <div class="controls-panel" id="controls-panel">
             <button class="btn-secondary" onclick="showMode('practice')">📚 Práctica</button>
-            <button class="btn-secondary" id="btn-edit-mode" onclick="showMode('edit')">✏️ Edición</button>
+            <button class="btn-secondary" onclick="showMode('edit')">✏️ Edición</button>
             <button class="btn-success" onclick="reviewMastered()">🌟 Repasar Dominadas</button>
             <button class="btn-info" onclick="reviewNotMastered()">📉 Repasar No Dominadas</button>
-            <button class="btn-muted" id="btn-auto-audio" onclick="toggleAutoAudio()" style="display:none;" title="Reproducir audio automáticamente al mostrar o voltear tarjetas">🔇 Auto-audio: OFF</button>
             <button class="btn-accent" onclick="promptRestart()">🔄 Reiniciar Todo</button>
         </div>
 
@@ -503,30 +259,24 @@
         <div id="practice-mode">
 
             <div class="card-perspective-container" id="card-area">
-                <div class="flashcard" id="flashcard" onclick="flipCard(event)">
+                <div class="flashcard" id="flashcard" onclick="flipCard()">
 
-                    <!-- Frente -->
+                    <!-- Frente (Español) -->
                     <div class="card-face front-face">
-                        <div class="card-deck-tag" id="card-deck-tag-front"></div>
                         <div id="card-content-front">Cargando...</div>
-                        <div id="anki-front-host" class="anki-shadow-host" style="display:none;"></div>
                         <span class="hint-flip" id="hint-front">
                             <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
                             Clic o [Espacio] para voltear
                         </span>
                     </div>
 
-                    <!-- Reverso -->
+                    <!-- Reverso (Chino) -->
                     <div class="card-face back-face">
-                        <div class="card-deck-tag" id="card-deck-tag-back"></div>
                         <div id="card-content-back">Cargando...</div>
-                        <div id="anki-back-host" class="anki-shadow-host" style="display:none;"></div>
 
-                        <div class="back-footer-controls">
-                            <button class="btn-audio" id="btn-play-audio" onclick="playAudio(event)" title="Escuchar pronunciación [A]">
-                                <svg viewBox="0 0 24 24" fill="white"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
-                            </button>
-                        </div>
+                        <button class="btn-audio" onclick="playAudio(event)" title="Escuchar pronunciación">
+                            <svg viewBox="0 0 24 24" fill="white"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -569,62 +319,19 @@
 
     </div>
 
-    <!-- OVERLAY GLOBAL DE ARRASTRAR Y SOLTAR -->
-    <div class="global-drop-overlay" id="global-drop-overlay">
-        <div class="global-drop-box">
-            <h2>📦 Suelta tu mazo aquí</h2>
-            <p>Se aceptan archivos <strong>.apkg</strong> (Anki) y <strong>.txt</strong></p>
-        </div>
-    </div>
-
-    <script src="apkg-loader.js"></script>
     <script>
         // --- ESTADO DE LA APLICACIÓN ---
-        let allDeckCards = [];     // Todas las tarjetas del mazo activo (antes de filtrar por submazo)
-        let cards = [];            // Tarjetas actualmente activas en práctica
+        let cards = [];
         let activeQueue = [];
         let isCardFlipped = false;
         let rawFileContent = "";
 
-        let activeSourceKey = 'default:anki.txt';
-        let activeSourceType = 'txt'; // 'txt' | 'apkg'
-        let activeApkg = null;        // Objeto devuelto por AnkiApkgLoader.parseApkg()
-        let activeFetchController = null;
-        let currentAudioEl = null;
-        let autoPlayAudio = false;
-        let cardRenderToken = 0;
-
-        // Registro de mazos de la carpeta ankis/ y subidos en sesión
-        const repoApkgDecks = new Map();     // filename -> { file, name }
-        const uploadedDecks = new Map();     // uploadId -> { id, name, ext, file }
-        let uploadSeq = 1;
-
         // DOM Elements
-        const pageTitle = document.getElementById('page-title');
-        const pageSubtitle = document.getElementById('page-subtitle');
-        const deckSelect = document.getElementById('deck-select');
-        const optgroupAnkis = document.getElementById('optgroup-ankis');
-        const optgroupUploaded = document.getElementById('optgroup-uploaded');
-        const subdeckGroup = document.getElementById('subdeck-group');
-        const subdeckSelect = document.getElementById('subdeck-select');
-        const deckUploadInput = document.getElementById('deckUploadInput');
-        const deckMetaRow = document.getElementById('deck-meta-row');
-        const deckBadge = document.getElementById('deck-badge');
-        const deckCardCount = document.getElementById('deck-card-count');
-
         const fileInput = document.getElementById('fileInput');
         const dropZone = document.getElementById('drop-zone');
         const loadingZone = document.getElementById('loading-zone');
-        const loadingText = document.getElementById('loading-text');
-        const loadProgressWrap = document.getElementById('load-progress-wrap');
-        const loadProgressFill = document.getElementById('load-progress-fill');
-        const loadProgressText = document.getElementById('load-progress-text');
-        const loadingActions = document.getElementById('loading-actions');
         const loadError = document.getElementById('load-error');
-
         const controlsPanel = document.getElementById('controls-panel');
-        const btnEditMode = document.getElementById('btn-edit-mode');
-        const btnAutoAudio = document.getElementById('btn-auto-audio');
         const statsContainer = document.getElementById('stats-container');
         const practiceMode = document.getElementById('practice-mode');
         const editMode = document.getElementById('edit-mode');
@@ -634,270 +341,25 @@
         const flashcardElement = document.getElementById('flashcard');
         const cardContentFront = document.getElementById('card-content-front');
         const cardContentBack = document.getElementById('card-content-back');
-        const ankiFrontHost = document.getElementById('anki-front-host');
-        const ankiBackHost = document.getElementById('anki-back-host');
-        const cardDeckTagFront = document.getElementById('card-deck-tag-front');
-        const cardDeckTagBack = document.getElementById('card-deck-tag-back');
         const rateControls = document.getElementById('rate-controls');
         const hintFront = document.getElementById('hint-front');
         const editor = document.getElementById('editor');
-        const globalDropOverlay = document.getElementById('global-drop-overlay');
 
-        // Shadow roots para aislar los estilos de los mazos .apkg
-        const ankiFrontShadow = ankiFrontHost.attachShadow({ mode: 'open' });
-        const ankiBackShadow = ankiBackHost.attachShadow({ mode: 'open' });
-
+        // --- CARGA AUTOMÁTICA DESDE EL REPO (anki.txt) ---
         const DECK_FILENAME = 'anki.txt';
-        const ANKIS_DIR = 'ankis';
-        const GITHUB_ANKIS_API = 'https://api.github.com/repos/chokecoDev/anki/contents/ankis';
-
-        // --- UTILIDADES ---
-
-        function prettifyDeckName(filename) {
-            return String(filename || '')
-                .replace(/\.apkg$/i, '')
-                .replace(/\.txt$/i, '')
-                .replace(/[_-]+/g, ' ')
-                .trim();
-        }
-
-        function getDeckEmoji(name) {
-            const lower = String(name || '').toLowerCase();
-            if (lower.includes('japan') || lower.includes('jp') || lower.includes('jlpt') || lower.includes('n5') || lower.includes('n4') || lower.includes('n3')) return '🇯🇵';
-            if (lower.includes('korea') || lower.includes('topik') || lower.includes('kr') || lower.includes('hangul')) return '🇰🇷';
-            if (lower.includes('chin') || lower.includes('hsk') || lower.includes('anki.txt')) return '🇨🇳';
-            if (lower.includes('english') || lower.includes('ingl')) return '🇬🇧';
-            if (lower.includes('french') || lower.includes('franc')) return '🇫🇷';
-            if (lower.includes('german') || lower.includes('alem')) return '🇩🇪';
-            return '📦';
-        }
-
-        function formatBytes(bytes) {
-            if (!bytes || bytes <= 0) return '0 B';
-            const units = ['B', 'KB', 'MB', 'GB'];
-            let i = 0;
-            let val = bytes;
-            while (val >= 1024 && i < units.length - 1) {
-                val /= 1024;
-                i++;
-            }
-            return `${val.toFixed(i >= 2 ? 1 : 0)} ${units[i]}`;
-        }
-
-        function stopAllAudio() {
-            if (currentAudioEl) {
-                try {
-                    currentAudioEl.pause();
-                    currentAudioEl.currentTime = 0;
-                } catch (_) {}
-                currentAudioEl = null;
-            }
-            if ('speechSynthesis' in window) {
-                try { window.speechSynthesis.cancel(); } catch (_) {}
-            }
-        }
-
-        function disposeActiveApkg() {
-            stopAllAudio();
-            if (activeApkg && typeof activeApkg.dispose === 'function') {
-                activeApkg.dispose();
-            }
-            activeApkg = null;
-        }
-
-        function showLoading(message, progressPct, progressDetail, cancellable = false) {
-            loadingText.innerHTML = message;
-            loadingZone.style.display = 'block';
-            dropZone.style.display = 'none';
-            practiceMode.style.display = 'none';
-            editMode.style.display = 'none';
-            summaryScreen.style.display = 'none';
-            controlsPanel.style.display = 'none';
-            statsContainer.style.display = 'none';
-
-            if (typeof progressPct === 'number' || progressDetail) {
-                loadProgressWrap.style.display = 'block';
-                loadProgressFill.style.width = `${Math.max(0, Math.min(100, progressPct || 0))}%`;
-                loadProgressText.textContent = progressDetail || '';
-            } else {
-                loadProgressWrap.style.display = 'none';
-            }
-            loadingActions.style.display = cancellable ? 'flex' : 'none';
-        }
-
-        function hideLoading() {
-            loadingZone.style.display = 'none';
-            loadProgressWrap.style.display = 'none';
-            loadingActions.style.display = 'none';
-        }
-
-        function updateHeaderForDeck(title, subtitle, badgeText, totalCount) {
-            pageTitle.textContent = title;
-            pageSubtitle.textContent = subtitle;
-            document.title = `${title} - Leitner Flashcards`;
-            deckBadge.textContent = badgeText;
-            deckCardCount.textContent = `${totalCount} ${totalCount === 1 ? 'tarjeta' : 'tarjetas'}`;
-            deckMetaRow.classList.add('visible');
-        }
-
-        function cancelActiveLoad() {
-            if (activeFetchController) {
-                activeFetchController.abort();
-                activeFetchController = null;
-            }
-            hideLoading();
-            // Volver al mazo por defecto o mostrar práctica actual si ya había tarjetas
-            if (cards.length > 0) {
-                deckSelect.value = activeSourceKey;
-                controlsPanel.style.display = 'flex';
-                statsContainer.style.display = 'flex';
-                showMode('practice');
-            } else {
-                deckSelect.value = 'default:anki.txt';
-                loadDeckFromRepo();
-            }
-        }
-
-        // --- DESCUBRIMIENTO DE ARCHIVOS .apkg EN LA CARPETA ankis/ ---
-
-        function renderAnkisOptgroup() {
-            optgroupAnkis.innerHTML = '';
-            const sorted = Array.from(repoApkgDecks.values()).sort((a, b) =>
-                a.name.localeCompare(b.name, undefined, { numeric: true })
-            );
-            if (sorted.length === 0) {
-                const opt = document.createElement('option');
-                opt.value = '';
-                opt.disabled = true;
-                opt.textContent = 'No se encontraron archivos .apkg en ankis/';
-                optgroupAnkis.appendChild(opt);
-                return;
-            }
-            for (const item of sorted) {
-                const opt = document.createElement('option');
-                opt.value = `ankis:${item.file}`;
-                opt.textContent = `${getDeckEmoji(item.name)} ${item.name} (.apkg)`;
-                optgroupAnkis.appendChild(opt);
-            }
-            // Mantener selección actual si corresponde
-            if (activeSourceKey && deckSelect.querySelector(`option[value="${CSS.escape(activeSourceKey)}"]`)) {
-                deckSelect.value = activeSourceKey;
-            }
-        }
-
-        async function fileExistsInAnkis(filename) {
-            try {
-                const encoded = filename.split('/').map(encodeURIComponent).join('/');
-                const res = await fetch(`${ANKIS_DIR}/${encoded}`, { method: 'HEAD', cache: 'no-store' });
-                return res.ok;
-            } catch (_) {
-                return false;
-            }
-        }
-
-        async function discoverAnkisFolder() {
-            // 1. Leer ankis/index.json y verificar con HEAD que cada .apkg exista en el servidor actual
-            //    (útil porque *.apkg está en .gitignore y puede existir en local pero no en GitHub Pages)
-            try {
-                const res = await fetch(`${ANKIS_DIR}/index.json?v=${Date.now()}`, { cache: 'no-store' });
-                if (res.ok) {
-                    const list = await res.json();
-                    if (Array.isArray(list)) {
-                        const candidates = [];
-                        for (const entry of list) {
-                            const file = typeof entry === 'string' ? entry : (entry && entry.file);
-                            if (file && /\.apkg$/i.test(file)) {
-                                const name = (typeof entry === 'object' && entry.name) ? entry.name : prettifyDeckName(file);
-                                candidates.push({ file, name });
-                            }
-                        }
-                        const checks = await Promise.all(
-                            candidates.map(async (c) => ({ ...c, ok: await fileExistsInAnkis(c.file) }))
-                        );
-                        for (const c of checks) {
-                            if (c.ok) repoApkgDecks.set(c.file, { file: c.file, name: c.name });
-                        }
-                    }
-                }
-            } catch (_) {}
-
-            // 2. Intentar listado HTML local (funciona con python -m http.server, nginx autoindex, etc.)
-            try {
-                const res = await fetch(`${ANKIS_DIR}/`, { cache: 'no-store' });
-                if (res.ok) {
-                    const ct = (res.headers.get('content-type') || '').toLowerCase();
-                    if (ct.includes('text/html')) {
-                        const html = await res.text();
-                        const hrefRegex = /href=["']([^"']+\.apkg)["']/gi;
-                        let m;
-                        while ((m = hrefRegex.exec(html)) !== null) {
-                            const rawHref = m[1];
-                            const file = decodeURIComponent(rawHref.split('/').pop().split('?')[0]);
-                            if (file && !repoApkgDecks.has(file)) {
-                                repoApkgDecks.set(file, { file, name: prettifyDeckName(file) });
-                            }
-                        }
-                    }
-                }
-            } catch (_) {}
-
-            renderAnkisOptgroup();
-
-            // 3. Mejora opcional en segundo plano vía GitHub Contents API (detecta nuevos .apkg sin editar index.json)
-            const host = window.location.hostname;
-            const isHostedWeb = host && host !== 'localhost' && host !== '127.0.0.1';
-            if (isHostedWeb || repoApkgDecks.size === 0) {
-                try {
-                    const ctrl = new AbortController();
-                    const timer = setTimeout(() => ctrl.abort(), 4000);
-                    const res = await fetch(GITHUB_ANKIS_API, {
-                        headers: { Accept: 'application/vnd.github+json' },
-                        signal: ctrl.signal
-                    });
-                    clearTimeout(timer);
-                    if (res.ok) {
-                        const items = await res.json();
-                        let added = false;
-                        if (Array.isArray(items)) {
-                            for (const item of items) {
-                                if (item && item.type === 'file' && /\.apkg$/i.test(item.name)) {
-                                    if (!repoApkgDecks.has(item.name)) {
-                                        repoApkgDecks.set(item.name, {
-                                            file: item.name,
-                                            name: prettifyDeckName(item.name)
-                                        });
-                                        added = true;
-                                    }
-                                }
-                            }
-                        }
-                        if (added) renderAnkisOptgroup();
-                    }
-                } catch (_) {}
-            }
-        }
-
-        // --- CARGA POR DEFECTO DESDE EL REPO (anki.txt) ---
 
         async function loadDeckFromRepo() {
-            if (activeFetchController) {
-                activeFetchController.abort();
-                activeFetchController = null;
-            }
-            showLoading('⏳ Cargando <code>anki.txt</code> del repositorio...', null, null, false);
-
             try {
+                // Se agrega un parámetro para evitar caché agresivo del navegador/CDN
                 const controller = new AbortController();
-                activeFetchController = controller;
-                const timeoutId = setTimeout(() => controller.abort(), 8000);
-
-                const response = await fetch(`${DECK_FILENAME}?v=${Date.now()}`, {
+                const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 segundos de timeout
+                
+                const response = await fetch(`${DECK_FILENAME}?v=${Date.now()}`, { 
                     cache: 'no-store',
                     signal: controller.signal
                 });
                 clearTimeout(timeoutId);
-                activeFetchController = null;
-
+                
                 if (!response.ok) {
                     throw new Error(`HTTP ${response.status}`);
                 }
@@ -905,48 +367,26 @@
                 if (!text.trim()) {
                     throw new Error('El archivo anki.txt está vacío');
                 }
-                activateTxtDeck(text, {
-                    sourceKey: 'default:anki.txt',
-                    title: '🇨🇳 Flashcards Chino',
-                    subtitle: 'Aprendizaje Inteligente con Repetición Espaciada',
-                    badge: '📄 anki.txt (Por defecto)'
-                });
+                rawFileContent = text;
+                editor.value = rawFileContent;
+                loadingZone.style.display = 'none';
+                dropZone.style.display = 'none';
+                controlsPanel.style.display = 'flex';
+                statsContainer.style.display = 'flex';
+                parseAndStart(rawFileContent);
+                showMode('practice');
             } catch (err) {
-                if (err.name === 'AbortError') return;
                 console.warn('No se pudo cargar anki.txt automáticamente:', err);
                 showManualUpload(
                     `No se pudo cargar "${DECK_FILENAME}" automáticamente (${err.message}). ` +
-                    `Verifica que el archivo exista junto a este index.html, elige un mazo de la carpeta ankis/, ` +
-                    `o sube tu archivo .apkg o .txt manualmente abajo.`
+                    `Verifica que el archivo exista en la raíz del repositorio junto a este index.html, ` +
+                    `o sube tu mazo manualmente abajo.`
                 );
             }
         }
 
-        function activateTxtDeck(text, meta) {
-            disposeActiveApkg();
-            activeSourceType = 'txt';
-            activeSourceKey = meta.sourceKey;
-            deckSelect.value = activeSourceKey;
-            rawFileContent = text;
-            editor.value = rawFileContent;
-
-            subdeckGroup.classList.remove('visible');
-            subdeckSelect.innerHTML = '';
-            btnEditMode.style.display = 'flex';
-            btnAutoAudio.style.display = 'none';
-
-            hideLoading();
-            dropZone.style.display = 'none';
-            controlsPanel.style.display = 'flex';
-            statsContainer.style.display = 'flex';
-
-            parseTxtAndStart(rawFileContent);
-            updateHeaderForDeck(meta.title, meta.subtitle, meta.badge, cards.length);
-            showMode('practice');
-        }
-
         function showManualUpload(message) {
-            hideLoading();
+            loadingZone.style.display = 'none';
             dropZone.style.display = 'block';
             if (message) {
                 loadError.textContent = message;
@@ -954,306 +394,36 @@
             }
         }
 
-        // --- CARGA DE ARCHIVOS .apkg (desde carpeta ankis/ o subidos) ---
+        window.addEventListener('DOMContentLoaded', loadDeckFromRepo);
 
-        async function fetchArrayBufferWithProgress(url, label, controller) {
-            const response = await fetch(url, { signal: controller.signal });
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status} al descargar ${label}`);
-            }
+        // --- CARGA MANUAL (respaldo: drag & drop / selector de archivo) ---
 
-            const contentLengthHeader = response.headers.get('content-length');
-            const total = contentLengthHeader ? parseInt(contentLengthHeader, 10) : 0;
-
-            if (!response.body || !response.body.getReader) {
-                return await response.arrayBuffer();
-            }
-
-            const reader = response.body.getReader();
-            const chunks = [];
-            let received = 0;
-
-            while (true) {
-                const { done, value } = await reader.read();
-                if (done) break;
-                chunks.push(value);
-                received += value.byteLength;
-                if (total > 0) {
-                    const pct = Math.round((received / total) * 100);
-                    showLoading(
-                        `⬇️ Descargando <strong>${label}</strong>...`,
-                        pct,
-                        `${formatBytes(received)} / ${formatBytes(total)} (${pct}%)`,
-                        true
-                    );
-                } else {
-                    showLoading(
-                        `⬇️ Descargando <strong>${label}</strong>...`,
-                        50,
-                        `${formatBytes(received)} descargados`,
-                        true
-                    );
-                }
-            }
-
-            const merged = new Uint8Array(received);
-            let offset = 0;
-            for (const chunk of chunks) {
-                merged.set(chunk, offset);
-                offset += chunk.byteLength;
-            }
-            return merged.buffer;
-        }
-
-        async function loadRepoApkg(filename) {
-            if (activeFetchController) {
-                activeFetchController.abort();
-                activeFetchController = null;
-            }
-            const info = repoApkgDecks.get(filename) || { file: filename, name: prettifyDeckName(filename) };
-            const controller = new AbortController();
-            activeFetchController = controller;
-
-            showLoading(`⬇️ Conectando con <code>${ANKIS_DIR}/${filename}</code>...`, 0, 'Iniciando descarga...', true);
-
-            try {
-                const encoded = filename.split('/').map(encodeURIComponent).join('/');
-                const buffer = await fetchArrayBufferWithProgress(`${ANKIS_DIR}/${encoded}`, info.name, controller);
-                activeFetchController = null;
-
-                await parseAndActivateApkg(buffer, {
-                    sourceKey: `ankis:${filename}`,
-                    name: info.name,
-                    badge: `📦 ankis/${filename}`
-                });
-            } catch (err) {
-                activeFetchController = null;
-                if (err.name === 'AbortError') return;
-                console.error('Error cargando .apkg:', err);
-                alert(`No se pudo cargar "${filename}": ${err.message}`);
-                cancelActiveLoad();
-            }
-        }
-
-        async function loadLocalApkgFile(file, uploadId) {
-            if (activeFetchController) {
-                activeFetchController.abort();
-                activeFetchController = null;
-            }
-            const cleanName = prettifyDeckName(file.name);
-            showLoading(`📦 Leyendo <strong>${file.name}</strong> (${formatBytes(file.size)})...`, 30, 'Preparando archivo local...', true);
-
-            try {
-                await parseAndActivateApkg(file, {
-                    sourceKey: `upload:${uploadId}`,
-                    name: cleanName,
-                    badge: `📤 ${file.name}`
-                });
-            } catch (err) {
-                console.error('Error procesando .apkg local:', err);
-                alert(`Error al abrir "${file.name}": ${err.message}`);
-                cancelActiveLoad();
-            }
-        }
-
-        async function parseAndActivateApkg(sourceData, meta) {
-            const parsed = await window.AnkiApkgLoader.parseApkg(sourceData, {
-                name: meta.name,
-                onProgress: (msg) => {
-                    showLoading(`📦 ${msg}`, 85, meta.name, false);
-                }
-            });
-
-            disposeActiveApkg();
-            activeApkg = parsed;
-            activeSourceType = 'apkg';
-            activeSourceKey = meta.sourceKey;
-            deckSelect.value = activeSourceKey;
-            allDeckCards = parsed.cards;
-
-            // Configurar selector de submazos si hay más de 1
-            if (parsed.subdecks && parsed.subdecks.length > 1) {
-                subdeckSelect.innerHTML = '';
-                const allOpt = document.createElement('option');
-                allOpt.value = '__ALL__';
-                allOpt.textContent = `Todos (${parsed.cards.length})`;
-                subdeckSelect.appendChild(allOpt);
-
-                for (const sd of parsed.subdecks) {
-                    const opt = document.createElement('option');
-                    opt.value = sd.name;
-                    opt.textContent = `${sd.name} (${sd.count})`;
-                    subdeckSelect.appendChild(opt);
-                }
-                subdeckGroup.classList.add('visible');
-            } else {
-                subdeckGroup.classList.remove('visible');
-                subdeckSelect.innerHTML = '';
-            }
-
-            btnEditMode.style.display = 'none';
-            btnAutoAudio.style.display = 'flex';
-            hideLoading();
-            dropZone.style.display = 'none';
-            controlsPanel.style.display = 'flex';
-            statsContainer.style.display = 'flex';
-
-            startApkgPractice('__ALL__', meta);
-        }
-
-        function startApkgPractice(subdeckFilter, metaOverride) {
-            stopAllAudio();
-            const filtered = (!subdeckFilter || subdeckFilter === '__ALL__')
-                ? allDeckCards
-                : allDeckCards.filter(c => c.deckName === subdeckFilter);
-
-            cards = filtered.map((c, idx) => ({
-                ...c,
-                id: idx,
-                status: 'new',
-                streak: 0
-            }));
-            activeQueue = cards.map((_, i) => i);
-            shuffleArray(activeQueue);
-
-            const deckName = (metaOverride && metaOverride.name) || (activeApkg && activeApkg.name) || 'Mazo Anki';
-            const badge = (metaOverride && metaOverride.badge) || deckBadge.textContent;
-            const subInfo = (subdeckFilter && subdeckFilter !== '__ALL__') ? `Submazo: ${subdeckFilter}` : 'Mazo Anki (.apkg) • Repetición Espaciada';
-
-            updateHeaderForDeck(
-                `${getDeckEmoji(deckName)} ${deckName}`,
-                subInfo,
-                badge,
-                cards.length
-            );
-
-            updateDisplayState();
-            showMode('practice');
-        }
-
-        // --- CAMBIO DE MAZO / SUBMAZO ---
-
-        deckSelect.addEventListener('change', () => {
-            const val = deckSelect.value;
-            if (!val) return;
-            if (val === 'default:anki.txt') {
-                loadDeckFromRepo();
-            } else if (val.startsWith('ankis:')) {
-                const file = val.slice('ankis:'.length);
-                loadRepoApkg(file);
-            } else if (val.startsWith('upload:')) {
-                const id = val.slice('upload:'.length);
-                const rec = uploadedDecks.get(id);
-                if (!rec) return;
-                if (rec.ext === 'apkg') {
-                    loadLocalApkgFile(rec.file, rec.id);
-                } else {
-                    loadLocalTxtFile(rec.file, rec.id);
-                }
-            }
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eName => {
+            dropZone.addEventListener(eName, preventDefaults, false);
+            document.body.addEventListener(eName, preventDefaults, false);
         });
+        ['dragenter', 'dragover'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.add('dragover'), false));
+        ['dragleave', 'drop'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.remove('dragover'), false));
+        dropZone.addEventListener('drop', handleDrop, false);
 
-        subdeckSelect.addEventListener('change', () => {
-            if (activeSourceType !== 'apkg') return;
-            startApkgPractice(subdeckSelect.value);
-        });
+        function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
+        function handleDrop(e) { const file = e.dataTransfer.files[0]; if (file) handleFile(file); }
+        fileInput.addEventListener('change', e => { const file = e.target.files[0]; if (file) handleFile(file); });
 
-        // --- SUBIDA DE ARCHIVOS (.apkg y .txt) + DRAG & DROP ---
-
-        function registerUploadedFile(file) {
-            const ext = /\.apkg$/i.test(file.name) ? 'apkg' : (/\.txt$/i.test(file.name) ? 'txt' : '');
-            if (!ext) {
-                alert('Por favor sube un archivo .apkg (Anki) o .txt');
-                return null;
-            }
-            const id = String(uploadSeq++);
-            const rec = { id, name: prettifyDeckName(file.name), ext, file };
-            uploadedDecks.set(id, rec);
-
-            optgroupUploaded.style.display = '';
-            const opt = document.createElement('option');
-            opt.value = `upload:${id}`;
-            opt.textContent = `${ext === 'apkg' ? '📤' : '📝'} ${rec.name} (.${ext})`;
-            optgroupUploaded.appendChild(opt);
-            deckSelect.value = opt.value;
-            return rec;
-        }
-
-        function loadLocalTxtFile(file, uploadId) {
+        function handleFile(file) {
+            if (file.type !== "text/plain") { alert("Sube un archivo .txt"); return; }
             const reader = new FileReader();
-            reader.onload = function (e) {
-                const text = e.target.result;
-                if (!text || !text.trim()) {
-                    alert('El archivo .txt está vacío.');
-                    return;
-                }
-                activateTxtDeck(text, {
-                    sourceKey: `upload:${uploadId}`,
-                    title: `📝 ${prettifyDeckName(file.name)}`,
-                    subtitle: 'Archivo .txt local • Repetición Espaciada',
-                    badge: `📤 ${file.name}`
-                });
+            reader.onload = function(e) {
+                rawFileContent = e.target.result;
+                editor.value = rawFileContent;
+                dropZone.style.display = 'none';
+                controlsPanel.style.display = 'flex';
+                statsContainer.style.display = 'flex';
+                parseAndStart(rawFileContent);
+                showMode('practice');
             };
             reader.readAsText(file);
         }
-
-        function handleFile(file) {
-            if (!file) return;
-            const rec = registerUploadedFile(file);
-            if (!rec) return;
-            if (rec.ext === 'apkg') {
-                loadLocalApkgFile(rec.file, rec.id);
-            } else {
-                loadLocalTxtFile(rec.file, rec.id);
-            }
-        }
-
-        deckUploadInput.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (file) handleFile(file);
-            e.target.value = '';
-        });
-
-        fileInput.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (file) handleFile(file);
-            e.target.value = '';
-        });
-
-        // Global Drag & Drop
-        let dragCounter = 0;
-        function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
-
-        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eName => {
-            window.addEventListener(eName, preventDefaults, false);
-        });
-        window.addEventListener('dragenter', (e) => {
-            if (e.dataTransfer && Array.from(e.dataTransfer.types || []).includes('Files')) {
-                dragCounter++;
-                globalDropOverlay.classList.add('active');
-            }
-        });
-        window.addEventListener('dragleave', () => {
-            dragCounter = Math.max(0, dragCounter - 1);
-            if (dragCounter === 0) globalDropOverlay.classList.remove('active');
-        });
-        window.addEventListener('drop', (e) => {
-            dragCounter = 0;
-            globalDropOverlay.classList.remove('active');
-            const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
-            if (file) handleFile(file);
-        });
-
-        ['dragenter', 'dragover'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.add('dragover'), false));
-        ['dragleave', 'drop'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.remove('dragover'), false));
-
-        // --- INICIO ---
-        window.addEventListener('DOMContentLoaded', () => {
-            loadDeckFromRepo();
-            discoverAnkisFolder();
-        });
-
-        // --- LÓGICA LEITNER ---
 
         function shuffleArray(array) {
             for (let i = array.length - 1; i > 0; i--) {
@@ -1262,9 +432,10 @@
             }
         }
 
-        function parseTxtAndStart(text) {
+        // --- LÓGICA LEITNER ---
+
+        function parseAndStart(text) {
             cards = [];
-            allDeckCards = [];
             activeQueue = [];
             const blocks = text.split(/\n\s*\n/);
 
@@ -1275,7 +446,6 @@
                 if (parts.length >= 2) {
                     cards.push({
                         id: idCounter++,
-                        isAnkiHtml: false,
                         front: parts[0].trim(),
                         back: parts[1].trim(),
                         status: 'new',
@@ -1284,8 +454,7 @@
                 }
             });
 
-            allDeckCards = cards;
-            cards.forEach((_, i) => activeQueue.push(i));
+            cards.forEach((c, i) => activeQueue.push(i));
             shuffleArray(activeQueue);
 
             updateDisplayState();
@@ -1298,162 +467,7 @@
             }, { new: 0, learning: 0, mastered: 0 });
         }
 
-        // --- RENDERIZADO DE TARJETAS ANKI (.apkg) EN SHADOW DOM ---
-
-        const ANKI_BASE_SHADOW_CSS = `
-            :host {
-                display: block;
-                width: 100%;
-                box-sizing: border-box;
-            }
-            *, *::before, *::after { box-sizing: border-box; }
-            .anki-card-root {
-                width: 100%;
-                min-height: 230px;
-                padding: 24px 20px;
-                word-break: break-word;
-            }
-            img {
-                max-width: 100%;
-                height: auto;
-                border-radius: 8px;
-            }
-            a { color: #5DADE2; }
-            .cloze {
-                font-weight: 700;
-                color: #5DADE2;
-            }
-            .anki-audio-btn {
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-                gap: 4px;
-                background: rgba(52, 152, 219, 0.22);
-                color: #FFFFFF;
-                border: 1px solid rgba(52, 152, 219, 0.55);
-                border-radius: 999px;
-                padding: 6px 14px;
-                margin: 6px 4px;
-                font-size: 16px;
-                cursor: pointer;
-                transition: background 0.2s, transform 0.15s;
-            }
-            .anki-audio-btn:hover {
-                background: rgba(52, 152, 219, 0.45);
-                transform: scale(1.04);
-            }
-            .anki-hint {
-                margin: 10px auto;
-                max-width: 480px;
-                text-align: center;
-            }
-            .anki-hint summary {
-                cursor: pointer;
-                display: inline-block;
-                padding: 4px 12px;
-                border-radius: 999px;
-                background: rgba(255, 255, 255, 0.12);
-                font-size: 14px;
-            }
-        `;
-
-        function renderAnkiShadowFace(shadowRoot, html, modelCss, token) {
-            shadowRoot.innerHTML = `<style>${ANKI_BASE_SHADOW_CSS}\n${modelCss || ''}</style><div class="card anki-card-root">${html}</div>`;
-
-            // Enlaces externos en nueva pestaña (sin voltear la tarjeta)
-            shadowRoot.querySelectorAll('a[href]').forEach(a => {
-                a.setAttribute('target', '_blank');
-                a.setAttribute('rel', 'noopener noreferrer');
-                a.addEventListener('click', (e) => e.stopPropagation());
-            });
-
-            // <details> / <summary> interactivos (sin voltear la tarjeta)
-            shadowRoot.querySelectorAll('details, summary').forEach(el => {
-                el.addEventListener('click', (e) => e.stopPropagation());
-            });
-
-            // Botones de audio [sound:...]
-            shadowRoot.querySelectorAll('.anki-audio-btn').forEach(btn => {
-                btn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    const soundFile = btn.getAttribute('data-sound');
-                    if (soundFile) playApkgSound(soundFile);
-                });
-            });
-
-            // Secciones revelables tipo .reveal-section + .reveal-status (ej. Japanese_N5.apkg)
-            const revealSections = Array.from(shadowRoot.querySelectorAll('.reveal-section'));
-            const revealStatus = shadowRoot.querySelector('.reveal-status');
-            if (revealSections.length > 0 && revealStatus) {
-                let revealIdx = 0;
-                const revealNext = (e) => {
-                    if (e) e.stopPropagation();
-                    if (revealIdx >= revealSections.length) return;
-                    const sec = revealSections[revealIdx];
-                    sec.style.display = 'block';
-                    sec.classList.add('fade-in');
-                    revealIdx++;
-                    if (revealIdx >= revealSections.length) {
-                        revealStatus.textContent = 'Todo revelado ✓';
-                        revealStatus.style.opacity = '0.6';
-                        revealStatus.style.pointerEvents = 'none';
-                    } else {
-                        revealStatus.textContent = `Pulsa "C" o clic para mostrar más (${revealIdx}/${revealSections.length})`;
-                    }
-                };
-                revealStatus.addEventListener('click', revealNext);
-                shadowRoot._revealNext = revealNext;
-            } else {
-                shadowRoot._revealNext = null;
-            }
-
-            // Cargar imágenes multimedia de forma diferida desde el ZIP
-            if (activeApkg) {
-                const imgs = shadowRoot.querySelectorAll('img[data-anki-src]');
-                imgs.forEach(img => {
-                    const fname = img.getAttribute('data-anki-src');
-                    if (!fname) return;
-                    activeApkg.getMediaUrl(fname).then(url => {
-                        if (token !== cardRenderToken) return;
-                        if (url) {
-                            img.src = url;
-                        } else {
-                            img.style.display = 'none';
-                        }
-                    }).catch(() => {
-                        img.style.display = 'none';
-                    });
-                });
-            }
-        }
-
-        async function playApkgSound(filename) {
-            if (!activeApkg || !filename) return;
-            try {
-                const url = await activeApkg.getMediaUrl(filename);
-                if (!url) return;
-                stopAllAudio();
-                const audio = new Audio(url);
-                currentAudioEl = audio;
-                audio.play().catch(err => console.warn('Audio bloqueado por el navegador:', err));
-            } catch (e) {
-                console.warn('Error reproduciendo audio .apkg:', e);
-            }
-        }
-
-        function toggleAutoAudio() {
-            autoPlayAudio = !autoPlayAudio;
-            if (autoPlayAudio) {
-                btnAutoAudio.textContent = '🔊 Auto-audio: ON';
-                btnAutoAudio.className = 'btn-auto-audio-on';
-            } else {
-                btnAutoAudio.textContent = '🔇 Auto-audio: OFF';
-                btnAutoAudio.className = 'btn-muted';
-            }
-        }
-
         function updateDisplayState() {
-            stopAllAudio();
             const stats = getStats();
             document.getElementById('count-new').innerText = stats.new;
             document.getElementById('count-learning').innerText = stats.learning;
@@ -1470,43 +484,8 @@
                 cardArea.style.display = 'block';
 
                 const currentCard = cards[activeQueue[0]];
-                const token = ++cardRenderToken;
-
-                if (currentCard.isAnkiHtml) {
-                    flashcardElement.classList.add('anki-mode');
-                    cardContentFront.style.display = 'none';
-                    cardContentBack.style.display = 'none';
-                    ankiFrontHost.style.display = 'flex';
-                    ankiBackHost.style.display = 'flex';
-
-                    if (currentCard.deckName) {
-                        cardDeckTagFront.textContent = `📁 ${currentCard.deckName}`;
-                        cardDeckTagBack.textContent = `📁 ${currentCard.deckName}`;
-                        cardDeckTagFront.classList.add('visible');
-                        cardDeckTagBack.classList.add('visible');
-                    } else {
-                        cardDeckTagFront.classList.remove('visible');
-                        cardDeckTagBack.classList.remove('visible');
-                    }
-
-                    renderAnkiShadowFace(ankiFrontShadow, currentCard.frontHtml, currentCard.css, token);
-                    renderAnkiShadowFace(ankiBackShadow, currentCard.backHtml, currentCard.css, token);
-
-                    if (autoPlayAudio && currentCard.frontAudios && currentCard.frontAudios.length > 0) {
-                        playApkgSound(currentCard.frontAudios[0]);
-                    }
-                } else {
-                    flashcardElement.classList.remove('anki-mode');
-                    ankiFrontHost.style.display = 'none';
-                    ankiBackHost.style.display = 'none';
-                    cardDeckTagFront.classList.remove('visible');
-                    cardDeckTagBack.classList.remove('visible');
-                    cardContentFront.style.display = 'block';
-                    cardContentBack.style.display = 'block';
-
-                    cardContentFront.innerHTML = formatHTML(currentCard.front);
-                    cardContentBack.innerHTML = formatHTML(currentCard.back, true);
-                }
+                cardContentFront.innerHTML = formatHTML(currentCard.front);
+                cardContentBack.innerHTML = formatHTML(currentCard.back, true);
 
                 isCardFlipped = false;
                 flashcardElement.classList.remove('flipped');
@@ -1536,20 +515,21 @@
             }
             // Botón 3: Éxito.
             else if (rating === 3) {
+                // Si es nueva o YA estaba dominada (por ejemplo en modo repaso)
                 if (card.status === 'new' || card.status === 'mastered') {
                     card.status = 'mastered';
+                    // Sale de la cola y no se reinserta.
                 } else {
                     card.streak++;
                     if (card.streak >= 2) {
-                        card.status = 'mastered';
+                        card.status = 'mastered'; // Sale de la cola
                     } else {
                         card.status = 'learning';
-                        activeQueue.splice(Math.min(15, activeQueue.length), 0, cardIndex);
+                        activeQueue.splice(Math.min(15, activeQueue.length), 0, cardIndex); // Vuelve a aparecer lejos
                     }
                 }
             }
 
-            stopAllAudio();
             flashcardElement.classList.remove('flipped');
             isCardFlipped = false;
             rateControls.classList.remove('visible');
@@ -1580,12 +560,21 @@
             }
 
             const btnReviewMastered = document.getElementById('btn-review-mastered-summary');
-            btnReviewMastered.style.display = stats.mastered > 0 ? 'inline-flex' : 'none';
+            if (stats.mastered > 0) {
+                btnReviewMastered.style.display = 'inline-flex';
+            } else {
+                btnReviewMastered.style.display = 'none';
+            }
 
             const btnReviewNotMastered = document.getElementById('btn-review-not-mastered-summary');
-            btnReviewNotMastered.style.display = (stats.new > 0 || stats.learning > 0) ? 'inline-flex' : 'none';
+            if (stats.new > 0 || stats.learning > 0) {
+                btnReviewNotMastered.style.display = 'inline-flex';
+            } else {
+                btnReviewNotMastered.style.display = 'none';
+            }
         }
 
+        // Repasar las naranjas
         function reviewDifficult() {
             activeQueue = [];
             cards.forEach((card, i) => {
@@ -1596,12 +585,14 @@
             showMode('practice');
         }
 
+        // Repasar las verdes
         function reviewMastered() {
             const masteredCount = cards.filter(c => c.status === 'mastered').length;
             if (masteredCount === 0) {
                 alert("Aún no tienes palabras dominadas (en verde) para repasar.");
                 return;
             }
+
             activeQueue = [];
             cards.forEach((card, i) => {
                 if (card.status === 'mastered') activeQueue.push(i);
@@ -1611,12 +602,14 @@
             showMode('practice');
         }
 
+        // Repasar azules y naranjas (Todo lo que no sea verde)
         function reviewNotMastered() {
             const notMasteredCount = cards.filter(c => c.status !== 'mastered').length;
             if (notMasteredCount === 0) {
                 alert("¡Felicidades! Ya dominas todas las palabras de este mazo. No hay tarjetas 'no dominadas' pendientes.");
                 return;
             }
+
             activeQueue = [];
             cards.forEach((card, i) => {
                 if (card.status !== 'mastered') activeQueue.push(i);
@@ -1626,6 +619,7 @@
             showMode('practice');
         }
 
+        // Resetea todas a azules (nuevas)
         function restartAll() {
             activeQueue = [];
             cards.forEach((card, i) => {
@@ -1648,39 +642,14 @@
 
         // --- INTERFAZ Y EVENTOS ---
 
-        function isInteractiveClick(event) {
-            if (!event || typeof event.composedPath !== 'function') return false;
-            const path = event.composedPath();
-            for (const el of path) {
-                if (el === flashcardElement) break;
-                if (!el || !el.tagName) continue;
-                const tag = el.tagName.toUpperCase();
-                if (['BUTTON', 'A', 'AUDIO', 'VIDEO', 'INPUT', 'SELECT', 'TEXTAREA', 'SUMMARY', 'DETAILS'].includes(tag)) {
-                    return true;
-                }
-                if (el.classList && (el.classList.contains('anki-audio-btn') || el.classList.contains('reveal-status'))) {
-                    return true;
-                }
-            }
-            return false;
-        }
-
-        function flipCard(event) {
+        function flipCard() {
             if (activeQueue.length === 0) return;
-            if (event && isInteractiveClick(event)) return;
-
             isCardFlipped = !isCardFlipped;
 
             if (isCardFlipped) {
                 flashcardElement.classList.add('flipped');
                 rateControls.classList.add('visible');
                 hintFront.style.opacity = '0';
-
-                const currentCard = cards[activeQueue[0]];
-                if (autoPlayAudio && currentCard && currentCard.isAnkiHtml) {
-                    const backAudio = (currentCard.backAudios && currentCard.backAudios[0]) || null;
-                    if (backAudio) playApkgSound(backAudio);
-                }
             } else {
                 flashcardElement.classList.remove('flipped');
                 rateControls.classList.remove('visible');
@@ -1694,60 +663,23 @@
             return t;
         }
 
-        function speakTextAutoLang(text) {
-            if (!text || !('speechSynthesis' in window)) return;
-            let lang = 'zh-CN';
-            let toSpeak = text;
-
-            if (/[\u3040-\u30FF]/.test(text)) {
-                lang = 'ja-JP';
-                const matches = text.match(/[\u3040-\u30FF\u4E00-\u9FFF]+/g);
-                if (matches) toSpeak = matches.join(', ');
-            } else if (/[\uAC00-\uD7AF\u1100-\u11FF]/.test(text)) {
-                lang = 'ko-KR';
-                const matches = text.match(/[\uAC00-\uD7AF\u1100-\u11FF]+/g);
-                if (matches) toSpeak = matches.join(', ');
-            } else if (/[\u4E00-\u9FFF]/.test(text)) {
-                lang = 'zh-CN';
-                const matches = text.match(/[\u4E00-\u9FFF]+/g);
-                if (matches) toSpeak = matches.join(', ');
-            } else {
-                lang = 'en-US';
-            }
-
-            const utterance = new SpeechSynthesisUtterance(toSpeak);
-            utterance.lang = lang;
-            utterance.rate = 0.85;
-            window.speechSynthesis.cancel();
-            window.speechSynthesis.speak(utterance);
-        }
-
         function playAudio(event) {
-            if (event) event.stopPropagation();
+            event.stopPropagation();
             if (activeQueue.length === 0) return;
 
-            const currentCard = cards[activeQueue[0]];
+            const text = cards[activeQueue[0]].back;
 
-            if (currentCard.isAnkiHtml) {
-                const candidate = isCardFlipped
-                    ? ((currentCard.backAudios && currentCard.backAudios[0]) || (currentCard.frontAudios && currentCard.frontAudios[0]))
-                    : ((currentCard.frontAudios && currentCard.frontAudios[0]) || (currentCard.backAudios && currentCard.backAudios[0]));
-                if (candidate) {
-                    playApkgSound(candidate);
-                    return;
-                }
-                speakTextAutoLang(currentCard.front || currentCard.back);
-                return;
-            }
-
-            // Modo anki.txt original: extrae exclusivamente caracteres chinos
-            const text = currentCard.back;
+            // Expresión regular que extrae EXCLUSIVAMENTE caracteres chinos (Ideogramas unificados CJK)
             const chineseCharacters = text.match(/[\u4E00-\u9FFF]+/g);
+
             if (!chineseCharacters) {
                 console.warn("No se encontraron caracteres chinos para leer.");
                 return;
             }
+
+            // Unimos los fragmentos chinos con una coma para que haya una breve pausa si hay varias líneas
             const textToSpeak = chineseCharacters.join(', ');
+
             const utterance = new SpeechSynthesisUtterance(textToSpeak);
             utterance.lang = 'zh-CN';
             utterance.rate = 0.85;
@@ -1758,19 +690,10 @@
 
         document.addEventListener('keydown', (e) => {
             if (practiceMode.style.display !== 'block' || summaryScreen.style.display === 'block') return;
-            const tag = (document.activeElement && document.activeElement.tagName || '').toUpperCase();
-            if (['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) return;
 
             if (e.code === 'Space' || e.code === 'Enter') {
                 e.preventDefault();
                 flipCard();
-            } else if (e.key.toLowerCase() === 'a') {
-                e.preventDefault();
-                playAudio();
-            } else if (e.key.toLowerCase() === 'c' && isCardFlipped) {
-                if (typeof ankiBackShadow._revealNext === 'function') {
-                    ankiBackShadow._revealNext();
-                }
             } else if (isCardFlipped) {
                 if (e.key === '1') rateCard(1);
                 if (e.key === '2') rateCard(2);
@@ -1780,24 +703,13 @@
 
         // --- EDITOR ---
         function showMode(mode) {
-            if (mode === 'edit' && activeSourceType !== 'txt') {
-                mode = 'practice';
-            }
-            if (mode === 'practice') {
-                practiceMode.style.display = 'block';
-                editMode.style.display = 'none';
-                statsContainer.style.display = 'flex';
-            } else {
-                practiceMode.style.display = 'none';
-                editMode.style.display = 'block';
-                statsContainer.style.display = 'none';
-            }
+            if (mode === 'practice') { practiceMode.style.display = 'block'; editMode.style.display = 'none'; statsContainer.style.display = 'flex'; }
+            else { practiceMode.style.display = 'none'; editMode.style.display = 'block'; statsContainer.style.display = 'none'; }
         }
 
         function saveChanges() {
             rawFileContent = editor.value;
-            parseTxtAndStart(rawFileContent);
-            updateHeaderForDeck(pageTitle.textContent, pageSubtitle.textContent, deckBadge.textContent, cards.length);
+            parseAndStart(rawFileContent);
             showMode('practice');
             alert("Mazo actualizado y reiniciado en tu navegador. Recuerda descargar el archivo y subirlo como anki.txt a tu repo para que el cambio quede publicado.");
         }
@@ -1816,3 +728,4 @@
     </script>
 </body>
 </html>
+

@@ -1,17 +1,1 @@
-# Carpeta de pruebas / archivos locales
 local/
-
-# Mazos de Anki (.apkg) — se ignoran por su peso; usar localmente en ankis/ o subir desde la web
-*.apkg
-
-# Archivos del sistema operativo y editores
-.DS_Store
-Thumbs.db
-Desktop.ini
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-*.log
-__pycache__/
