@@ -3,255 +3,954 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🇨🇳 Práctica de Chino - Leitner Flashcards</title>
+    <title>Flashcards Leitner — Chino, Japonés y Coreano</title>
     <style>
         :root {
-            --primary-color: #E74C3C;
-            --primary-hover: #C0392B;
-            --secondary-color: #3498DB;
-            --secondary-hover: #2980B9;
-            --accent-color: #F39C12;
-            --bg-color: #ECF0F1;
-            --card-bg: #FFFFFF;
-            --text-color: #2C3E50;
-            --shadow-color: rgba(0,0,0,0.1);
-            --font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            --border-radius: 12px;
-            --card-transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --accent: #E11D48;
+            --accent-hover: #BE123C;
+            --accent-soft: rgba(225, 29, 72, 0.1);
+            --accent-border: rgba(225, 29, 72, 0.25);
 
-            /* Colores de estado (Leitner) */
-            --color-new: #3498DB;      /* Azul */
-            --color-learning: #E67E22; /* Naranja */
-            --color-mastered: #2ECC71; /* Verde */
-            --color-fail: #E74C3C;     /* Rojo */
+            --bg: #F1F5F9;
+            --bg-subtle: #E2E8F0;
+            --surface: #FFFFFF;
+            --surface-2: #F8FAFC;
+            --border: #E2E8F0;
+            --text: #0F172A;
+            --text-muted: #64748B;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            --shadow-lg: 0 20px 35px -10px rgba(15, 23, 42, 0.14);
+
+            --card-front-bg: #FFFFFF;
+            --card-front-text: #0F172A;
+            --card-back-bg: #1E293B;
+            --card-back-text: #F1F5F9;
+            --card-back-muted: #94A3B8;
+            --card-back-panel: rgba(255, 255, 255, 0.06);
+            --card-back-accent: #FBBF24;
+
+            --color-new: #2563EB;
+            --color-learning: #D97706;
+            --color-mastered: #16A34A;
+            --color-fail: #DC2626;
+
+            --radius: 16px;
+            --radius-sm: 10px;
+            --font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', 'Microsoft YaHei', 'Meiryo', 'Malgun Gothic', sans-serif;
+            --card-transition: 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        [data-theme="dark"] {
+            --bg: #0B1120;
+            --bg-subtle: #1E293B;
+            --surface: #111827;
+            --surface-2: #1E293B;
+            --border: #1F2937;
+            --text: #F8FAFC;
+            --text-muted: #94A3B8;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+            --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 22px 40px rgba(0, 0, 0, 0.55);
+
+            --card-front-bg: #1E293B;
+            --card-front-text: #F8FAFC;
+            --card-back-bg: #0F172A;
+            --card-back-text: #F8FAFC;
+            --card-back-muted: #94A3B8;
+            --card-back-panel: rgba(255, 255, 255, 0.05);
+            --card-back-accent: #FCD34D;
+
+            --color-new: #60A5FA;
+            --color-learning: #FBBF24;
+            --color-mastered: #4ADE80;
+            --color-fail: #F87171;
+        }
+
+        [data-deck="japanese"] {
+            --accent: #4F46E5;
+            --accent-hover: #4338CA;
+            --accent-soft: rgba(79, 70, 229, 0.12);
+            --accent-border: rgba(79, 70, 229, 0.3);
+        }
+
+        [data-deck="korean"] {
+            --accent: #0284C7;
+            --accent-hover: #0369A1;
+            --accent-soft: rgba(2, 132, 199, 0.12);
+            --accent-border: rgba(2, 132, 199, 0.3);
+        }
+
+        [data-deck="custom"] {
+            --accent: #7C3AED;
+            --accent-hover: #6D28D9;
+            --accent-soft: rgba(124, 58, 237, 0.12);
+            --accent-border: rgba(124, 58, 237, 0.3);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: var(--font-family);
-            background-color: var(--bg-color);
-            color: var(--text-color);
+            background-color: var(--bg);
+            color: var(--text);
             display: flex;
             flex-direction: column;
             align-items: center;
             min-height: 100vh;
-            padding: 20px;
+            padding: 20px 16px 40px;
+            transition: background-color 0.25s ease, color 0.25s ease;
         }
 
-        header { margin-bottom: 20px; text-align: center; }
-        h1 { color: var(--primary-color); font-size: 2.2rem; margin-bottom: 5px; }
-        .subtitle { color: #7F8C8D; font-size: 0.9rem; }
+        .main-container {
+            width: 100%;
+            max-width: 820px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
 
-        .main-container { width: 100%; max-width: 800px; display: flex; flex-direction: column; align-items: center; }
+        /* CABECERA */
+        .app-header {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .brand {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .brand h1 {
+            color: var(--accent);
+            font-size: 1.75rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: color 0.25s ease;
+        }
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .icon-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+        .icon-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-1px);
+        }
 
-        /* ESTADO DE CARGA (fetch automático de anki.txt) */
+        /* SELECTOR DE IDIOMAS / MAZOS */
+        .deck-switcher {
+            width: 100%;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 8px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+        .deck-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            flex: 1;
+        }
+        .deck-tab {
+            flex: 1 1 130px;
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            border-radius: 11px;
+            padding: 10px 14px;
+            font-size: 0.94rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: none;
+            transition: all 0.2s ease;
+        }
+        .deck-tab:hover {
+            background: var(--surface-2);
+            color: var(--text);
+        }
+        .deck-tab.active {
+            background: var(--accent);
+            color: #FFFFFF;
+            box-shadow: 0 4px 12px var(--accent-border);
+        }
+        .deck-tab .deck-file-hint {
+            font-size: 0.72rem;
+            font-weight: 500;
+            opacity: 0.75;
+        }
+        .deck-tab-upload {
+            flex: 0 0 auto;
+            background: var(--surface-2);
+            color: var(--text);
+            border: 1px dashed var(--border);
+            border-radius: 11px;
+            padding: 10px 14px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: none;
+            transition: all 0.2s ease;
+        }
+        .deck-tab-upload:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        /* BARRA DE CONTROLES */
+        .controls-panel {
+            width: 100%;
+            display: none;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        button {
+            font-family: var(--font-family);
+            border: none;
+            padding: 9px 14px;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            font-size: 0.86rem;
+            font-weight: 600;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            color: white;
+            box-shadow: var(--shadow-sm);
+        }
+        button:active { transform: translateY(1px); }
+        button:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+        .btn-pill {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+        .btn-pill:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+        .btn-pill.active {
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-color: var(--accent-border);
+        }
+        .btn-primary { background-color: var(--accent); color: #FFF; }
+        .btn-primary:hover { background-color: var(--accent-hover); }
+        .btn-secondary { background-color: #3B82F6; color: #FFF; }
+        .btn-secondary:hover { background-color: #2563EB; }
+        .btn-success { background-color: #16A34A; color: #FFF; }
+        .btn-success:hover { background-color: #15803D; }
+        .btn-info { background-color: #0284C7; color: #FFF; }
+        .btn-info:hover { background-color: #0369A1; }
+        .btn-accent { background-color: #D97706; color: #FFF; }
+        .btn-accent:hover { background-color: #B45309; }
+
+        /* ESTADÍSTICAS Y PROGRESO */
+        .stats-container {
+            width: 100%;
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 14px 18px;
+            box-shadow: var(--shadow-sm);
+        }
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 8px;
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+        .stat-chip {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 6px 8px;
+            border-radius: 8px;
+            background: var(--surface-2);
+        }
+        .stat-new { color: var(--color-new); }
+        .stat-learning { color: var(--color-learning); }
+        .stat-mastered { color: var(--color-mastered); }
+        .stat-queue { color: var(--text-muted); }
+
+        .progress-bg {
+            width: 100%;
+            height: 8px;
+            background-color: var(--bg-subtle);
+            border-radius: 999px;
+            overflow: hidden;
+            display: flex;
+        }
+        .progress-fill-mastered {
+            height: 100%;
+            background-color: #22C55E;
+            width: 0%;
+            transition: width 0.45s ease;
+        }
+        .progress-fill-learning {
+            height: 100%;
+            background-color: #F59E0B;
+            width: 0%;
+            transition: width 0.45s ease;
+        }
+
+        /* ESTADO DE CARGA Y ERROR */
         .loading-zone {
-            width: 100%; background: var(--card-bg); border-radius: var(--border-radius);
-            padding: 40px 20px; text-align: center; margin-bottom: 20px;
-            box-shadow: 0 4px 10px var(--shadow-color);
+            width: 100%;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 44px 24px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
         }
-        .loading-zone p { color: #7F8C8D; font-size: 1.05rem; }
+        .loading-zone p { color: var(--text-muted); font-size: 1rem; }
 
-        /* ZONA DE CARGA MANUAL (respaldo si falla el fetch) */
         .file-upload-zone {
-            width: 100%; background: var(--card-bg); border: 3px dashed #BDC3C7;
-            border-radius: var(--border-radius); padding: 40px 20px; text-align: center;
-            cursor: pointer; transition: all 0.3s; margin-bottom: 20px;
+            width: 100%;
+            background: var(--surface);
+            border: 2px dashed var(--border);
+            border-radius: var(--radius);
+            padding: 36px 22px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.25s;
+            box-shadow: var(--shadow-sm);
         }
-        .file-upload-zone:hover, .file-upload-zone.dragover { border-color: var(--primary-color); background-color: rgba(231, 76, 60, 0.05); }
-        .file-upload-zone svg { width: 50px; height: 50px; fill: #7F8C8D; margin-bottom: 15px; }
-        .file-upload-zone.dragover svg { fill: var(--primary-color); }
-        .file-upload-zone p { font-size: 1.1rem; color: #7F8C8D; margin-bottom: 5px; }
+        .file-upload-zone:hover, .file-upload-zone.dragover {
+            border-color: var(--accent);
+            background-color: var(--accent-soft);
+        }
+        .file-upload-zone svg { width: 46px; height: 46px; fill: var(--text-muted); margin-bottom: 12px; }
+        .file-upload-zone p { font-size: 1.02rem; color: var(--text-muted); margin-bottom: 4px; }
         .file-upload-zone input { display: none; }
 
         .load-error {
-            margin-bottom: 15px; padding: 12px 16px; border-radius: 8px;
-            background: #FDEDEC; border: 1px solid #F5B7B1; color: #C0392B;
-            font-size: 0.9rem; text-align: left; line-height: 1.4; display: none;
+            margin-bottom: 16px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(220, 38, 38, 0.1);
+            border: 1px solid rgba(220, 38, 38, 0.3);
+            color: var(--color-fail);
+            font-size: 0.9rem;
+            text-align: left;
+            line-height: 1.45;
+            display: none;
         }
 
-        /* AYUDA DE FORMATO */
         .format-help {
-            margin-top: 25px;
-            font-size: 0.9rem;
-            color: #7F8C8D;
-            background: #F8F9FA;
-            padding: 15px 20px;
-            border-radius: 8px;
-            border: 1px solid #E0E4E8;
+            margin-top: 20px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background: var(--surface-2);
+            padding: 14px 18px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
             display: inline-block;
             text-align: left;
             line-height: 1.6;
         }
-        .format-help strong { color: var(--text-color); }
+        .format-help strong { color: var(--text); }
         .format-help code {
-            background: #EAECEE;
-            padding: 3px 6px;
+            background: var(--bg-subtle);
+            padding: 2px 6px;
             border-radius: 4px;
-            font-family: monospace;
-            color: var(--primary-color);
-            font-weight: bold;
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            color: var(--accent);
+            font-weight: 700;
         }
         .format-help .example {
             margin-top: 10px;
             padding-top: 10px;
-            border-top: 1px dashed #BDC3C7;
-            font-size: 0.85rem;
-            color: #95A5A6;
+            border-top: 1px dashed var(--border);
+            font-size: 0.83rem;
         }
-
-        /* CONTROLES DE PESTAÑAS */
-        .controls-panel { width: 100%; display: none; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
-        button {
-            font-family: var(--font-family); border: none; padding: 10px 18px;
-            border-radius: var(--border-radius); cursor: pointer; font-size: 14px; font-weight: 600;
-            transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 6px;
-            color: white; box-shadow: 0 4px 6px var(--shadow-color);
-        }
-        button:active { transform: translateY(2px); box-shadow: 0 1px 3px var(--shadow-color); }
-        .btn-primary { background-color: var(--primary-color); }
-        .btn-primary:hover { background-color: var(--primary-hover); }
-        .btn-secondary { background-color: var(--secondary-color); }
-        .btn-secondary:hover { background-color: var(--secondary-hover); }
-        .btn-accent { background-color: var(--accent-color); }
-        .btn-accent:hover { background-color: #E67E22; }
-        .btn-success { background-color: var(--color-mastered); }
-        .btn-success:hover { background-color: #27AE60; }
-        .btn-info { background-color: var(--color-new); }
-        .btn-info:hover { background-color: #2980B9; }
-        button:disabled { background-color: #BDC3C7; cursor: not-allowed; box-shadow: none; transform: none; }
-        button svg { width: 18px; height: 18px; fill: white; }
-
-        /* ESTADÍSTICAS Y PROGRESO */
-        .stats-container { width: 100%; display: none; flex-direction: column; gap: 10px; margin-bottom: 20px; }
-        .stats-bar { display: flex; justify-content: space-between; font-size: 0.95rem; font-weight: bold; background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 5px var(--shadow-color); }
-        .stat-new { color: var(--color-new); }
-        .stat-learning { color: var(--color-learning); }
-        .stat-mastered { color: var(--color-mastered); }
-
-        .progress-bg { width: 100%; height: 8px; background-color: #DFE6E9; border-radius: 4px; overflow: hidden; }
-        .progress-fill { height: 100%; background-color: var(--color-mastered); width: 0%; transition: width 0.5s ease; }
 
         /* MODO PRÁCTICA */
         #practice-mode { display: none; width: 100%; text-align: center; }
 
-        .card-perspective-container { width: 100%; perspective: 1000px; margin-bottom: 20px; }
+        .card-perspective-container {
+            width: 100%;
+            perspective: 1200px;
+            margin-bottom: 18px;
+        }
         .flashcard {
-            width: 100%; min-height: 280px; position: relative; transform-style: preserve-3d;
+            width: 100%;
+            min-height: 310px;
+            position: relative;
+            transform-style: preserve-3d;
             display: grid;
-            transition: transform var(--card-transition); cursor: pointer; border-radius: var(--border-radius);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transition: transform var(--card-transition);
+            cursor: pointer;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
         }
         .flashcard.flipped { transform: rotateY(180deg); }
+
         .card-face {
             grid-area: 1 / 1;
-            width: 100%; backface-visibility: hidden;
-            display: flex; flex-direction: column; justify-content: center; align-items: center;
-            padding: 40px; border-radius: var(--border-radius); font-size: 22px; text-align: center;
+            width: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 32px 20px;
+            border-radius: 20px;
+            text-align: center;
             word-break: break-word;
+            border: 1px solid var(--border);
         }
-        .front-face { background: var(--card-bg); color: var(--text-color); }
-        .back-face { background: #2C3E50; color: #ECF0F1; transform: rotateY(180deg); }
-        .back-face strong { color: var(--accent-color); font-size: 1.2em; }
+        .front-face {
+            background: var(--card-front-bg);
+            color: var(--card-front-text);
+        }
+        .back-face {
+            background: var(--card-back-bg);
+            color: var(--card-back-text);
+            transform: rotateY(180deg);
+            border-color: rgba(255, 255, 255, 0.08);
+        }
 
-        .btn-audio { background-color: rgba(255, 255, 255, 0.1); border-radius: 50%; padding: 12px; margin-top: 20px; box-shadow: none; }
-        .btn-audio:hover { background-color: rgba(255, 255, 255, 0.3); }
-        .btn-audio svg { width: 26px; height: 26px; margin: 0; }
+        .card-face-header {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 12px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .back-face .card-face-header { color: var(--card-back-muted); }
 
-        .hint-flip { font-size: 14px; color: #95A5A6; margin-top: 25px; display: flex; align-items: center; gap: 5px; justify-content: center;}
-        .hint-flip-dark { color: #BDC3C7; }
+        .card-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.75rem;
+        }
+        .back-face .card-pill {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--card-back-accent);
+        }
+        .card-id-badge {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 0.75rem;
+            opacity: 0.75;
+        }
+
+        .card-body {
+            width: 100%;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 1.3rem;
+            line-height: 1.55;
+        }
+
+        /* Tipografía estructurada dentro de las tarjetas */
+        .headword-lg {
+            font-size: 2.15rem;
+            font-weight: 800;
+            line-height: 1.3;
+            letter-spacing: 0.01em;
+        }
+        .back-face .headword-lg { color: var(--card-back-accent); }
+        .reading-sub {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        .back-face .reading-sub { color: var(--card-back-muted); }
+
+        .meaning-main {
+            font-size: 1.25rem;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+        .sentence-box {
+            width: 100%;
+            max-width: 620px;
+            padding: 12px 16px;
+            border-radius: 12px;
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            font-size: 1.02rem;
+            line-height: 1.55;
+            text-align: left;
+        }
+        .back-face .sentence-box {
+            background: var(--card-back-panel);
+            border-color: rgba(255, 255, 255, 0.09);
+            color: var(--card-back-text);
+        }
+        .sentence-jp-kr {
+            font-size: 1.12rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .sentence-trans {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+        .back-face .sentence-trans { color: var(--card-back-muted); }
+
+        .meta-line {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            max-width: 620px;
+        }
+        .back-face .meta-line { color: #CBD5E1; }
+
+        .label-tag {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding: 1px 7px;
+            border-radius: 6px;
+            margin-right: 5px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            vertical-align: middle;
+        }
+        .back-face .label-tag {
+            background: rgba(251, 191, 36, 0.18);
+            color: var(--card-back-accent);
+        }
+
+        .card-details {
+            width: 100%;
+            max-width: 620px;
+            margin-top: 4px;
+            text-align: left;
+            background: var(--card-back-panel);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 8px 14px;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+        .front-face .card-details {
+            background: var(--surface-2);
+            border-color: var(--border);
+        }
+        .card-details summary {
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.84rem;
+            color: var(--accent);
+            user-select: none;
+            list-style: none;
+        }
+        .back-face .card-details summary { color: var(--card-back-accent); }
+        .card-details summary::-webkit-details-marker { display: none; }
+        .card-details[open] summary { margin-bottom: 8px; }
+        .card-details-body {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+        .back-face .card-details-body { color: #CBD5E1; }
+
+        .conj-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.84rem;
+            margin-top: 4px;
+        }
+        .conj-table th, .conj-table td {
+            padding: 5px 8px;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+            vertical-align: top;
+        }
+        .back-face .conj-table th, .back-face .conj-table td {
+            border-bottom-color: rgba(255, 255, 255, 0.08);
+        }
+        .conj-table th {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.76rem;
+            text-transform: uppercase;
+        }
+        .back-face .conj-table th { color: var(--card-back-muted); }
+        .conj-table td:first-child { color: var(--accent); font-weight: 600; white-space: nowrap; }
+        .back-face .conj-table td:first-child { color: var(--card-back-accent); }
+        .conj-table td:nth-child(2) { color: var(--text); font-weight: 700; }
+        .back-face .conj-table td:nth-child(2) { color: #FFFFFF; }
+
+        .def-list {
+            width: 100%;
+            max-width: 620px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            text-align: left;
+        }
+        .def-item {
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            font-size: 0.96rem;
+            line-height: 1.5;
+        }
+        .back-face .def-item {
+            background: var(--card-back-panel);
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+        .def-meaning { font-weight: 600; color: var(--text); }
+        .back-face .def-meaning { color: #FFFFFF; }
+        .def-example {
+            margin-top: 6px;
+            padding-left: 10px;
+            border-left: 2px solid var(--accent);
+            font-size: 0.9rem;
+            color: var(--text);
+        }
+        .back-face .def-example {
+            border-left-color: var(--card-back-accent);
+            color: #E2E8F0;
+        }
+        .def-romaji { font-size: 0.82rem; color: var(--text-muted); }
+        .back-face .def-romaji { color: var(--card-back-muted); }
+
+        .back-highlight { color: var(--accent); font-weight: 800; font-size: 1.25em; }
+        .back-face .back-highlight { color: var(--card-back-accent); }
+
+        .card-face-footer {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+        }
+        .back-face .card-face-footer {
+            border-top-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .btn-audio {
+            background: rgba(255, 255, 255, 0.12);
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: none;
+        }
+        .btn-audio:hover { background: rgba(255, 255, 255, 0.24); }
+        .front-face .btn-audio {
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-color: var(--accent-border);
+        }
+        .front-face .btn-audio:hover {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+        .btn-audio svg { width: 18px; height: 18px; fill: currentColor; }
+
+        .hint-flip {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
 
         /* BOTONES DE CALIFICACIÓN (LEITNER) */
         .rate-controls {
-            display: flex; justify-content: center; gap: 10px; width: 100%;
-            opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            width: 100%;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(6px);
+            transition: opacity 0.25s ease, transform 0.25s ease;
         }
-        .rate-controls.visible { opacity: 1; pointer-events: auto; }
-        .btn-rate-1 { background-color: var(--color-fail); flex: 1; padding: 15px 10px; }
-        .btn-rate-1:hover { background-color: #C0392B; }
-        .btn-rate-2 { background-color: var(--color-learning); flex: 1; padding: 15px 10px; }
-        .btn-rate-2:hover { background-color: #D35400; }
-        .btn-rate-3 { background-color: var(--color-mastered); flex: 1; padding: 15px 10px; }
-        .btn-rate-3:hover { background-color: #27AE60; }
+        .rate-controls.visible {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+        .btn-rate-1 { background-color: #DC2626; padding: 14px 12px; font-size: 0.94rem; border-radius: 12px; }
+        .btn-rate-1:hover { background-color: #B91C1C; }
+        .btn-rate-2 { background-color: #D97706; padding: 14px 12px; font-size: 0.94rem; border-radius: 12px; }
+        .btn-rate-2:hover { background-color: #B45309; }
+        .btn-rate-3 { background-color: #16A34A; padding: 14px 12px; font-size: 0.94rem; border-radius: 12px; }
+        .btn-rate-3:hover { background-color: #15803D; }
 
-        .shortcut-hint { font-size: 0.75rem; opacity: 0.7; margin-left: 5px; }
+        .shortcut-hint {
+            font-size: 0.72rem;
+            opacity: 0.8;
+            background: rgba(0, 0, 0, 0.18);
+            padding: 2px 6px;
+            border-radius: 5px;
+        }
+
+        .shortcuts-bar {
+            margin-top: 14px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .shortcuts-bar kbd {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            padding: 1px 6px;
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 0.74rem;
+            color: var(--text);
+        }
 
         /* PANTALLA DE RESUMEN */
         #summary-screen {
-            display: none; width: 100%; background: white; padding: 40px 20px;
-            border-radius: var(--border-radius); box-shadow: 0 10px 20px rgba(0,0,0,0.1); text-align: center;
+            display: none;
+            width: 100%;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 40px 24px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
         }
-        #summary-screen h2 { color: var(--primary-color); margin-bottom: 20px; font-size: 2rem; }
-        #summary-screen p { font-size: 1.2rem; margin-bottom: 15px; color: #34495E; }
-        .summary-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-top: 30px; }
+        #summary-screen h2 { color: var(--accent); margin-bottom: 14px; font-size: 1.85rem; }
+        #summary-screen p { font-size: 1.08rem; margin-bottom: 10px; color: var(--text-muted); }
+        #summary-screen strong { color: var(--text); }
+        .summary-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
         /* MODO EDICIÓN */
         #edit-mode { display: none; width: 100%; }
-        .editor-container { width: 100%; background: var(--card-bg); padding: 20px; border-radius: var(--border-radius); box-shadow: 0 6px 12px var(--shadow-color); margin-bottom: 20px; }
-        .editor-help { font-size: 14px; color: #7F8C8D; margin-bottom: 15px; line-height: 1.4; }
-        textarea { width: 100%; height: 400px; padding: 15px; font-family: 'Courier New', Courier, monospace; font-size: 14px; border: 2px solid #BDC3C7; border-radius: 8px; resize: vertical; box-sizing: border-box; background: #F9F9F9; }
-        textarea:focus { outline: none; border-color: var(--secondary-color); }
-        .editor-actions { display: flex; justify-content: flex-end; gap: 10px; }
+        .editor-container {
+            width: 100%;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 14px;
+        }
+        .editor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .editor-help { font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; }
+        textarea {
+            width: 100%;
+            height: 420px;
+            padding: 14px;
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 13.5px;
+            line-height: 1.5;
+            border: 1.5px solid var(--border);
+            border-radius: 10px;
+            resize: vertical;
+            background: var(--surface-2);
+            color: var(--text);
+        }
+        textarea:focus { outline: none; border-color: var(--accent); }
+        .editor-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; }
+
+        /* OVERLAY GLOBAL DRAG & DROP */
+        .global-drop-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 20px;
+            pointer-events: none;
+        }
+        .global-drop-overlay.active { display: flex; }
+        .global-drop-box {
+            border: 2.5px dashed #FFFFFF;
+            border-radius: 20px;
+            padding: 44px 36px;
+            text-align: center;
+            color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .global-drop-box h2 { font-size: 1.5rem; margin-bottom: 8px; }
+
+        @media (max-width: 640px) {
+            body { padding: 14px 10px 28px; }
+            .app-header { flex-direction: column; align-items: stretch; text-align: center; }
+            .brand h1 { justify-content: center; font-size: 1.45rem; }
+            .header-actions { justify-content: center; }
+            .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .card-face { padding: 18px 16px 16px; }
+            .headword-lg { font-size: 1.65rem; }
+            .rate-controls { grid-template-columns: 1fr; }
+            .shortcuts-bar { display: none; }
+        }
     </style>
 </head>
-<body>
-
-    <header>
-        <h1>🇨🇳 Flashcards Chino</h1>
-        <p class="subtitle">Aprendizaje Inteligente con Repetición Espaciada</p>
-    </header>
+<body data-deck="chinese">
 
     <div class="main-container">
 
-        <!-- ESTADO DE CARGA AUTOMÁTICA -->
+        <!-- CABECERA -->
+        <header class="app-header">
+            <div class="brand">
+                <h1 id="page-title">🇨🇳 Flashcards Chino</h1>
+                <p class="subtitle" id="page-subtitle">Repetición Espaciada Leitner • anki.txt</p>
+            </div>
+            <div class="header-actions">
+                <button type="button" class="icon-btn" id="btn-reverse" onclick="toggleReverse()" title="Invertir frente y reverso [I]">
+                    ⇄ Invertir
+                </button>
+                <button type="button" class="icon-btn" id="btn-theme" onclick="toggleTheme()" title="Cambiar tema claro/oscuro">
+                    🌙 Oscuro
+                </button>
+            </div>
+        </header>
+
+        <!-- SELECTOR DE MAZOS -->
+        <nav class="deck-switcher" aria-label="Selector de mazo">
+            <div class="deck-tabs" id="deck-tabs">
+                <button type="button" class="deck-tab active" data-deck-id="chinese" onclick="selectDeck('chinese')">
+                    🇨🇳 Chino <span class="deck-file-hint">anki.txt</span>
+                </button>
+                <button type="button" class="deck-tab" data-deck-id="japanese" onclick="selectDeck('japanese')">
+                    🇯🇵 Japonés <span class="deck-file-hint">japanese.txt</span>
+                </button>
+                <button type="button" class="deck-tab" data-deck-id="korean" onclick="selectDeck('korean')">
+                    🇰🇷 Coreano <span class="deck-file-hint">korean.txt</span>
+                </button>
+            </div>
+            <button type="button" class="deck-tab-upload" onclick="document.getElementById('customFileInput').click()" title="Cargar un archivo .txt propio">
+                📤 Subir .txt
+            </button>
+            <input type="file" id="customFileInput" accept=".txt,.tsv" style="display:none;">
+        </nav>
+
+        <!-- ESTADO DE CARGA -->
         <div class="loading-zone" id="loading-zone">
-            <p>⏳ Cargando <code>anki.txt</code> del repositorio...</p>
+            <p id="loading-text">⏳ Cargando <code>anki.txt</code>...</p>
         </div>
 
-        <!-- ZONA DE CARGA MANUAL (solo se muestra si falla el fetch automático) -->
+        <!-- ZONA DE CARGA MANUAL (respaldo si falla el fetch) -->
         <div class="file-upload-zone" id="drop-zone" style="display:none;" onclick="document.getElementById('fileInput').click()">
             <div class="load-error" id="load-error"></div>
             <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
-            <p>Arrastra tu archivo (.txt) de Anki aquí</p>
-            <p>o haz clic para buscarlo</p>
+            <p>Arrastra tu archivo (.txt) aquí o haz clic para seleccionarlo</p>
 
             <div class="format-help">
-                <strong>💡 Formato requerido del archivo:</strong><br><br>
-                1. El archivo debe ser de texto plano (<code>.txt</code>).<br>
-                2. Cada tarjeta debe tener dos columnas separadas por una <strong>tabulación</strong>:<br>
-                &nbsp;&nbsp;&nbsp;Cara frontal <code>[Tab]</code> Cara posterior<br>
-                3. Deja una <strong>línea en blanco</strong> entre cada tarjeta.<br>
+                <strong>💡 Formatos compatibles:</strong><br><br>
+                1. Texto plano (<code>.txt</code>) con columnas separadas por <strong>tabulación</strong> (<code>[Tab]</code>).<br>
+                2. Compatible tanto con tarjetas separadas por <strong>línea en blanco</strong> (formato <code>anki.txt</code>) como una tarjeta por línea (TSV).<br>
+                3. Soporta <code>\n</code> para saltos de línea dentro de una tarjeta y campos entrecomillados.<br>
 
                 <div class="example">
-                    <em>Ejemplo:</em><br>
-                    Hola <code>[Tabulador]</code> 你好 (nǐ hǎo)<br>
+                    <em>Ejemplo (formato anki.txt):</em><br>
+                    Hola <code>[Tab]</code> 你好 (nǐ hǎo)<br>
                     <br>
-                    Adiós <code>[Tabulador]</code> 再见 (zàijiàn)
+                    Adiós <code>[Tab]</code> 再见 (zàijiàn)
                 </div>
             </div>
 
-            <input type="file" id="fileInput" accept=".txt">
+            <input type="file" id="fileInput" accept=".txt,.tsv">
         </div>
 
-        <!-- PANELES DE MODO -->
+        <!-- PANEL DE CONTROLES -->
         <div class="controls-panel" id="controls-panel">
-            <button class="btn-secondary" onclick="showMode('practice')">📚 Práctica</button>
-            <button class="btn-secondary" onclick="showMode('edit')">✏️ Edición</button>
-            <button class="btn-success" onclick="reviewMastered()">🌟 Repasar Dominadas</button>
-            <button class="btn-info" onclick="reviewNotMastered()">📉 Repasar No Dominadas</button>
-            <button class="btn-accent" onclick="promptRestart()">🔄 Reiniciar Todo</button>
+            <button type="button" class="btn-pill active" id="btn-mode-practice" onclick="showMode('practice')">📚 Práctica</button>
+            <button type="button" class="btn-pill" id="btn-mode-edit" onclick="showMode('edit')">✏️ Edición</button>
+            <button type="button" class="btn-pill" onclick="reviewNotMastered()">📉 Repasar No Dominadas</button>
+            <button type="button" class="btn-pill" onclick="reviewMastered()">🌟 Repasar Dominadas</button>
+            <button type="button" class="btn-pill" onclick="promptRestart()">🔄 Reiniciar Mazo</button>
         </div>
 
         <!-- BARRA DE ESTADÍSTICAS -->
         <div class="stats-container" id="stats-container">
             <div class="stats-bar">
-                <span class="stat-new">🔵 Nuevas: <span id="count-new">0</span></span>
-                <span class="stat-learning">🟠 Aprendiendo: <span id="count-learning">0</span></span>
-                <span class="stat-mastered">🟢 Dominadas: <span id="count-mastered">0</span></span>
+                <span class="stat-chip stat-new">🔵 Nuevas: <span id="count-new">0</span></span>
+                <span class="stat-chip stat-learning">🟠 Aprendiendo: <span id="count-learning">0</span></span>
+                <span class="stat-chip stat-mastered">🟢 Dominadas: <span id="count-mastered">0</span></span>
+                <span class="stat-chip stat-queue">📋 En cola: <span id="count-queue">0</span></span>
             </div>
             <div class="progress-bg">
-                <div class="progress-fill" id="progress-bar"></div>
+                <div class="progress-fill-mastered" id="progress-bar-mastered"></div>
+                <div class="progress-fill-learning" id="progress-bar-learning"></div>
             </div>
         </div>
 
@@ -259,79 +958,159 @@
         <div id="practice-mode">
 
             <div class="card-perspective-container" id="card-area">
-                <div class="flashcard" id="flashcard" onclick="flipCard()">
+                <div class="flashcard" id="flashcard" onclick="flipCard(event)">
 
-                    <!-- Frente (Español) -->
+                    <!-- Frente -->
                     <div class="card-face front-face">
-                        <div id="card-content-front">Cargando...</div>
-                        <span class="hint-flip" id="hint-front">
-                            <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"></path></svg>
-                            Clic o [Espacio] para voltear
-                        </span>
+                        <div class="card-face-header">
+                            <span class="card-pill" id="front-pill">Frente</span>
+                            <span class="card-id-badge" id="front-id-badge"></span>
+                        </div>
+                        <div class="card-body" id="card-content-front">Cargando...</div>
+                        <div class="card-face-footer">
+                            <button type="button" class="btn-audio" id="btn-audio-front" onclick="playAudio(event, 'front')" title="Escuchar pronunciación [A]" style="display:none;">
+                                <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
+                                Escuchar
+                            </button>
+                            <span class="hint-flip" id="hint-front">
+                                Clic o [Espacio] para voltear
+                            </span>
+                        </div>
                     </div>
 
-                    <!-- Reverso (Chino) -->
+                    <!-- Reverso -->
                     <div class="card-face back-face">
-                        <div id="card-content-back">Cargando...</div>
-
-                        <button class="btn-audio" onclick="playAudio(event)" title="Escuchar pronunciación">
-                            <svg viewBox="0 0 24 24" fill="white"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
-                        </button>
+                        <div class="card-face-header">
+                            <span class="card-pill" id="back-pill">Respuesta</span>
+                            <span class="card-id-badge" id="back-id-badge"></span>
+                        </div>
+                        <div class="card-body" id="card-content-back">Cargando...</div>
+                        <div class="card-face-footer">
+                            <button type="button" class="btn-audio" id="btn-audio-back" onclick="playAudio(event, 'back')" title="Escuchar pronunciación [A]">
+                                <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg>
+                                Escuchar
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Botones de Calificación (Ocultos hasta voltear) -->
+            <!-- Botones de Calificación (Leitner) -->
             <div class="rate-controls" id="rate-controls">
-                <button class="btn-rate-1" onclick="rateCard(1, event)">😕 No lo sabía <span class="shortcut-hint">[1]</span></button>
-                <button class="btn-rate-2" onclick="rateCard(2, event)">🤔 Dudé <span class="shortcut-hint">[2]</span></button>
-                <button class="btn-rate-3" onclick="rateCard(3, event)">😄 Lo sabía <span class="shortcut-hint">[3]</span></button>
+                <button type="button" class="btn-rate-1" onclick="rateCard(1, event)">😕 No lo sabía <span class="shortcut-hint">1</span></button>
+                <button type="button" class="btn-rate-2" onclick="rateCard(2, event)">🤔 Dudé <span class="shortcut-hint">2</span></button>
+                <button type="button" class="btn-rate-3" onclick="rateCard(3, event)">😄 Lo sabía <span class="shortcut-hint">3</span></button>
+            </div>
+
+            <div class="shortcuts-bar">
+                <span><kbd>Espacio</kbd> Voltear</span>
+                <span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> Calificar</span>
+                <span><kbd>A</kbd> Audio</span>
+                <span><kbd>I</kbd> Invertir</span>
             </div>
         </div>
 
         <!-- PANTALLA DE RESUMEN -->
         <div id="summary-screen">
-            <h2>¡Cola de estudio vacía! 🎉</h2>
-            <p>Has dominado <strong><span id="final-mastered">0</span></strong> de <span id="final-total">0</span> tarjetas hoy.</p>
-
+            <h2>¡Cola de estudio completada! 🎉</h2>
+            <p>Has dominado <strong><span id="final-mastered">0</span></strong> de <span id="final-total">0</span> tarjetas en este mazo.</p>
             <p id="summary-learning-msg">Quedan <strong style="color: var(--color-learning);"><span id="final-learning">0</span></strong> tarjetas por reforzar.</p>
 
             <div class="summary-actions">
-                <button class="btn-primary" id="btn-review-diff" onclick="reviewDifficult()">🤔 Repasar solo difíciles</button>
-                <button class="btn-success" id="btn-review-mastered-summary" onclick="reviewMastered()">🌟 Repasar dominadas</button>
-                <button class="btn-info" id="btn-review-not-mastered-summary" onclick="reviewNotMastered()">📉 Repasar no dominadas</button>
-                <button class="btn-secondary" onclick="restartAll()">🔄 Rebarajar todo el mazo</button>
+                <button type="button" class="btn-primary" id="btn-review-diff" onclick="reviewDifficult()">🤔 Repasar difíciles</button>
+                <button type="button" class="btn-success" id="btn-review-mastered-summary" onclick="reviewMastered()">🌟 Repasar dominadas</button>
+                <button type="button" class="btn-info" id="btn-review-not-mastered-summary" onclick="reviewNotMastered()">📉 Repasar no dominadas</button>
+                <button type="button" class="btn-secondary" onclick="restartAll()">🔄 Rebarajar todo</button>
             </div>
         </div>
 
         <!-- MODO EDICIÓN -->
         <div id="edit-mode">
             <div class="editor-container">
-                <p class="editor-help">Edita tu mazo directamente. Usa <b>[Tabulador]</b> para separar frente y reverso. Deja líneas vacías entre tarjetas.<br>
-                Nota: esto solo cambia el mazo en tu navegador; para que el cambio quede en la web publicada, descarga el archivo y actualiza <code>anki.txt</code> en tu repo de GitHub.</p>
-                <textarea id="editor"></textarea>
+                <div class="editor-header">
+                    <p class="editor-help">
+                        Editando <strong id="editor-filename-label">anki.txt</strong> (<span id="editor-card-count">0</span> tarjetas).
+                        Usa <b>[Tabulador]</b> para separar frente y reverso. Soporta formato con línea en blanco (<code>anki.txt</code>) o una tarjeta por línea.<br>
+                        Los cambios se aplican en tu navegador; descarga el archivo para actualizarlo en tu repositorio.
+                    </p>
+                </div>
+                <textarea id="editor" spellcheck="false"></textarea>
             </div>
             <div class="editor-actions">
-                <button class="btn-primary" onclick="saveChanges()">💾 Aplicar y Reiniciar</button>
-                <button class="btn-secondary" onclick="downloadFile()">⬇️ Descargar Archivo</button>
+                <button type="button" class="btn-primary" onclick="saveChanges()">💾 Aplicar y Reiniciar</button>
+                <button type="button" class="btn-secondary" onclick="downloadFile()">⬇️ Descargar <span id="download-filename-label">anki.txt</span></button>
             </div>
         </div>
 
     </div>
 
+    <!-- OVERLAY GLOBAL DE DRAG & DROP -->
+    <div class="global-drop-overlay" id="global-drop-overlay">
+        <div class="global-drop-box">
+            <h2>📄 Suelta tu archivo .txt aquí</h2>
+            <p>Se cargará automáticamente como mazo de práctica</p>
+        </div>
+    </div>
+
     <script>
-        // --- ESTADO DE LA APLICACIÓN ---
+        // --- CONFIGURACIÓN DE MAZOS ---
+        const BUILTIN_DECKS = {
+            chinese: {
+                id: 'chinese',
+                filename: 'anki.txt',
+                title: '🇨🇳 Flashcards Chino',
+                shortName: 'Chino',
+                lang: 'zh-CN',
+                flag: '🇨🇳'
+            },
+            japanese: {
+                id: 'japanese',
+                filename: 'japanese.txt',
+                title: '🇯🇵 Flashcards Japonés',
+                shortName: 'Japonés',
+                lang: 'ja-JP',
+                flag: '🇯🇵'
+            },
+            korean: {
+                id: 'korean',
+                filename: 'korean.txt',
+                title: '🇰🇷 Flashcards Coreano',
+                shortName: 'Coreano',
+                lang: 'ko-KR',
+                flag: '🇰🇷'
+            }
+        };
+
+        // --- ESTADO GLOBAL ---
+        let activeDeckId = 'chinese';
+        let activeDeckConfig = BUILTIN_DECKS.chinese;
+        let isReversed = false;
+        let isCardFlipped = false;
+
+        // Caché por mazo en sesión (conserva tarjetas, cola y rawText al cambiar entre idiomas)
+        const deckStates = {}; // deckId -> { rawText, cards, activeQueue, config }
+
         let cards = [];
         let activeQueue = [];
-        let isCardFlipped = false;
-        let rawFileContent = "";
+        let rawFileContent = '';
 
         // DOM Elements
+        const pageTitle = document.getElementById('page-title');
+        const pageSubtitle = document.getElementById('page-subtitle');
+        const btnReverse = document.getElementById('btn-reverse');
+        const btnTheme = document.getElementById('btn-theme');
+        const deckTabs = document.getElementById('deck-tabs');
+        const customFileInput = document.getElementById('customFileInput');
+
         const fileInput = document.getElementById('fileInput');
         const dropZone = document.getElementById('drop-zone');
         const loadingZone = document.getElementById('loading-zone');
+        const loadingText = document.getElementById('loading-text');
         const loadError = document.getElementById('load-error');
+
         const controlsPanel = document.getElementById('controls-panel');
+        const btnModePractice = document.getElementById('btn-mode-practice');
+        const btnModeEdit = document.getElementById('btn-mode-edit');
         const statsContainer = document.getElementById('stats-container');
         const practiceMode = document.getElementById('practice-mode');
         const editMode = document.getElementById('edit-mode');
@@ -341,46 +1120,641 @@
         const flashcardElement = document.getElementById('flashcard');
         const cardContentFront = document.getElementById('card-content-front');
         const cardContentBack = document.getElementById('card-content-back');
+        const frontPill = document.getElementById('front-pill');
+        const backPill = document.getElementById('back-pill');
+        const frontIdBadge = document.getElementById('front-id-badge');
+        const backIdBadge = document.getElementById('back-id-badge');
+        const btnAudioFront = document.getElementById('btn-audio-front');
+        const btnAudioBack = document.getElementById('btn-audio-back');
         const rateControls = document.getElementById('rate-controls');
         const hintFront = document.getElementById('hint-front');
         const editor = document.getElementById('editor');
+        const editorFilenameLabel = document.getElementById('editor-filename-label');
+        const editorCardCount = document.getElementById('editor-card-count');
+        const downloadFilenameLabel = document.getElementById('download-filename-label');
+        const globalDropOverlay = document.getElementById('global-drop-overlay');
 
-        // --- CARGA AUTOMÁTICA DESDE EL REPO (anki.txt) ---
-        const DECK_FILENAME = 'anki.txt';
+        // --- TEMA CLARO / OSCURO ---
+        function applyTheme(theme) {
+            if (theme === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                btnTheme.textContent = '☀️ Claro';
+            } else {
+                document.documentElement.removeAttribute('data-theme');
+                btnTheme.textContent = '🌙 Oscuro';
+            }
+            try { localStorage.setItem('leitner_theme', theme); } catch (_) {}
+        }
 
-        async function loadDeckFromRepo() {
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        }
+
+        function initTheme() {
+            let saved = null;
+            try { saved = localStorage.getItem('leitner_theme'); } catch (_) {}
+            if (saved === 'dark' || saved === 'light') {
+                applyTheme(saved);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                applyTheme('dark');
+            }
+        }
+
+        // --- PERSISTENCIA DE PROGRESO POR MAZO ---
+        function getProgressStorageKey(deckId) {
+            return `leitner_progress_v1_${deckId}`;
+        }
+
+        function hashCardKey(card) {
+            const str = `${card.front.slice(0, 60)}||${card.back.slice(0, 60)}`;
+            let h = 0;
+            for (let i = 0; i < str.length; i++) {
+                h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+            }
+            return String(h);
+        }
+
+        function saveProgressToStorage() {
+            if (!activeDeckId || activeDeckId === 'custom' || cards.length === 0) return;
             try {
-                // Se agrega un parámetro para evitar caché agresivo del navegador/CDN
+                const map = {};
+                let savedAny = false;
+                for (const c of cards) {
+                    if (c.status !== 'new' || c.streak > 0) {
+                        map[c.key] = [c.status === 'mastered' ? 2 : (c.status === 'learning' ? 1 : 0), c.streak];
+                        savedAny = true;
+                    }
+                }
+                if (savedAny) {
+                    localStorage.setItem(getProgressStorageKey(activeDeckId), JSON.stringify(map));
+                } else {
+                    localStorage.removeItem(getProgressStorageKey(activeDeckId));
+                }
+            } catch (_) {}
+        }
+
+        function restoreProgressFromStorage(deckId, parsedCards) {
+            if (!deckId || deckId === 'custom') return;
+            try {
+                const raw = localStorage.getItem(getProgressStorageKey(deckId));
+                if (!raw) return;
+                const map = JSON.parse(raw);
+                if (!map || typeof map !== 'object') return;
+                for (const c of parsedCards) {
+                    const entry = map[c.key];
+                    if (Array.isArray(entry)) {
+                        c.status = entry[0] === 2 ? 'mastered' : (entry[0] === 1 ? 'learning' : 'new');
+                        c.streak = Number(entry[1]) || 0;
+                    }
+                }
+            } catch (_) {}
+        }
+
+        function clearProgressFromStorage(deckId) {
+            if (!deckId || deckId === 'custom') return;
+            try { localStorage.removeItem(getProgressStorageKey(deckId)); } catch (_) {}
+        }
+
+        // --- PARSER UNIVERSAL DE ARCHIVOS .txt (formato anki.txt actual/futuro + TSV entrecomillado) ---
+        function parseDeckText(rawText) {
+            const text = String(rawText || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+            const records = [];
+            let currentFields = [];
+            let fieldBuf = '';
+            let inQuotes = false;
+            let atFieldStart = true;
+
+            const n = text.length;
+            for (let i = 0; i < n; i++) {
+                const ch = text[i];
+
+                if (inQuotes) {
+                    if (ch === '"') {
+                        if (i + 1 < n && text[i + 1] === '"') {
+                            fieldBuf += '"';
+                            i++;
+                        } else {
+                            inQuotes = false;
+                        }
+                    } else {
+                        fieldBuf += ch;
+                    }
+                    continue;
+                }
+
+                if (atFieldStart && ch === '"') {
+                    // Solo entrar en modo comillas TSV si existe una comilla de cierre seguida de \t, \n o fin de texto
+                    let look = i + 1;
+                    let validQuoted = false;
+                    while (look < n) {
+                        if (text[look] === '"') {
+                            if (look + 1 < n && text[look + 1] === '"') {
+                                look += 2;
+                                continue;
+                            }
+                            const nextCh = look + 1 < n ? text[look + 1] : '\n';
+                            if (nextCh === '\t' || nextCh === '\n') {
+                                validQuoted = true;
+                            }
+                            break;
+                        }
+                        if (text[look] === '\n') break;
+                        look++;
+                    }
+                    if (validQuoted) {
+                        inQuotes = true;
+                        atFieldStart = false;
+                        continue;
+                    }
+                }
+
+                if (ch === '\t') {
+                    currentFields.push(fieldBuf);
+                    fieldBuf = '';
+                    atFieldStart = true;
+                } else if (ch === '\n') {
+                    currentFields.push(fieldBuf);
+                    records.push(currentFields);
+                    currentFields = [];
+                    fieldBuf = '';
+                    atFieldStart = true;
+                } else {
+                    fieldBuf += ch;
+                    atFieldStart = false;
+                }
+            }
+            if (fieldBuf.length > 0 || currentFields.length > 0) {
+                currentFields.push(fieldBuf);
+                records.push(currentFields);
+            }
+
+            const result = [];
+            let idCounter = 0;
+            let prevWasBlank = true;
+
+            for (const row of records) {
+                const isBlank = row.length === 1 && !row[0].trim();
+                if (isBlank) {
+                    prevWasBlank = true;
+                    continue;
+                }
+
+                // Ignorar metadatos de exportación Anki (#separator:tab, #html:true, etc.)
+                if (row.length === 1 && /^#(separator|html|notetype|deck|columns|tags)/i.test(row[0].trim())) {
+                    continue;
+                }
+
+                if (row.length >= 2) {
+                    const front = row[0].trim();
+                    const back = row.slice(1).map(s => s.trim()).filter(Boolean).join(' ');
+                    if (front || back) {
+                        const card = {
+                            id: idCounter++,
+                            front,
+                            back,
+                            status: 'new',
+                            streak: 0
+                        };
+                        card.key = hashCardKey(card);
+                        result.push(card);
+                    }
+                    prevWasBlank = false;
+                } else if (!prevWasBlank && result.length > 0) {
+                    // Línea de continuación dentro de un bloque sin línea en blanco
+                    const extra = row[0].trim();
+                    if (extra) {
+                        const last = result[result.length - 1];
+                        last.back = `${last.back}\n${extra}`;
+                        last.key = hashCardKey(last);
+                    }
+                }
+            }
+
+            return result;
+        }
+
+        // --- DETECCIÓN Y FORMATEO INTELIGENTE DE TARJETAS ---
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function extractAnkiCardId(text) {
+            const m = String(text || '').match(/^\s*##(\d+)##\s*/);
+            if (m) {
+                return { badge: `#${m[1]}`, clean: text.slice(m[0].length).trim() };
+            }
+            return { badge: '', clean: String(text || '').trim() };
+        }
+
+        function formatMultilineProse(text, isBack) {
+            const lines = String(text || '')
+                .replace(/\\n/g, '\n')
+                .split('\n')
+                .map(l => l.trim())
+                .filter(Boolean);
+
+            if (lines.length === 0) return '';
+
+            return lines.map((line, idx) => {
+                let html = escapeHtml(line);
+
+                // Etiquetas tipo "Matiz:", "Ej:", "Estructura:", "Diferencia:", "Nota:"
+                html = html.replace(/^(Matiz|Ej|Ejemplo|Estructura|Diferencia|Nota|Uso|Sinónimo|Antónimo)\s*:\s*/i, (_, lbl) => {
+                    return `<span class="label-tag">${lbl}</span>`;
+                });
+
+                if (isBack && idx === 0) {
+                    // Destacar la palabra principal antes de paréntesis (ej: 母亲 (mǔ qīn), おきます (okimasu), 미안하다 (mianhada))
+                    const parenIdx = html.indexOf(' (');
+                    if (parenIdx > 0) {
+                        const head = html.slice(0, parenIdx);
+                        const rest = html.slice(parenIdx);
+                        return `<div class="meaning-main"><span class="back-highlight">${head}</span>${rest}</div>`;
+                    }
+                    return `<div class="meaning-main"><span class="back-highlight">${html}</span></div>`;
+                }
+
+                if (idx === 0) {
+                    return `<div class="meaning-main">${html}</div>`;
+                }
+                return `<div class="meta-line">${html}</div>`;
+            }).join('');
+        }
+
+        // Formato inteligente para japanese.txt actual (exportado de MSK N5)
+        function tryFormatJapaneseExport(text, isBack) {
+            if (!isBack) {
+                // Frente actual: "おきます     かぎをテーブルにおきます。"
+                const parts = text.split(/\s{3,}/).map(s => s.trim()).filter(Boolean);
+                if (parts.length === 2 && /[\u3040-\u30FF\u4E00-\u9FFF]/.test(parts[0])) {
+                    return {
+                        badge: 'JLPT N5',
+                        html: `<div class="headword-lg">${escapeHtml(parts[0])}</div>` +
+                              `<div class="sentence-box"><div class="sentence-jp-kr">${escapeHtml(parts[1])}</div></div>`
+                    };
+                }
+                return null;
+            }
+
+            // Reverso actual de japanese.txt: contiene "Press "C" or Tap" o bloques con \t\t + espacios largos
+            if (!/Press\s+"?C"?\s+or\s+Tap|\t\t|\s{6,}/.test(text)) {
+                return null;
+            }
+
+            let cleaned = text
+                .replace(/\s*Press\s+"?C"?\s+or\s+Tap:\s*Show Usage Note\s*/gi, '')
+                .replace(/\s*Notion\s*$/i, '')
+                .trim();
+
+            let mainPart = cleaned;
+            let notesPart = '';
+            const tabSplit = cleaned.split(/\t+/);
+            if (tabSplit.length >= 2) {
+                mainPart = tabSplit[0].trim();
+                notesPart = tabSplit.slice(1).join(' ').replace(/\s{2,}/g, ' ').trim();
+            }
+
+            const mainChunks = mainPart.split(/\s{3,}/).map(s => s.trim()).filter(Boolean);
+            let html = '';
+
+            if (mainChunks.length >= 2) {
+                html += `<div class="headword-lg">${escapeHtml(mainChunks[0])}</div>`;
+                html += `<div class="meaning-main">${escapeHtml(mainChunks[1])}</div>`;
+                if (mainChunks.length >= 3) {
+                    html += `<div class="sentence-box">` +
+                        `<div class="sentence-jp-kr">${escapeHtml(mainChunks[2])}</div>` +
+                        (mainChunks[3] ? `<div class="sentence-trans">${escapeHtml(mainChunks.slice(3).join(' — '))}</div>` : '') +
+                        `</div>`;
+                }
+            } else {
+                html += `<div class="meaning-main">${escapeHtml(mainPart)}</div>`;
+            }
+
+            if (notesPart) {
+                html += `<details class="card-details" onclick="event.stopPropagation()">` +
+                    `<summary>💡 Uso y desglose</summary>` +
+                    `<div class="card-details-body">${escapeHtml(notesPart)}</div>` +
+                    `</details>`;
+            }
+
+            return { badge: 'JLPT N5', html };
+        }
+
+        // Formato inteligente para korean.txt actual (exportado de VocabCraft TOPIK 1)
+        function tryFormatKoreanExport(text, isBack) {
+            if (!isBack) {
+                // Frente actual: "TOPIK 1 #1  미안하다 mianhada"
+                const m = text.match(/^(TOPIK\s+\d+\s+#[\d.]+)\s+([^\s]+)\s+(.+)$/i);
+                if (m) {
+                    const rankClean = m[1].replace(/#(\d+)\.\d+/, '#$1');
+                    return {
+                        badge: rankClean,
+                        html: `<div class="headword-lg">${escapeHtml(m[2])}</div>` +
+                              `<div class="reading-sub">${escapeHtml(m[3])}</div>`
+                    };
+                }
+                return null;
+            }
+
+            // Reverso actual: contiene "Reveal translation" o "Best experienced on vocabcraft.com"
+            if (!/Reveal translation|vocabcraft\.com|FormConjugationMeaning/i.test(text)) {
+                return null;
+            }
+
+            let cleaned = text.replace(/\s*Best experienced on vocabcraft\.com\s*$/i, '').trim();
+
+            // Separar tabla de conjugaciones si existe
+            let conjText = '';
+            const conjIdx = cleaned.indexOf('FormConjugationMeaning');
+            if (conjIdx !== -1) {
+                conjText = cleaned.slice(conjIdx + 'FormConjugationMeaning'.length).trim();
+                cleaned = cleaned.slice(0, conjIdx).trim();
+            }
+
+            // Separar encabezado (palabra + lectura + categoría) de definiciones "1. ..."
+            let headerPart = '';
+            let defsPart = cleaned;
+            const firstDefIdx = cleaned.search(/\s+1\.\s+/);
+            if (firstDefIdx !== -1) {
+                headerPart = cleaned.slice(0, firstDefIdx).trim();
+                defsPart = cleaned.slice(firstDefIdx).trim();
+            }
+
+            let html = '';
+            if (headerPart) {
+                const hm = headerPart.match(/^([^\s]+)\s+([a-zA-Z\-']+)(?:\s+(.+))?$/);
+                if (hm) {
+                    html += `<div class="headword-lg">${escapeHtml(hm[1])}</div>`;
+                    html += `<div class="reading-sub">${escapeHtml(hm[2])}${hm[3] ? ' · ' + escapeHtml(hm[3]) : ''}</div>`;
+                } else {
+                    html += `<div class="meaning-main">${escapeHtml(headerPart)}</div>`;
+                }
+            }
+
+            // Dividir definiciones numeradas (1. ... 2. ... 3. ...)
+            const defChunks = defsPart.split(/(?=(?:^|\s+)\d+\.\s+)/).map(s => s.trim()).filter(Boolean);
+            if (defChunks.length > 0) {
+                html += `<div class="def-list">`;
+                for (const chunk of defChunks) {
+                    const exSplit = chunk.split(/\s+Example\s+/);
+                    const meaning = exSplit[0].trim();
+                    let exHtml = '';
+                    if (exSplit[1]) {
+                        const revSplit = exSplit[1].split(/Reveal translation/i);
+                        const krEx = revSplit[0].trim();
+                        const restEx = revSplit[1] ? revSplit[1].trim() : '';
+                        exHtml = `<div class="def-example">` +
+                            `<div>${escapeHtml(krEx)}</div>` +
+                            (restEx ? `<div class="def-romaji">${escapeHtml(restEx)}</div>` : '') +
+                            `</div>`;
+                    }
+                    html += `<div class="def-item"><div class="def-meaning">${escapeHtml(meaning)}</div>${exHtml}</div>`;
+                }
+                html += `</div>`;
+            }
+
+            // Parsear conjugaciones conocidas en tabla limpia
+            if (conjText) {
+                const formNames = ['dictionary', 'present_polite', 'past_polite', 'future_polite', 'negative_polite', 'imperative_polite', 'attributive'];
+                const conjRegex = new RegExp(`(${formNames.join('|')})`, 'g');
+                const tokens = conjText.split(conjRegex).filter(s => s.trim());
+                const rows = [];
+                for (let i = 0; i < tokens.length; i++) {
+                    if (formNames.includes(tokens[i]) && tokens[i + 1]) {
+                        const form = tokens[i].replace(/_/g, ' ');
+                        const val = tokens[i + 1].trim();
+                        // Separar forma coreana (Hangul + espacios) del significado en inglés
+                        const km = val.match(/^([\uAC00-\uD7AF\s]+)(.*)$/);
+                        if (km) {
+                            rows.push({ form, conj: km[1].trim(), meaning: km[2].trim() });
+                        } else {
+                            rows.push({ form, conj: val, meaning: '' });
+                        }
+                        i++;
+                    }
+                }
+                if (rows.length > 0) {
+                    html += `<details class="card-details" onclick="event.stopPropagation()">` +
+                        `<summary>📐 Conjugaciones (${rows.length})</summary>` +
+                        `<table class="conj-table"><thead><tr><th>Forma</th><th>Coreano</th><th>Significado</th></tr></thead><tbody>` +
+                        rows.map(r => `<tr><td>${escapeHtml(r.form)}</td><td>${escapeHtml(r.conj)}</td><td>${escapeHtml(r.meaning)}</td></tr>`).join('') +
+                        `</tbody></table></details>`;
+                }
+            }
+
+            return { badge: 'TOPIK 1', html };
+        }
+
+        function renderCardSide(rawText, isBack) {
+            // 1. Intentar formato anki.txt con ##id## (si existe, siempre usar estilo anki.txt)
+            const ankiId = extractAnkiCardId(rawText);
+            if (ankiId.badge) {
+                return {
+                    badge: ankiId.badge,
+                    html: formatMultilineProse(ankiId.clean, isBack)
+                };
+            }
+
+            // 2. Intentar formatos actuales exportados de japanese.txt y korean.txt
+            const jp = tryFormatJapaneseExport(rawText, isBack);
+            if (jp) return jp;
+
+            const kr = tryFormatKoreanExport(rawText, isBack);
+            if (kr) return kr;
+
+            // 3. Formato estándar anki.txt (actual y futuro para los 3 idiomas)
+            return {
+                badge: '',
+                html: formatMultilineProse(rawText, isBack)
+            };
+        }
+
+        // --- AUDIO MULTILINGÜE (Chino, Japonés y Coreano) ---
+        function detectSpeechSegment(text, preferredLang) {
+            const raw = String(text || '');
+            const hasKana = /[\u3040-\u30FF]/.test(raw);
+            const hasHangul = /[\uAC00-\uD7AF]/.test(raw);
+            const hasHan = /[\u4E00-\u9FFF]/.test(raw);
+
+            // Extraer texto limpio según idioma detectado
+            if (preferredLang === 'ja-JP' || hasKana) {
+                // Para japanese.txt actual, priorizar palabra y oración antes de los apuntes largos
+                const headPart = raw.split(/\t+/)[0].replace(/Press\s+"?C"?\s+or\s+Tap.*/i, '');
+                const jpMatches = headPart.match(/[\u3040-\u30FF\u4E00-\u9FFFー。、！？]+/g);
+                if (jpMatches && jpMatches.length) {
+                    return { lang: 'ja-JP', text: jpMatches.slice(0, 2).join('、') };
+                }
+            }
+            if (preferredLang === 'ko-KR' || hasHangul) {
+                const headPart = raw.split(/FormConjugationMeaning/i)[0];
+                const krMatches = headPart.match(/[\uAC00-\uD7AF][ \uAC00-\uD7AF.?!]*/g);
+                if (krMatches && krMatches.length) {
+                    return { lang: 'ko-KR', text: krMatches.slice(0, 2).map(s => s.trim()).join(', ') };
+                }
+            }
+            if (preferredLang === 'zh-CN' || hasHan) {
+                const zhMatches = raw.match(/[\u4E00-\u9FFF]+/g);
+                if (zhMatches && zhMatches.length) {
+                    return { lang: 'zh-CN', text: zhMatches.join(', ') };
+                }
+            }
+            return null;
+        }
+
+        function hasTargetScript(text) {
+            return /[\u3040-\u30FF\uAC00-\uD7AF\u4E00-\u9FFF]/.test(String(text || ''));
+        }
+
+        function playAudio(event, preferredSide) {
+            if (event) event.stopPropagation();
+            if (activeQueue.length === 0 || !('speechSynthesis' in window)) return;
+
+            const card = cards[activeQueue[0]];
+            const frontText = isReversed ? card.back : card.front;
+            const backText = isReversed ? card.front : card.back;
+
+            const primaryText = preferredSide === 'front' ? frontText : backText;
+            const fallbackText = preferredSide === 'front' ? backText : frontText;
+
+            const preferredLang = activeDeckConfig ? activeDeckConfig.lang : null;
+            let speech = detectSpeechSegment(primaryText, preferredLang);
+            if (!speech) {
+                speech = detectSpeechSegment(fallbackText, preferredLang);
+            }
+            if (!speech) {
+                const cleanFallback = primaryText.replace(/\\n/g, ' ').replace(/##\d+##/g, '').trim();
+                if (!cleanFallback) return;
+                speech = { lang: preferredLang || 'es-ES', text: cleanFallback.slice(0, 140) };
+            }
+
+            const utterance = new SpeechSynthesisUtterance(speech.text);
+            utterance.lang = speech.lang;
+            utterance.rate = 0.88;
+
+            window.speechSynthesis.cancel();
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // --- CARGA Y CAMBIO DE MAZOS ---
+        function updateDeckTabHighlight(deckId) {
+            document.body.setAttribute('data-deck', deckId);
+            deckTabs.querySelectorAll('.deck-tab').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-deck-id') === deckId);
+            });
+        }
+
+        function updateHeaderUI() {
+            pageTitle.textContent = activeDeckConfig.title;
+            pageSubtitle.textContent = `Repetición Espaciada Leitner • ${activeDeckConfig.filename} (${cards.length} tarjetas)`;
+            document.title = `${activeDeckConfig.title} — Leitner`;
+            editorFilenameLabel.textContent = activeDeckConfig.filename;
+            downloadFilenameLabel.textContent = activeDeckConfig.filename;
+            editorCardCount.textContent = cards.length;
+        }
+
+        function activateLoadedDeck(deckId, config, rawText, parsedCards, existingQueue) {
+            activeDeckId = deckId;
+            activeDeckConfig = config;
+            rawFileContent = rawText;
+            cards = parsedCards;
+
+            if (existingQueue) {
+                activeQueue = existingQueue;
+            } else {
+                // Poner en cola las tarjetas que todavía no están dominadas (si todas están dominadas, rebarajar todo)
+                activeQueue = [];
+                cards.forEach((c, idx) => {
+                    if (c.status !== 'mastered') activeQueue.push(idx);
+                });
+                if (activeQueue.length === 0 && cards.length > 0) {
+                    cards.forEach((_, idx) => activeQueue.push(idx));
+                }
+                shuffleArray(activeQueue);
+            }
+
+            deckStates[deckId] = {
+                rawText: rawFileContent,
+                cards,
+                activeQueue,
+                config
+            };
+
+            editor.value = rawFileContent;
+            updateDeckTabHighlight(deckId);
+            updateHeaderUI();
+
+            loadingZone.style.display = 'none';
+            dropZone.style.display = 'none';
+            controlsPanel.style.display = 'flex';
+            statsContainer.style.display = 'flex';
+
+            updateDisplayState();
+            showMode('practice');
+        }
+
+        async function selectDeck(deckId) {
+            const config = BUILTIN_DECKS[deckId];
+            if (!config) return;
+
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
+            // Si ya lo cargamos en esta sesión, cambiar instantáneamente preservando la cola actual
+            if (deckStates[deckId]) {
+                const st = deckStates[deckId];
+                activateLoadedDeck(deckId, st.config, st.rawText, st.cards, st.activeQueue);
+                return;
+            }
+
+            activeDeckId = deckId;
+            activeDeckConfig = config;
+            updateDeckTabHighlight(deckId);
+            pageTitle.textContent = config.title;
+            pageSubtitle.textContent = `Cargando ${config.filename}...`;
+
+            loadingText.innerHTML = `⏳ Cargando <code>${config.filename}</code>...`;
+            loadingZone.style.display = 'block';
+            dropZone.style.display = 'none';
+            practiceMode.style.display = 'none';
+            editMode.style.display = 'none';
+            summaryScreen.style.display = 'none';
+            controlsPanel.style.display = 'none';
+            statsContainer.style.display = 'none';
+
+            try {
                 const controller = new AbortController();
-                const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 segundos de timeout
-                
-                const response = await fetch(`${DECK_FILENAME}?v=${Date.now()}`, { 
+                const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+                const response = await fetch(`${config.filename}?v=${Date.now()}`, {
                     cache: 'no-store',
                     signal: controller.signal
                 });
                 clearTimeout(timeoutId);
-                
+
                 if (!response.ok) {
                     throw new Error(`HTTP ${response.status}`);
                 }
                 const text = await response.text();
                 if (!text.trim()) {
-                    throw new Error('El archivo anki.txt está vacío');
+                    throw new Error(`El archivo ${config.filename} está vacío`);
                 }
-                rawFileContent = text;
-                editor.value = rawFileContent;
-                loadingZone.style.display = 'none';
-                dropZone.style.display = 'none';
-                controlsPanel.style.display = 'flex';
-                statsContainer.style.display = 'flex';
-                parseAndStart(rawFileContent);
-                showMode('practice');
+
+                const parsed = parseDeckText(text);
+                if (parsed.length === 0) {
+                    throw new Error(`No se encontraron tarjetas válidas en ${config.filename}`);
+                }
+
+                restoreProgressFromStorage(deckId, parsed);
+                activateLoadedDeck(deckId, config, text, parsed, null);
             } catch (err) {
-                console.warn('No se pudo cargar anki.txt automáticamente:', err);
+                console.warn(`No se pudo cargar ${config.filename}:`, err);
                 showManualUpload(
-                    `No se pudo cargar "${DECK_FILENAME}" automáticamente (${err.message}). ` +
-                    `Verifica que el archivo exista en la raíz del repositorio junto a este index.html, ` +
-                    `o sube tu mazo manualmente abajo.`
+                    `No se pudo cargar "${config.filename}" automáticamente (${err.message}). ` +
+                    `Verifica que el archivo exista junto a index.html, o sube tu archivo .txt manualmente abajo.`
                 );
             }
         }
@@ -394,70 +1768,79 @@
             }
         }
 
-        window.addEventListener('DOMContentLoaded', loadDeckFromRepo);
-
-        // --- CARGA MANUAL (respaldo: drag & drop / selector de archivo) ---
-
-        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eName => {
-            dropZone.addEventListener(eName, preventDefaults, false);
-            document.body.addEventListener(eName, preventDefaults, false);
-        });
-        ['dragenter', 'dragover'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.add('dragover'), false));
-        ['dragleave', 'drop'].forEach(eName => dropZone.addEventListener(eName, () => dropZone.classList.remove('dragover'), false));
-        dropZone.addEventListener('drop', handleDrop, false);
-
-        function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
-        function handleDrop(e) { const file = e.dataTransfer.files[0]; if (file) handleFile(file); }
-        fileInput.addEventListener('change', e => { const file = e.target.files[0]; if (file) handleFile(file); });
-
-        function handleFile(file) {
-            if (file.type !== "text/plain") { alert("Sube un archivo .txt"); return; }
+        function handleCustomFile(file) {
+            if (!file) return;
+            if (!/\.(txt|tsv)$/i.test(file.name) && file.type !== 'text/plain') {
+                alert('Por favor sube un archivo de texto (.txt o .tsv).');
+                return;
+            }
             const reader = new FileReader();
-            reader.onload = function(e) {
-                rawFileContent = e.target.result;
-                editor.value = rawFileContent;
-                dropZone.style.display = 'none';
-                controlsPanel.style.display = 'flex';
-                statsContainer.style.display = 'flex';
-                parseAndStart(rawFileContent);
-                showMode('practice');
+            reader.onload = function (e) {
+                const text = e.target.result;
+                const parsed = parseDeckText(text);
+                if (parsed.length === 0) {
+                    alert('No se encontraron tarjetas válidas (separadas por tabulador) en este archivo.');
+                    return;
+                }
+                const cleanName = file.name.replace(/\.(txt|tsv)$/i, '');
+                const lower = file.name.toLowerCase();
+                let lang = null;
+                let flag = '📄';
+                if (lower.includes('japan') || lower.includes('jp')) { lang = 'ja-JP'; flag = '🇯🇵'; }
+                else if (lower.includes('korea') || lower.includes('kr')) { lang = 'ko-KR'; flag = '🇰🇷'; }
+                else if (lower.includes('chin') || lower.includes('anki')) { lang = 'zh-CN'; flag = '🇨🇳'; }
+
+                const customCfg = {
+                    id: 'custom',
+                    filename: file.name,
+                    title: `${flag} ${cleanName}`,
+                    shortName: cleanName,
+                    lang,
+                    flag
+                };
+                activateLoadedDeck('custom', customCfg, text, parsed, null);
             };
-            reader.readAsText(file);
+            reader.readAsText(file, 'utf-8');
         }
 
+        // --- EVENTOS DE CARGA Y DRAG & DROP ---
+        customFileInput.addEventListener('change', (e) => {
+            const f = e.target.files[0];
+            if (f) handleCustomFile(f);
+            e.target.value = '';
+        });
+        fileInput.addEventListener('change', (e) => {
+            const f = e.target.files[0];
+            if (f) handleCustomFile(f);
+            e.target.value = '';
+        });
+
+        let dragDepth = 0;
+        function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(ev => window.addEventListener(ev, preventDefaults, false));
+        window.addEventListener('dragenter', (e) => {
+            if (e.dataTransfer && Array.from(e.dataTransfer.types || []).includes('Files')) {
+                dragDepth++;
+                globalDropOverlay.classList.add('active');
+            }
+        });
+        window.addEventListener('dragleave', () => {
+            dragDepth = Math.max(0, dragDepth - 1);
+            if (dragDepth === 0) globalDropOverlay.classList.remove('active');
+        });
+        window.addEventListener('drop', (e) => {
+            dragDepth = 0;
+            globalDropOverlay.classList.remove('active');
+            const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+            if (f) handleCustomFile(f);
+        });
+
+        // --- LÓGICA LEITNER ---
         function shuffleArray(array) {
             for (let i = array.length - 1; i > 0; i--) {
                 const j = Math.floor(Math.random() * (i + 1));
                 [array[i], array[j]] = [array[j], array[i]];
             }
-        }
-
-        // --- LÓGICA LEITNER ---
-
-        function parseAndStart(text) {
-            cards = [];
-            activeQueue = [];
-            const blocks = text.split(/\n\s*\n/);
-
-            let idCounter = 0;
-            blocks.forEach(block => {
-                if (!block.trim()) return;
-                const parts = block.split('\t');
-                if (parts.length >= 2) {
-                    cards.push({
-                        id: idCounter++,
-                        front: parts[0].trim(),
-                        back: parts[1].trim(),
-                        status: 'new',
-                        streak: 0
-                    });
-                }
-            });
-
-            cards.forEach((c, i) => activeQueue.push(i));
-            shuffleArray(activeQueue);
-
-            updateDisplayState();
         }
 
         function getStats() {
@@ -469,66 +1852,86 @@
 
         function updateDisplayState() {
             const stats = getStats();
-            document.getElementById('count-new').innerText = stats.new;
-            document.getElementById('count-learning').innerText = stats.learning;
-            document.getElementById('count-mastered').innerText = stats.mastered;
+            document.getElementById('count-new').textContent = stats.new;
+            document.getElementById('count-learning').textContent = stats.learning;
+            document.getElementById('count-mastered').textContent = stats.mastered;
+            document.getElementById('count-queue').textContent = activeQueue.length;
 
             const total = cards.length;
-            const percentage = total === 0 ? 0 : (stats.mastered / total) * 100;
-            document.getElementById('progress-bar').style.width = `${percentage}%`;
+            const masteredPct = total === 0 ? 0 : (stats.mastered / total) * 100;
+            const learningPct = total === 0 ? 0 : (stats.learning / total) * 100;
+            document.getElementById('progress-bar-mastered').style.width = `${masteredPct}%`;
+            document.getElementById('progress-bar-learning').style.width = `${learningPct}%`;
 
             if (activeQueue.length === 0) {
                 showSummaryScreen(stats, total);
-            } else {
-                summaryScreen.style.display = 'none';
-                cardArea.style.display = 'block';
-
-                const currentCard = cards[activeQueue[0]];
-                cardContentFront.innerHTML = formatHTML(currentCard.front);
-                cardContentBack.innerHTML = formatHTML(currentCard.back, true);
-
-                isCardFlipped = false;
-                flashcardElement.classList.remove('flipped');
-                rateControls.classList.remove('visible');
-                hintFront.style.opacity = '1';
+                return;
             }
+
+            summaryScreen.style.display = 'none';
+            cardArea.style.display = 'block';
+
+            const currentCard = cards[activeQueue[0]];
+            const frontRaw = isReversed ? currentCard.back : currentCard.front;
+            const backRaw = isReversed ? currentCard.front : currentCard.back;
+
+            const frontRendered = renderCardSide(frontRaw, isReversed);
+            const backRendered = renderCardSide(backRaw, !isReversed);
+
+            cardContentFront.innerHTML = frontRendered.html;
+            cardContentBack.innerHTML = backRendered.html;
+
+            frontPill.textContent = isReversed ? 'Reverso (Invertido)' : 'Pregunta';
+            backPill.textContent = isReversed ? 'Frente (Invertido)' : 'Respuesta';
+
+            const badge = frontRendered.badge || backRendered.badge || `#${currentCard.id + 1}`;
+            frontIdBadge.textContent = badge;
+            backIdBadge.textContent = badge;
+
+            // Mostrar botón de audio en el frente si el frente contiene texto del idioma objetivo
+            btnAudioFront.style.display = hasTargetScript(frontRaw) ? 'inline-flex' : 'none';
+
+            isCardFlipped = false;
+            flashcardElement.classList.remove('flipped');
+            rateControls.classList.remove('visible');
+            hintFront.style.opacity = '1';
         }
 
         function rateCard(rating, event) {
             if (event) event.stopPropagation();
             if (!isCardFlipped || activeQueue.length === 0) return;
 
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
             const cardIndex = activeQueue.shift();
             const card = cards[cardIndex];
 
-            // Botón 1: Fallo completo. Se degrada a aprendiendo.
             if (rating === 1) {
                 card.status = 'learning';
                 card.streak = 0;
                 activeQueue.splice(Math.min(3, activeQueue.length), 0, cardIndex);
-            }
-            // Botón 2: Duda. Se degrada a aprendiendo pero reaparece un poco más tarde.
-            else if (rating === 2) {
+            } else if (rating === 2) {
                 card.status = 'learning';
                 card.streak = 0;
                 activeQueue.splice(Math.min(8, activeQueue.length), 0, cardIndex);
-            }
-            // Botón 3: Éxito.
-            else if (rating === 3) {
-                // Si es nueva o YA estaba dominada (por ejemplo en modo repaso)
+            } else if (rating === 3) {
                 if (card.status === 'new' || card.status === 'mastered') {
                     card.status = 'mastered';
-                    // Sale de la cola y no se reinserta.
                 } else {
                     card.streak++;
                     if (card.streak >= 2) {
-                        card.status = 'mastered'; // Sale de la cola
+                        card.status = 'mastered';
                     } else {
                         card.status = 'learning';
-                        activeQueue.splice(Math.min(15, activeQueue.length), 0, cardIndex); // Vuelve a aparecer lejos
+                        activeQueue.splice(Math.min(15, activeQueue.length), 0, cardIndex);
                     }
                 }
             }
+
+            if (deckStates[activeDeckId]) {
+                deckStates[activeDeckId].activeQueue = activeQueue;
+            }
+            saveProgressToStorage();
 
             flashcardElement.classList.remove('flipped');
             isCardFlipped = false;
@@ -536,116 +1939,107 @@
 
             setTimeout(() => {
                 updateDisplayState();
-            }, 250);
+            }, 240);
         }
 
-        // --- PANTALLA DE RESUMEN Y FLUJOS ---
+        function toggleReverse() {
+            isReversed = !isReversed;
+            btnReverse.classList.toggle('active', isReversed);
+            btnReverse.textContent = isReversed ? '⇄ Invertido' : '⇄ Invertir';
+            if (cards.length > 0 && activeQueue.length > 0) {
+                updateDisplayState();
+            }
+        }
 
+        // --- PANTALLA DE RESUMEN Y REPASOS ---
         function showSummaryScreen(stats, total) {
             cardArea.style.display = 'none';
             rateControls.classList.remove('visible');
             summaryScreen.style.display = 'block';
 
-            document.getElementById('final-mastered').innerText = stats.mastered;
-            document.getElementById('final-total').innerText = total;
-            document.getElementById('final-learning').innerText = stats.learning;
+            document.getElementById('final-mastered').textContent = stats.mastered;
+            document.getElementById('final-total').textContent = total;
+            document.getElementById('final-learning').textContent = stats.learning;
 
             const btnReviewDiff = document.getElementById('btn-review-diff');
+            const msgLearning = document.getElementById('summary-learning-msg');
             if (stats.learning > 0) {
                 btnReviewDiff.style.display = 'inline-flex';
-                document.getElementById('summary-learning-msg').style.display = 'block';
+                msgLearning.style.display = 'block';
             } else {
                 btnReviewDiff.style.display = 'none';
-                document.getElementById('summary-learning-msg').style.display = 'none';
+                msgLearning.style.display = 'none';
             }
 
-            const btnReviewMastered = document.getElementById('btn-review-mastered-summary');
-            if (stats.mastered > 0) {
-                btnReviewMastered.style.display = 'inline-flex';
-            } else {
-                btnReviewMastered.style.display = 'none';
-            }
-
-            const btnReviewNotMastered = document.getElementById('btn-review-not-mastered-summary');
-            if (stats.new > 0 || stats.learning > 0) {
-                btnReviewNotMastered.style.display = 'inline-flex';
-            } else {
-                btnReviewNotMastered.style.display = 'none';
-            }
+            document.getElementById('btn-review-mastered-summary').style.display = stats.mastered > 0 ? 'inline-flex' : 'none';
+            document.getElementById('btn-review-not-mastered-summary').style.display = (stats.new > 0 || stats.learning > 0) ? 'inline-flex' : 'none';
         }
 
-        // Repasar las naranjas
+        function setQueueAndPractice(indices) {
+            activeQueue = indices;
+            shuffleArray(activeQueue);
+            if (deckStates[activeDeckId]) deckStates[activeDeckId].activeQueue = activeQueue;
+            updateDisplayState();
+            showMode('practice');
+        }
+
         function reviewDifficult() {
-            activeQueue = [];
-            cards.forEach((card, i) => {
-                if (card.status === 'learning') activeQueue.push(i);
-            });
-            shuffleArray(activeQueue);
-            updateDisplayState();
-            showMode('practice');
+            const list = [];
+            cards.forEach((c, i) => { if (c.status === 'learning') list.push(i); });
+            if (list.length === 0) return;
+            setQueueAndPractice(list);
         }
 
-        // Repasar las verdes
         function reviewMastered() {
-            const masteredCount = cards.filter(c => c.status === 'mastered').length;
-            if (masteredCount === 0) {
-                alert("Aún no tienes palabras dominadas (en verde) para repasar.");
+            const list = [];
+            cards.forEach((c, i) => { if (c.status === 'mastered') list.push(i); });
+            if (list.length === 0) {
+                alert('Aún no tienes tarjetas dominadas (en verde) para repasar.');
                 return;
             }
-
-            activeQueue = [];
-            cards.forEach((card, i) => {
-                if (card.status === 'mastered') activeQueue.push(i);
-            });
-            shuffleArray(activeQueue);
-            updateDisplayState();
-            showMode('practice');
+            setQueueAndPractice(list);
         }
 
-        // Repasar azules y naranjas (Todo lo que no sea verde)
         function reviewNotMastered() {
-            const notMasteredCount = cards.filter(c => c.status !== 'mastered').length;
-            if (notMasteredCount === 0) {
-                alert("¡Felicidades! Ya dominas todas las palabras de este mazo. No hay tarjetas 'no dominadas' pendientes.");
+            const list = [];
+            cards.forEach((c, i) => { if (c.status !== 'mastered') list.push(i); });
+            if (list.length === 0) {
+                alert('¡Felicidades! Ya dominas todas las tarjetas de este mazo.');
                 return;
             }
-
-            activeQueue = [];
-            cards.forEach((card, i) => {
-                if (card.status !== 'mastered') activeQueue.push(i);
-            });
-            shuffleArray(activeQueue);
-            updateDisplayState();
-            showMode('practice');
+            setQueueAndPractice(list);
         }
 
-        // Resetea todas a azules (nuevas)
         function restartAll() {
-            activeQueue = [];
+            const list = [];
             cards.forEach((card, i) => {
                 card.status = 'new';
                 card.streak = 0;
-                activeQueue.push(i);
+                list.push(i);
             });
-            shuffleArray(activeQueue);
-            updateDisplayState();
+            clearProgressFromStorage(activeDeckId);
+            setQueueAndPractice(list);
         }
 
         function promptRestart() {
             if (cards.length === 0) return;
-            const confirmed = confirm("¿Estás seguro de que quieres reiniciar todo tu progreso actual y volver a barajar el mazo entero?");
+            const confirmed = confirm(`¿Reiniciar todo tu progreso en "${activeDeckConfig.shortName}" y volver a barajar el mazo?`);
             if (confirmed) {
                 restartAll();
-                showMode('practice');
             }
         }
 
-        // --- INTERFAZ Y EVENTOS ---
+        // --- INTERACCIÓN DE TARJETA Y TECLADO ---
+        function isInteractiveTarget(event) {
+            if (!event || !event.target) return false;
+            return !!event.target.closest('button, a, summary, details, input, select, textarea');
+        }
 
-        function flipCard() {
+        function flipCard(event) {
             if (activeQueue.length === 0) return;
-            isCardFlipped = !isCardFlipped;
+            if (event && isInteractiveTarget(event)) return;
 
+            isCardFlipped = !isCardFlipped;
             if (isCardFlipped) {
                 flashcardElement.classList.add('flipped');
                 rateControls.classList.add('visible');
@@ -657,43 +2051,20 @@
             }
         }
 
-        function formatHTML(text, isBack = false) {
-            let t = text.replace(/\\n/g, '<br><br>').replace(/\n/g, '<br>');
-            if (isBack) t = '<strong>' + t.replace(' (', '</strong> (');
-            return t;
-        }
-
-        function playAudio(event) {
-            event.stopPropagation();
-            if (activeQueue.length === 0) return;
-
-            const text = cards[activeQueue[0]].back;
-
-            // Expresión regular que extrae EXCLUSIVAMENTE caracteres chinos (Ideogramas unificados CJK)
-            const chineseCharacters = text.match(/[\u4E00-\u9FFF]+/g);
-
-            if (!chineseCharacters) {
-                console.warn("No se encontraron caracteres chinos para leer.");
-                return;
-            }
-
-            // Unimos los fragmentos chinos con una coma para que haya una breve pausa si hay varias líneas
-            const textToSpeak = chineseCharacters.join(', ');
-
-            const utterance = new SpeechSynthesisUtterance(textToSpeak);
-            utterance.lang = 'zh-CN';
-            utterance.rate = 0.85;
-
-            window.speechSynthesis.cancel();
-            window.speechSynthesis.speak(utterance);
-        }
-
         document.addEventListener('keydown', (e) => {
             if (practiceMode.style.display !== 'block' || summaryScreen.style.display === 'block') return;
+            const tag = (document.activeElement && document.activeElement.tagName || '').toUpperCase();
+            if (['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) return;
 
             if (e.code === 'Space' || e.code === 'Enter') {
                 e.preventDefault();
                 flipCard();
+            } else if (e.key.toLowerCase() === 'a') {
+                e.preventDefault();
+                playAudio(null, isCardFlipped ? 'back' : 'front');
+            } else if (e.key.toLowerCase() === 'i') {
+                e.preventDefault();
+                toggleReverse();
             } else if (isCardFlipped) {
                 if (e.key === '1') rateCard(1);
                 if (e.key === '2') rateCard(2);
@@ -703,15 +2074,24 @@
 
         // --- EDITOR ---
         function showMode(mode) {
-            if (mode === 'practice') { practiceMode.style.display = 'block'; editMode.style.display = 'none'; statsContainer.style.display = 'flex'; }
-            else { practiceMode.style.display = 'none'; editMode.style.display = 'block'; statsContainer.style.display = 'none'; }
+            const isPractice = mode === 'practice';
+            practiceMode.style.display = isPractice ? 'block' : 'none';
+            editMode.style.display = isPractice ? 'none' : 'block';
+            statsContainer.style.display = isPractice ? 'flex' : 'none';
+            btnModePractice.classList.toggle('active', isPractice);
+            btnModeEdit.classList.toggle('active', !isPractice);
         }
 
         function saveChanges() {
-            rawFileContent = editor.value;
-            parseAndStart(rawFileContent);
-            showMode('practice');
-            alert("Mazo actualizado y reiniciado en tu navegador. Recuerda descargar el archivo y subirlo como anki.txt a tu repo para que el cambio quede publicado.");
+            const newText = editor.value;
+            const parsed = parseDeckText(newText);
+            if (parsed.length === 0) {
+                alert('No se encontraron tarjetas válidas (deben tener frente y reverso separados por tabulador).');
+                return;
+            }
+            clearProgressFromStorage(activeDeckId);
+            activateLoadedDeck(activeDeckId, activeDeckConfig, newText, parsed, null);
+            alert(`Mazo actualizado (${parsed.length} tarjetas). Descarga "${activeDeckConfig.filename}" para guardar los cambios en tu repositorio.`);
         }
 
         function downloadFile() {
@@ -719,13 +2099,18 @@
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = 'anki.txt';
+            a.download = activeDeckConfig.filename || 'anki.txt';
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
         }
+
+        // --- INICIO ---
+        window.addEventListener('DOMContentLoaded', () => {
+            initTheme();
+            selectDeck('chinese');
+        });
     </script>
 </body>
 </html>
-
