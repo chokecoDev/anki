@@ -720,7 +720,7 @@ s. Punto (significado abstracto) \n Ej: Este texto (lección) tiene algunos punt
 
 ##403## Método / Manera. \n Matiz: Pasos o técnica específica para realizar una tarea.	方法 (fāng fǎ)
 
-##404## Aspecto / Lado. \n Matiz: Una de las distintas facetas de un asunto complejo.	方面 (fāng miàn)
+##404## Aspecto / Lado. \n Matiz: Una de las distintas facetas de un asunto complejo. \n Ej: En el aspecto de la expresión oral todavía necesito practicar más.	方面 (fāng miàn) \n 我在口语方面还需要多练习。 (Wǒ zài kǒuyǔ fāngmiàn hái xūyào duō liànxí.)
 
 ##405## Modo / Estilo. \n Matiz: La forma característica de realizar una acción (ej: estilo de vida).	方式 (fāng shì)
 
@@ -840,7 +840,7 @@ v. Descargar	下载 (xià zài)
 
 ##465## Interesarse por. \n Matiz: Tener curiosidad o gusto por una materia o actividad.	感兴趣 (gǎn xìng qù)
 
-##466## Hacer / Trabajar. \n Matiz: Verbo de acción muy coloquial para "hacer" una tarea.	干 (gàn)
+##466## Hacer / Trabajar. \n Matiz: Verbo de acción muy coloquial para "hacer" una tarea. \n Ej: ¿Qué estás haciendo?	干 (gàn) \n 你在干什么？(Nǐ zài gàn shénme?)
 
 ##467## ¡Salud! / Brindar. \n Matiz: Literalmente "vaciar el vaso" durante un brindis.	干杯 (gān bēi)
 
@@ -1170,7 +1170,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##640## Huevo de gallina.	鸡蛋 (jī dàn)
 
-##641## Positivo / Activo. \n Matiz: Actitud proactiva y entusiasta ante la vida o el trabajo.	积极 (jī jí)
+##641## Positivo / Activo. \n Matiz: Actitud proactiva y entusiasta ante la vida o el trabajo. \n Ej: Él es muy proactivo con el trabajo y siempre es el primero en llegar a la oficina.	积极 (jī jí) \n 他对工作很积极,总是第一个到办公室。(Tā duì gōngzuò hěn jījí, zǒngshì dì-yī ge dào bàngōngshì.)
 
 ##643## Acumular. \n Matiz: Juntar poco a poco algo (experiencia, conocimientos, capital).	积累 (jī lěi)
 
@@ -2078,7 +2078,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1118## Pase por favor.	请进 (qǐng jìn)
 
-##1119## Invitar (pagar la cuenta).	请客 (qǐng kè)
+##1119## Invitar (pagar la cuenta). \n Ej: ¡Hoy invito yo!	请客 (qǐng kè) \n 今天我请客！
 
 ##1120## Disculpe, ¿podría decirme...?	请问 (qǐng wèn)
 
@@ -2232,7 +2232,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1199## Ir a clase / Dar clase. \n Matiz: Tanto para el alumno que asiste como para el profesor.	上课 (shàng kè)
 
-##1200## Subir (hacia aquí). \n Matiz: Movimiento ascendente hacia la posición del hablante.	上来 (shàng lái)
+##1200## Subir (hacia aquí). \n Matiz: Movimiento ascendente hacia la posición del hablante. \n Ej: ¡Sube (para acá)!	上来 (shàng lái) \n 你上来吧！(Nǐ shànglai ba!)
 
 ##1202## Ir a casa de alguien / A domicilio. \n Matiz: Brindar un servicio en el hogar del cliente.	上门 (shàng mén)
 
@@ -2418,7 +2418,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1297## Recibir / Ser objeto de. \n Matiz: Se usa para cosas abstractas (ej. recibir elogios).	受到 (shòu dào)
 
-##1298## Resultar herido / Lesionarse.	受伤 (shòu shāng)
+##1298## Resultar herido / Lesionarse. \n Ej: Ayer, mientras jugaba baloncesto, me lastimé el brazo.	受伤 (shòu shāng) \n 昨天打篮球的时候,我的胳膊受伤了。(Zuótiān dǎ lánqiú de shíhou, wǒ de gēbo shòushāng le.)
 
 ##1299## Vendedor / Dependiente de tienda.	售货员 (shòu huò yuán)
 
@@ -2689,8 +2689,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1440## Oler / Escuchar (formal). \n Matiz: Actualmente su uso principal es olfatear.	闻 (wén)
 
 ##1442## Preguntar.	问 (wèn)
-
-##1443## Saludar / Saludos. \n Matiz: Expresar cortesía o preguntar por la salud de alguien.	问候 (wèn hòu)
 
 ##1444## Preguntar el camino / Pedir direcciones.	问路 (wèn lù)
 
@@ -3216,8 +3214,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1720## Esposo / Marido (Formal - Informal). \n Matiz: Hombre en relación de matrimonio. 	丈夫 (zhàng fu) - 老公 (lǎo gōng)
 
-##1721## Saludar / Avisar. \n Matiz: Gesto de cortesía al ver a alguien o dar una instrucción. 	招呼 (zhāo hū)
-
 ##1722## Buscar. \n Matiz: Acción de intentar localizar a alguien o algo. \n Caracter simple.	找 (zhǎo)
 
 ##1723## Encontrar / Identificar. \n Matiz: Resultado exitoso de una búsqueda tras seleccionarlo. 	找出 (zhǎo chū)
@@ -3507,7 +3503,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1868## Más. \n Matiz: Superlativo.	最 (zuì)
 
-##1869## (2, 3~) Será mejor que... \n 1. Se usa para dar un consejo directo, una recomendación fuerte o una advertencia. No hay debate; simplemente te estoy diciendo cuál es la acción ideal que debes tomar para evitar problemas o tener un buen resultado. \n 2. Se usa para dar sugerencias, implica que has evaluado diferentes opciones, comparado la situación, o incluso cambiado de opinión. Significa que, dadas las circunstancias, esta es la mejor elección. Ej: Al encontrarte con un problema legal tan complejo, es mejor que contrates a un abogado profesional para que te ayude.	最好 (zuì hǎo) - 外面下雨了，你最好带一把伞。\n 还是 - 太晚了，我们还是打车吧。\n 遇到这么复杂的法律问题，你最好还是请一位专业的律师来帮忙。 (Yùdào zhème fùzá de fǎlǜ wèntí, nǐ zuìhǎo háishi qǐng yī wèi zhuānyè de lǜshī lái bāngmáng)
+##1869## (2, 3~) Será mejor que... \n 1. Se usa para dar un consejo directo, una recomendación fuerte o una advertencia. No hay debate; simplemente te estoy diciendo cuál es la acción ideal que debes tomar para evitar problemas o tener un buen resultado. \n 2. Se usa para dar sugerencias, implica que has evaluado diferentes opciones, comparado la situación, o incluso cambiado de opinión. Significa que, dadas las circunstancias, esta es la mejor elección. \n Ej: Al encontrarte con un problema legal tan complejo, es mejor que contrates a un abogado profesional para que te ayude.	最好 (zuì hǎo) - 外面下雨了，你最好带一把伞。\n 还是 - 太晚了，我们还是打车吧。\n 遇到这么复杂的法律问题，你最好还是请一位专业的律师来帮忙。 (Yùdào zhème fùzá de fǎlǜ wèntí, nǐ zuìhǎo háishi qǐng yī wèi zhuānyè de lǜshī lái bāngmáng)
 
 ##1870## adv./s. finalmente, final. \n Matiz: Último.	最后 (zuì hòu)
 
@@ -3735,7 +3731,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1994## Ser superior a / estar por encima de. \n Matiz: Se usa para comparar cantidades, niveles, precios o temperaturas.	高于 (gāo yú)
 
-##1995## Brazo. \n Matiz: Término cotidiano para referirse al brazo.	胳膊 (gē bo)
+##1995## Brazo. \n Matiz: Término cotidiano para referirse al brazo. \n \n Ej: Ayer, mientras jugaba baloncesto, me lastimé el brazo.	胳膊 (gē bo) \n 昨天打篮球的时候,我的胳膊受伤了。(Zuótiān dǎ lánqiú de shíhou, wǒ de gēbo shòushāng le.)
 
 ##1996## Animar / alentar / fomentar. \n Matiz: Dar apoyo o confianza para que alguien haga algo.	鼓励 (gǔ lì)
 
@@ -4024,3 +4020,5 @@ s. Empleado, personal \n Ej: Nuestro jefe es muy estricto con los empleados, per
 s. Experto	专家 (zhuān jiā)
 
 v. Entrevistar \n Ej: Ej: Apenas terminó la competencia, muchos periodistas corrieron a entrevistar a ese joven atleta	采访 (cǎi fǎng) \n 比赛刚一结束，很多记者就跑过去采访那位年轻的运动员。(Bǐsài gāng yī jiéshù, hěn duō jìzhě jiù pǎo guòqù cǎifǎng nà wèi niánqīng de yùndòngyuán)
+
+fr. celebridad de Internet \n Ej: Fuimos a un restaurante de moda que acababa de abrir.	网红 \n 我们去了一家新开的网红餐厅.
