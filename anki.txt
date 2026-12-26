@@ -410,6 +410,8 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##229## adj. Descuidado. \n Matiz: Cometer errores por falta de atención (opuesto a 细心).	粗心 (cū xīn)
 
+adj. cuidadoso, atento, esmerado	细心 (xì xīn)
+
 ##230## Pueblo / Aldea. \n Matiz: Asentamiento rural pequeño.	村 (cūn)
 
 ##231## Guardar / Depositar. \n Matiz: Acción de ahorrar dinero en el banco o almacenar objetos.	存 (cún)
@@ -422,7 +424,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##235## Respuesta (sólo funciona como sustantivo). \n Matiz: La solución específica a una pregunta o problema.	答案 (dá àn)
 
-##236## Acceder / Prometer. \n Matiz: Responder afirmativamente a una petición.	答应 (dā yìng)
+##236## Acceder / Prometer. \n Matiz: Responder afirmativamente a una petición.	答应 (dā ying)
 
 ##237## Golpear / Hacer. \n Matiz: El "verbo comodín" que cambia según lo que le siga (llamar, jugar, romper...).	打 (dǎ)
 
@@ -780,7 +782,7 @@ v. Descargar	下载 (xià zài)
 
 ##432## Clasificador para raciones o documentos. \n Matiz: Indica una "copia" o una "parte" de un todo.	份 (fèn)
 
-##433## Rico / Abundante. \n Matiz: Gran variedad y cantidad de algo positivo (experiencia, recursos).	丰富 (fēng fù)
+##433## Rico / Abundante. \n Matiz: Gran variedad y cantidad de algo positivo (experiencia, recursos). \n El contenido de este libro es muy rico / variado.	丰富 (fēng fù) \n 这本书的内容非常丰富。(Zhè běn shū de nèiróng fēicháng fēngfù.)
 
 ##434## Viento. \n Matiz: El aire en movimiento natural.	风 (fēng)
 
@@ -794,9 +796,7 @@ v. Descargar	下载 (xià zài)
 
 ##439## Coincidir / Ajustarse a. \n Matiz: Estar en armonía con requisitos, normas o la realidad.	符合 (fú hé)
 
-##442## Pagar. \n Matiz: Acción de entregar dinero por una compra o servicio.	付 (fù)
-
-##443## Responsabilizarse. \n Matiz: Estar a cargo de algo o ser consciente de los actos.	负责 (fù zé)
+##443## Ser responsable de. \n Matiz: Estar a cargo de algo o ser consciente de los actos.	负责 (fù zé)
 
 ##444## Desarrollar(se), progresar, crecer. \n Se refiere a un proceso de crecimiento orgánico o evolución (economía, una relación, una carrera profesional).	发展 (fā zhǎn) \n 中国的发展很快
 
@@ -2288,8 +2288,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1228## Negocio / Comercio. \n Matiz: Tratos comerciales para obtener beneficio.	生意 (shēng yì)
 
-##1229## Declaración / Comunicado. \n Matiz: Expresar una postura oficial públicamente.	声明 (shēng míng)
-
 ##1230## s. Voz / Sonido / Tono.	声音 (shēng yīn)
 
 ##1231## v. ahorrar dinero	省钱 (shěng qián)
@@ -3374,7 +3372,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1803## Apoyar. \n Matiz: Dar soporte o respaldo.	支持 (zhī chí)
 
-##1804## Pagar. \n Matiz: Entregar dinero.	支付 (zhī fù)
+##1804## (simple-formal) Pagar. \n Matiz: Entregar dinero.	支付 (zhī fù) / 付 (fù)
 
 ##1805## Conocimiento. \n Matiz: Información adquirida por estudio.	知识 (zhī shí)
 
