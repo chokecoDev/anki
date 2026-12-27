@@ -100,8 +100,6 @@
 
 ##54## Atender asuntos, trabajar, hacer recados.	办事 (bàn shì)
 
-##55## Medio, mitad	半 (bàn)
-
 ##56## Medio día. \n Mucho tiempo, una eternidad (exageración). \n Estructura: Verbo + 了 + **	半天 (bàn tiān) \n 我说了半天，但是没有任何效果。- Hablé un buen rato, pero no tuvo ningún efecto.
 
 ##57## v. ayudar \n Ej: ¿Puedes hacerme un favor? \n Ej: Al encontrarte con un problema legal tan complejo, lo mejor será que contrates a un abogado profesional para que te ayude. \n Ej: Él es una persona muy servicial, a menudo ayuda a los vecinos.	你能帮我一个忙吗？ (Nǐ néng bāng wǒ yí gè máng ma?) \n 遇到这么复杂的法律问题，你最好还是请一位专业的律师来帮忙。(Yùdào zhème fùzá de fǎlǜ wèntí, nǐ zuìhǎo háishi qǐng yī wèi zhuānyè de lǜshī lái bāngmáng) \n 他是一个非常热心的人，经常帮助邻居。(Tā shì yí gè fēicháng rèxīn de rén, jīngcháng bāngzhù línjū)
@@ -1214,7 +1212,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##665## Estación del año. \n Matiz: Se refiere a las cuatro estaciones climáticas (primavera, verano, etc.).	季节 (jì jié)
 
-##666## "Tanto... como...", "a la vez... y..." o "no solo..., sino también...". \n Matiz: En el día a día, 既 rara vez funciona solo como un adverbio suelto. Su función más frecuente en el chino moderno es formar estructuras correlativas para sumar dos cualidades, estados o acciones que ocurren de forma simultánea y se complementan. \n Ej: Él tanto sabe hablar inglés como sabe hablar chino.	既 (jì) \n 他既会说英语，也会说汉语。(Tā jì huì shuō Yīngyǔ, yě huì shuō Hànyǔ)
+##666## "Tanto... como...", "a la vez... y..." o "no solo..., sino también...". \n Matiz: En el día a día, * rara vez funciona solo como un adverbio suelto. Su función más frecuente en el chino moderno es formar estructuras correlativas para sumar dos cualidades, estados o acciones que ocurren de forma simultánea y se complementan. \n Ej: Él tanto sabe hablar inglés como sabe hablar chino.	既 (jì) \n 他既会说英语，也会说汉语。(Tā jì huì shuō Yīngyǔ, yě huì shuō Hànyǔ)
 
 ##667## Ya que / Puesto que. \n Matiz: Introduce una premisa lógica basada en un hecho ya aceptado.	既然 (jì rán)
 
@@ -1280,7 +1278,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##701## Río grande. \n Matiz: Generalmente se refiere a ríos de gran caudal e importancia (como el Yangtze).	江 (jiāng)
 
-##702## Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.	将来 (jiāng lái)
+s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.	将来 (jiāng lái)
 
 ##703## Hablar, contar o explicar (Coloquial) \n Es el verbo comodín y más cotidiano de los tres. Se utiliza para el acto general de hablar, contar una historia, dictar una clase o dar una explicación sencilla en el día a día.	讲 (jiǎng) \n 我给你讲一个故事。- Te voy a contar una historia.
 
@@ -2554,7 +2552,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1377## Parar / Detenerse / Estacionar.	停 (tíng)
 
-##1378## fr. La lluvia se detuvo.	雨停了.
+##1378## fr. La lluvia se detuvo.	雨停了 (yǔ tíng le).
 
 ##1379## Estacionar el coche / Aparcar.	停车 (tíng chē)
 
