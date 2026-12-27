@@ -362,7 +362,7 @@ Helado, ice cream	冰激凌 (bīng jī líng)
 
 ##220## Diccionario. \n Matiz: Libro o recurso que recopila y define palabras.	词典 (cí diǎn)
 
-##221## (2 - simple:armónico) Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas. \n Ej: En este artículo hay muchos términos con los que no estoy familiarizado, así que los anoté todos en mi cuaderno.	词 (cí) / 词语 (cí yǔ) \n 这篇文章里有很多我不熟悉的词语，所以我把它们都记在笔记本上了。
+##221## (2 - simple:armónico) Palabras y expresiones. \n Matiz: Término general para referirse a vocablos y frases cortas.	词 (cí) / 词语 (cí yǔ)
 
 ##222## Este / Esto. \n Matiz: Versión formal y escrita de "这" (zhè).	此 (cǐ)
 
@@ -420,13 +420,9 @@ adj. cuidadoso, atento, esmerado	细心 (xì xīn)
 
 ##249## (3) Autobús / Bus. \n Matiz: Vehículo grande para transporte de pasajeros.	大巴 (dà bā) / 公共汽车(gōng gòng qì chē) /	公交车 (gōng jiāo chē)
 
-##252## Doctor. \n Matiz: Término tradicional para médico, común en el habla oral del norte.	大夫 (dà fū)
-
-##253## Portón. \n Matiz: La puerta principal de un edificio o recinto.	大门 (dà mén)
+##252## (2) Doctor. \n Matiz: Término tradicional para médico, común en el habla oral del norte.	大夫 (dà fū) / 医生 (yī shēng)
 
 ##254## Adulto. \n Matiz: Persona mayor de edad.	大人 (dà rén)
-
-##255## Voz alta. \n Matiz: Hablar con mucho volumen.	大声 (dà shēng)
 
 ##256## s. Embajada	大使馆 (dà shǐ guǎn)
 
@@ -482,7 +478,7 @@ adj. cuidadoso, atento, esmerado	细心 (xì xīn)
 
 ##292## La estación de invierno (2).	冬季 / 冬天(dōng jì / dōng tiān)
 
-##293## Huevo. \n Matiz: Nombre genérico para huevos de aves.	蛋 (dàn)
+s. Pastel	蛋糕 (dàn gāo)
 
 ##294## Por supuesto. \n Matiz: Expresa algo que es lógico, natural o evidente.	当然 (dāng rán)
 
@@ -490,9 +486,7 @@ adj. cuidadoso, atento, esmerado	细心 (xì xīn)
 
 ##296## Cuchillo. \n Matiz: Herramienta genérica de corte con filo.	刀 (dāo)
 
-##297## Guía turístico. \n Matiz: Persona que acompaña y explica lugares a viajeros. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que también conoce muy bien la historia local, es muy adecuada para trabajar de guía turística	导游 (dǎo yóu) \n 因为她不仅外语说得好，而且非常了解当地的历史，所以很适合当导游。(Yīnwèi tā bùjǐn wàiyǔ shuō de hǎo, érqiě fēicháng liǎojiě dāngdì de lìshǐ, suǒyǐ hěn shìhé dāng dǎoyóu)
-
-s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que también conoce muy bien la historia local, es muy adecuada para trabajar de guía turística.	当地 (dāng dì) \n 因为她不仅外语说得好，而且非常了解当地的历史，所以很适合当导游。(Yīnwèi tā bùjǐn wàiyǔ shuō de hǎo, érqiě fēicháng liǎojiě dāngdì de lìshǐ, suǒyǐ hěn shìhé dāng dǎoyóu)
+##297## Guía turístico. \n Matiz: Persona que acompaña y explica lugares a viajeros.	导游 (dǎo yóu)
 
 ##298## Llegar / Hasta. \n Matiz: Indica el término de un movimiento o un límite temporal/espacial.	到 (dào)
 
@@ -514,7 +508,7 @@ s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que
 
 ##308## De / Partícula atributiva. \n Matiz: Indica posesión o une un adjetivo con un sustantivo.	的 (de)
 
-##309## Si... / En caso de. \n Matiz: Se coloca al final de una suposición.	的话 (de huà) \n Estructura: (A 的话, B)
+##309## Si... / En caso de. \n Matiz: Se coloca al final de una suposición.	的话 (de huà) \n Estructura: (如果 / 要是) + Condición + 的话，+ Resultado (a menudo con 就) \n 如果明天下雨的话，我们就留在家里。- Rúguǒ míngtiān xià yǔ de huà, wǒmen jiù liú zài jiālǐ.- Si llueve mañana, nos quedamos en casa.
 
 ##310## Partícula para introducir el complemento del verbo (cómo se realiza la acción).	得 (de)
 
@@ -584,9 +578,7 @@ s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que
 
 ##350## Atasco / Tráfico. \n Matiz: Obstrucción de vehículos en la vía.	堵车 (dǔ chē)
 
-##351## Vientre / Panza. \n Matiz: Parte anatómica del abdomen.	肚子 (dǔ zi)
-
-##352## Pasar (el tiempo). \n es un término de nivel intermedio que significa "pasar" o "transcurrir", pero se utiliza exclusivamente cuando hablamos de atravesar un período de tiempo, etapas de la vida o situaciones prolongadas.	度过 (dù guò) \n 我们在海边度过了一个愉快的假期。- Pasamos unas vacaciones muy felices en la playa.
+##351## Vientre / Panza. \n Matiz: Parte anatómica del abdomen.	肚子 (dù zi)
 
 ##353## Tierra. \n Es el carácter base y el más general. En el habla cotidiana suele referirse al suelo que pisas.	地 (dì)
 
@@ -606,8 +598,6 @@ s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que
 
 ##361## Parte, sección, porción. \n Es el término más general para hablar de una pieza que compone un todo. No importa si es algo físico o abstracto.	部分 (bù fèn)
 
-##362## Muchas veces, en repetidas ocasiones. \n Es la forma más objetiva y neutral. Se centra simplemente en la cantidad.	多次 (duō cì)
-
 ##363## Pantalones cortos. \n Matiz: Prenda de vestir que llega por encima de la rodilla.	短裤 (duǎn kù)
 
 ##364## Hacer ejercicio / Forjar. \n Matiz: Entrenar el cuerpo o fortalecer el carácter y las habilidades.	锻炼 (duàn liàn)
@@ -621,8 +611,6 @@ s. Zona local. \n Ej: Como ella no solo habla bien idiomas extranjeros, sino que
 ##368## Lo siento / Perdón. \n Matiz: Disculpa estándar para faltas de diversa gravedad.	对不起 (duì bù qǐ)
 
 ##369## La otra parte. \n Matiz: Se refiere al interlocutor, oponente o la otra empresa en un trato.	对方 (duì fāng)
-
-##370## Lidiar con / Apañárselas. \n Matiz: Enfrentar una situación difícil o usar algo de forma improvisada.	对付 (duì fu)
 
 ##371## Diálogo. \n Matiz: Conversación entre dos o más personas.	对话 (duì huà)
 
@@ -1398,7 +1386,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##779## Precisamente / Solo. \n Matiz: Adverbio de énfasis para confirmar o limitar algo.	就是 (jiù shì)
 
-##780## Organizar / Realizar. \n Matiz: Llevar a cabo un evento, exposición o concurso.	举办 (jǔ bàn) \n 这次演出活动举办得非常成功，吸引了不少当地的观众。
+##780## Organizar / Realizar. \n Matiz: Llevar a cabo un evento, exposición o concurso.	举办 (jǔ bàn)
 
 ##781## Levantar la mano.	举手 (jǔ shǒu)
 
@@ -3246,8 +3234,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1762## por la noche (madrugada)	夜里 (yè lǐ)
 
-##1763## Es la palabra común y respetuosa para "médico" o "doctor"	医生 (yī shēng)
-
 ##1764## Antes. \n En español tiene dos funciones principales según dónde se coloque: \n "Antes": Como un adverbio de tiempo general (hace tiempo). \n "Antes de...": Como una preposición para marcar que algo sucede antes que otra cosa.	以前 (yǐ qián) / 之前 (zhī qián)
 
 ##1765## Juegos deportivos, olimpiadas escolares	运动会 (yùn dòng huì)
@@ -3510,8 +3496,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1897## v. arrepentirse	后悔 (hòu huǐ)
 
 ##1898## conj./ gr. "aunque...", "incluso si..." o "por más que...". \n Sirve para hacer una suposición concedida: planteas una condición extrema o un escenario hipotético en la primera parte, pero enfatizas que el resultado (en la segunda parte) no va a cambiar.	就算..., 也... (jiù suàn ..., yě....) / 即使 (jí shǐ) \n Estructura: 就算 + [Condición hipotética / Caso extremo] + ， + Sujeto + 也 + [Resultado que no cambia] \n 就算下雨，我也要去。- Aunque llueva (incluso si llueve), yo igual voy a ir.
-
-##1899## v. deshacerse de malos hábitos	改掉 (gǎi diào)
 
 ##1902## el primer lugar / el número uno	第一名 (dì yī míng)
 
