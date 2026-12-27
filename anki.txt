@@ -46,8 +46,6 @@
 
 ##24## Es el adjetivo estándar para "bajo de estatura" (personas, sillas, mesas).	矮 (ǎi)
 
-##25## Es más descriptivo, significa "bajito y pequeño". Se usa más en literatura o para describir complexiones físicas muy menudas.	矮小 (ǎi xiǎo)
-
 ##26## Amar. Es mucho más profundo.	爱 (ài)
 
 ##28## Pasatiempo/Hobby.	爱好 (ài hào)
@@ -98,8 +96,6 @@
 
 ##57## v. ayudar \n Ej: ¿Puedes hacerme un favor? \n Ej: Al encontrarte con un problema legal tan complejo, lo mejor será que contrates a un abogado profesional para que te ayude. \n Ej: Él es una persona muy servicial, a menudo ayuda a los vecinos.	你能帮我一个忙吗？ (Nǐ néng bāng wǒ yí gè máng ma?) \n 遇到这么复杂的法律问题，你最好还是请一位专业的律师来帮忙。(Yùdào zhème fùzá de fǎlǜ wèntí, nǐ zuìhǎo háishi qǐng yī wèi zhuānyè de lǜshī lái bāngmáng) \n 他是一个非常热心的人，经常帮助邻居。(Tā shì yí gè fēicháng rèxīn de rén, jīngcháng bāngzhù línjū)
 
-adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los vecinos.	热心 rèxīn \n 他是一个非常热心的人，经常帮助邻居。(Tā shì yí gè fēicháng rèxīn de rén, jīngcháng bāngzhù línjū)
-
 ##60## s. Bolsa	包 (bāo)
 
 ##61## s. pan relleno al vapor	包子 (bāo zi)
@@ -132,9 +128,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##78## s. Pekín	北京 (běi jīng)
 
-##79## Por ejemplo (2). \n Coloquial	比如 / 比如说 (bǐ rú / bǐ rú shuō)
-
-##80## Por ejemplo. \n Formal y escrito	例如 (lì rú)
+##79## Por ejemplo (1, 2~). \n Formal / Coloquial	例如 (lì rú) / 比如 / 比如说 (bǐ rú / bǐ rú shuō)
 
 ##81## Competencia, concurso, partido (especialmente en deportes). \n Ej: Apenas terminó la competencia, muchos periodistas corrieron a entrevistar a ese joven atleta. 	比赛 (bǐ sài) \n 比赛刚一结束，很多记者就跑过去采访那位年轻的运动员。(Bǐsài gāng yī jiéshù, hěn duō jìzhě jiù pǎo guòqù cǎifǎng nà wèi niánqīng de yùndòngyuán)
 
@@ -196,7 +190,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##112## Hielo. \n Matiz: Agua en estado sólido por el frío.	冰 (bīng)
 
-##113## Hielo y nieve. \n Matiz: Término poético o descriptivo para climas invernales.	冰雪 (bīng xuě)
+Helado, ice cream	冰激凌 (bīng jī líng)
 
 ##114## Adverbio de Énfasis Negativo ("Para nada" / "Realmente no") \n Aunque a veces actúa como enlace formal, su uso estrella en el día a día es colocarse antes de un conector negativo (不 o 没) para desmentir una suposición o enfatizar que algo realmente no es así. 	并 (bìng) \n 这个考试并不难。- Este examen realmente no es difícil (desmintiendo si pensabas que lo era).
 
@@ -215,8 +209,6 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 ##123## Tener que. \n Matiz: Doble negación que indica que no queda otra opción que actuar.	不得不 (bù dé bù) \n 外面下大雨了，我们不得不推迟活动。- Está lloviendo muy fuerte afuera, no nos queda más remedio que posponer la actividad.
 
 ##124## Constantemente. \n Matiz: Acción que sucede sin interrupción en el tiempo.	不断 (bù duàn)
-
-##125## Equivocado. \n Matiz: Falta de corrección o veracidad	不对 (bú duì)
 
 ##126## Insuficiente. \n Matiz: Que no alcanza la cantidad o el nivel necesario.	不够 (bù gòu)
 
@@ -238,13 +230,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##136## No puede ser / Prohibido. \n Matiz: Indica que algo no está permitido o que no funciona.	不行 (bù xíng)
 
-##137## No necesariamente. \n Matiz: Indica que hay posibilidad, pero no certeza absoluta.	不一定 (bù yí dìng)
-
-##138## Al poco tiempo. \n Matiz: Indica que un suceso ocurrió muy rápido.	不一会儿 (bù yī huì er)
-
 ##139## No hace falta. \n Matiz: Similar a 不必, indica que algo es innecesario	不用 (bù yòng)
-
-##140## No importar. \n Matiz: Indiferencia total o despreocupación hacia algo.	不在乎 (bù zài hū)
 
 ##141## Paso. \n Matiz: Unidad de movimiento al caminar o etapa de un plan.	步 (bù)
 
@@ -282,7 +268,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##159## "De lo contrario", "si no". \n Es el hermano formal de 不然. Se encuentra mucho más en textos escritos, noticias, correos electrónicos o discursos oficiales.	否则 (fǒu zé)
 
-##160## "Al contrario", "por el contrario". \n No indica una consecuencia negativa (como los anteriores), sino que introduce una situación que es el reverso de lo que se acaba de decir.	相反 (xiāng fǎn) \n 很多人觉得 Linux 很难，相反，我觉得它很合乎逻辑。- Mucha gente piensa que Linux es muy difícil; al contrario, yo creo que es muy lógico.
+##160## "Al contrario", "por el contrario". \n No indica una consecuencia negativa, sino que introduce una situación que es el reverso de lo que se acaba de decir.	相反 (xiāng fǎn) \n 很多人觉得 Linux 很难，相反，我觉得它很合乎逻辑。- Mucha gente piensa que Linux es muy difícil; al contrario, yo creo que es muy lógico.
 
 ##161## Es la palabra básica para "tomar" o "agarrar" con las manos. \n Se usa exclusivamente para objetos físicos que puedes sostener.	拿 (ná)
 
@@ -304,7 +290,7 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##171## De uso frecuente. \n Matiz: Se aplica a herramientas, palabras o métodos que se usan habitualmente.	常用 (cháng yòng)
 
-##172## Fábrica. \n Matiz: Abreviatura o raíz para lugares de producción industrial.	厂 (chǎng)
+##172## (raiz - completo) Fábrica. \n Matiz: Abreviatura o raíz para lugares de producción industrial.	厂 (chǎng) / 工厂 (gōng chǎng)
 
 ##173## Clasificador. Se utiliza para referirse a eventos, actividades, espectáculos y fenómenos naturales que tienen un principio, un desarrollo y un final (es decir, que duran un periodo de tiempo).	场 (chǎng) \n 一场大雨 (yì chǎng dà yǔ) = Una lluvia fuerte / Un aguacero.
 
@@ -312,15 +298,11 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##177## Hacia / Mirar a / Dirección. \n Matiz: Se centra en la dirección o la orientación. No necesariamente implica que te estés moviendo físicamente hacia ese lugar; puede usarse para indicar hacia dónde mira algo, dónde enfocas tu atención o una dirección abstracta.	向 (xiàng)
 
-##178## Boleto de transporte. \n Matiz: Ticket para autobús, tren o metro.	车票 (chē piào)
-
-##179## En el coche/bus. \n Matiz: Estar físicamente dentro del transporte.	车上 (chē shàng)
-
 ##180## Estación / Parada. \n Matiz: Lugar donde el transporte se detiene a recoger pasajeros.	车站 (chē zhàn)
 
 ##181## Camisa (2). \n Matiz: Prenda de vestir con botones y cuello.	衬衫 / 衬衣 (chèn shān / chèn yī)
 
-##182## v.\adj. Éxito / Lograrlo. \n Matiz: Alcanzar la meta deseada.	成功 (chéng gōng)
+##182## v./adj. Éxito / Lograrlo. \n Matiz: Alcanzar la meta deseada.	成功 (chéng gōng)
 
 ##183## Calificación / Notas. \n Matiz: Resultado numérico o evaluación de un examen o desempeño deportivo.	成绩 (chéng jì)
 
@@ -357,10 +339,6 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 ##201## Por todas partes / En todos los lugares.	到处 (dào chù)
 
 ##202## Vestir / Atravesar. \n Matiz: Ponerse ropa o cruzar de un lado a otro (como un túnel o una calle).	穿 (chuān)
-
-##203## Ponerse (la ropa). \n Matiz: Enfatiza la acción de terminar de vestirse.	穿上 (chuān shàng)
-
-##205## Cantar (verbo simple)	唱 (chàng)
 
 ##206## v. Cantar canción	唱歌 (chàng gē)
 
@@ -883,8 +861,6 @@ v. Descargar	下载 (xià zài)
 ##492## Más. \n Matiz: Adverbio para aumentar el grado en una comparación.	更 (gèng)
 
 ##493## Aún más / Todavía más. \n Matiz: Versión más enfática y formal de 更.	更加 (gèng jiā)
-
-##494## Fábrica. \n Matiz: Establecimiento industrial de producción.	工厂 (gōng chǎng)
 
 ##495## Obrero / Trabajador. \n Matiz: Persona que realiza trabajo manual en industria.	工人 (gōng rén)
 
@@ -2916,8 +2892,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1574## Cantar. \n Matiz: Acción de interpretar una canción (más formal que 唱歌).	演唱 (yǎn chàng)
 
-##1575## Concierto / Recital.	演唱会 (yǎn chàng huì)
-
 ##1576## Actor / Actriz.	演员 (yǎn yuán)
 
 ##1577## Oveja / Cordero / Cabra.	羊 (yáng)
@@ -3336,7 +3310,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1796## Estar haciendo. \n Matiz: Acción en progreso.	正在 (zhèng zài)
 
-##1797## Certificado / prueba. \n Matiz: Documento o evidencia oficial.	证 (zhèng)
+##1797## Certificado / prueba (caracter base). \n Matiz: Documento o evidencia oficial.	证 (zhèng)
 
 ##1798## Documento, credencial, certificado \n Matiz: Se refiere a documentos que prueban identidad, permiso o estatus.	证件 (zhèng jiàn)
 
@@ -3783,11 +3757,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##2033## Impresionante / capaz / formidable. \n Matiz: Expresa que alguien o algo es muy bueno, fuerte, hábil o impresionante según el contexto.	厉害 (lì hai)
 
-##2034## Dinero de bolsillo. \n Matiz: Pequeña cantidad de dinero que se da a un niño o se destina a gastos personales.	零花钱 (líng huā qián)
+##2034## Dinero de bolsillo; propina, mesada \n Matiz: Pequeña cantidad de dinero que se da a un niño o se destina a gastos personales.	零花钱 (líng huā qián)
 
 ##2035## Dinero suelto / cambio. \n Matiz: Dinero de poco valor o monedas; también puede significar cambio en ciertos contextos.	零钱 (líng qián)
 
-##2036## Pasar por / pasar de camino. \n Matiz: Pasar cerca o por un lugar sin detenerse necesariamente.	路过 (lù guò)
+##2036## Pasar por / pasar de camino. \n Matiz: Pasar cerca o por un lugar sin detenerse necesariamente. \n Sujeto + ** + Lugar (pasar por un lugar)	路过 (lù guò) \n 我刚才路过你家门口。/ (Wǒ gāngcái lùguò nǐ jiā ménkǒu.) — Acabo de pasar por la puerta de tu casa.
 
 ##2037## Panecillo al vapor. \n Matiz: Pan chino hecho principalmente de harina y cocido al vapor.	馒头 (mán tou)
 
