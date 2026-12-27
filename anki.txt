@@ -620,11 +620,7 @@ s. Pastel	蛋糕 (dàn gāo)
 
 ##374## Clasificador para comidas o regaños. \n Matiz: Indica una "sesión" de una actividad (ej: tres comidas al día).	顿 (dùn)
 
-##375## Cuánto tiempo. \n Matiz: Pregunta sobre la duración de un evento o situación.	多久 (duō jiǔ)
-
 ##376## Qué... / ¡Cuán...! Matiz: Adverbio exclamativo para enfatizar un grado (ej: ¡Qué bonito!).	多么 (duō me)
-
-##377## Muchos años. \n Matiz: Un periodo largo de tiempo que abarca varios años.	多年 (duō nián)
 
 ##378## Cuánto / Cuántos. \n Matiz: Pregunta por una cantidad, sea grande o pequeña.	多少 (duō shǎo)
 
@@ -632,19 +628,11 @@ s. Pastel	蛋糕 (dàn gāo)
 
 ##380## variado / diverso (como cualidad) \n Matiz: Se usa para describir que algo tiene variedad en su naturaleza o forma. \n Funciona más como adjetivo descriptivo	多样 (duō yàng) \n 这个地方的食物很多样。
 
-s. Punto (significado abstracto) \n Ej: Este texto (lección) tiene algunos puntos que no entiendo, así que leí la primera lección dos veces de principio a fin.	地方 (dì fang) \n 这篇课文有几个不懂的地方，所以我把第一课读了两遍。(Zhè piān kèwén yǒu jǐ gè bù dǒng de dìfang, suǒyǐ wǒ bǎ dì-yī kè dú le liǎng biàn)
-
-##381## Nublado. \n Matiz: Estado del tiempo con presencia de nubes en el cielo.	多云 (duō yún)
-
-##382## Es una expresión formal y descriptiva que significa "múltiples tipos de" o "varios tipos de". Se utiliza mucho en contextos técnicos, manuales o formales para indicar de forma objetiva que existe más de una opción o configuración disponible para algo.	多种 (duō zhǒng) \n 多种语言 (duō zhǒng yǔyán - múltiples idiomas)
-
 ##383## Hambre. \n Matiz: Sensación de necesidad o deseo de ingerir alimento.	饿 (è)
 
 ##384## Niños / Infantil. \n Matiz: Término formal para referirse a la infancia. \n Término formal/oficial. Se refiere a los niños desde el nacimiento hasta la pubertad (aprox. 0 a 14 años). Se usa en leyes, educación y textos.	儿童 (ér tóng) \n 儿童文学 - Literatura infantil.
 
 ##385## Hijo. \n Matiz: Descendiente directo de sexo varón.	儿子 (ér zi)
-
-##387## Sino que. \n Matiz: Se usa para corregir una idea (No es A, sino B).	而是 (ér shì)
 
 ##388## Auriculares. \n Matiz: Aparato que se coloca en los oídos para escuchar sonido.	耳机 (ěr jī)
 
@@ -684,8 +672,6 @@ s. Punto (significado abstracto) \n Ej: Este texto (lección) tiene algunos punt
 
 ##406## Dirección / Rumbo. \n Matiz: Orientación hacia donde se mueve algo o alguien.	方向 (fāng xiàng)
 
-##407## Directriz / Política. \n Matiz: Guía general de acción establecida por una organización.	方针 (fāng zhēn)
-
 ##408## Casero / Dueño. \n Matiz: Persona que alquila su propiedad a otra.	房东 (fáng dōng)
 
 ##409## Habitación / Cuarto. \n Matiz: Espacio delimitado dentro de una vivienda.	房间 (fáng jiān)
@@ -702,8 +688,6 @@ s. Punto (significado abstracto) \n Ej: Este texto (lección) tiene algunos punt
 
 ##415## Relajarse. \n Matiz: Disminuir la tensión muscular, mental o las restricciones.	放松 (fàng sōng)
 
-##416## Dejar / Soltar. \n Matiz: Poner algo en el suelo o abandonar una preocupación.	放下 (fàng xià)
-
 v. Descargar	下载 (xià zài)
 
 ##417## Tranquilizarse. \n Matiz: Dejar de estar preocupado (lit. "soltar el corazón").	放心 (fàng xīn)
@@ -713,8 +697,6 @@ v. Descargar	下载 (xià zài)
 ##419## Volar. \n Matiz: Desplazarse por el aire (aves o máquinas).	飞 (fēi)
 
 ##420## Avión. \n Matiz: Vehículo de transporte aéreo.	飞机 (fēi jī)
-
-##421## No / Incorrecto. \n Matiz: Prefijo formal de negación (similar a "in-" o "no-").	非 (fēi)
 
 ##422## Muy / Extraordinario. \n Matiz: Grado de intensidad superior a 很 (hěn).	非常 (fēi cháng)
 
@@ -730,11 +712,7 @@ v. Descargar	下载 (xià zài)
 
 ##428## Dividirse en. \n Matiz: Clasificar o descomponer un todo en varias partes.	分为 (fēn wéi)
 
-##429## Parte de / Fracción. \n Matiz: Estructura para expresar porcentajes y fracciones (ej: 1/3).	分之 (fēn zhī)
-
 ##430## Minuto. \n Matiz: Unidad de medida de tiempo de 60 segundos.	分钟 (fēn zhōng)
-
-##431## Agrupar / Dividir en grupos. \n Matiz: Organizar personas o cosas en pequeñas unidades.	分组 (fēn zǔ)
 
 ##432## Clasificador para raciones o documentos. \n Matiz: Indica una "copia" o una "parte" de un todo.	份 (fèn)
 
@@ -774,11 +752,7 @@ v. Descargar	下载 (xià zài)
 
 ##453## cambiar / transformar (algo de manera significativa). \n Matiz: Se usa mucho con cosas abstractas: vida, actitud, hábitos, situación.	改变 (gǎi biàn) \n 我想改变我的生活。
 
-##454## Apresurarse / Expulsar. \n Matiz: Tratar de alcanzar algo en el tiempo o echar a alguien.	赶 (gǎn)
-
-##456## En seguida / Urgentemente. \n Matiz: Realizar una acción de inmediato por necesidad.	赶紧 (gǎn jǐn)
-
-##457## Rápido / De prisa. \n Matiz: Similar a 赶紧, indica premura en la acción.	赶快 (gǎn kuài)
+##454## (v. base / 2) Apresurarse / Expulsar. \n Matiz: Tratar de alcanzar algo en el tiempo o echar a alguien. \n Para los compuestos, Se coloca antes del verbo (o de la frase verbal). Suele sonar a consejo práctico, aviso o reacción ante algo que conviene hacer sin demora.	赶 (gǎn) / 赶紧 (gǎn jǐn) / 赶快 (gǎn kuài)
 
 ##458## Atreverse. \n Matiz: Tener el valor o la audacia de realizar una acción.	敢 (gǎn)
 
@@ -806,13 +780,9 @@ v. Descargar	下载 (xià zài)
 
 ##470## Alto. \n Matiz: Referente a la estatura física, nivel, precio o volumen.	高 (gāo)
 
-##471## Clímax / Apogeo. \n Matiz: El punto de máxima intensidad en un evento o historia.	高潮 (gāo cháo)
-
 ##472## Precio alto. \n Matiz: Coste elevado de un producto o servicio.	高价 (gāo jià)
 
 ##473## Alta velocidad. \n Matiz: Rapidez excesiva o estándar de un movimiento.	高速 (gāo sù)
-
-##474## Autopista. \n Matiz: Carretera de varios carriles diseñada para tráfico rápido.	高速公路 (gāo sù gōng lù)
 
 ##475## Tren de alta velocidad. \n Matiz: Sistema ferroviario moderno y rápido (bala).	高铁 (gāo tiě)
 
@@ -832,7 +802,7 @@ v. Descargar	下载 (xià zài)
 
 ##484## Estatura / Talla. \n Matiz: Se refiere exclusivamente a la altura de una persona.	个子 (gè zi)
 
-##485## Cada / Diversos. \n Matiz: Se refiere a cada uno de los elementos de un conjunto.	各 (gè)
+##485## Cada / Diversos. \n Matiz: Se refiere a cada uno de los elementos de un conjunto. \n Similar a 每个	各 (gè)
 
 ##486## "varios lugares", "todas partes" o "cada lugar". \n Matiz: Diferentes regiones o localidades de un país o mundo.	各地 (gè dì) \n 这种菜在全国各地都能吃到。- Este plato se puede comer en todas partes del país.
 
@@ -874,17 +844,13 @@ v. Descargar	下载 (xià zài)
 
 ##508## Común / Conjunto. \n Matiz: Algo compartido o realizado por varias personas.	共同 (gòng tóng)
 
-##509## Poseer en común / Total. \n Matiz: Propiedad compartida o suma de elementos.	共有 (gòng yǒu)
-
 ##510## Resfriado.	感冒 (gǎn mào)
 
 ##511## Gélido / Frío extremo. \n Es una palabra formal y literaria. Se usa para describir el clima de Siberia, el invierno profundo o en noticias. No se usa mucho en una charla casual tomando un café.	寒冷 (hán lěng)
 
 ##512## Frío (intenso). \n Es el frío que cala, el que te hace buscar un abrigo grueso. Es una sensación que suele ser incómoda.	冷 (lěng)
 
-##513## (raíz) Fresco / Frío al tacto. \n Es un frío moderado. Puede ser el agua de la nevera o el viento de otoño. No llega a ser doloroso como lěng.	凉 (liáng)
-
-##514## (completo) Fresco y agradable. \n Es positivo. Se usa mucho en verano cuando sopla una brisa que te alivia del calor. Es la sensación de "¡qué a gusto se está aquí!".	凉快 (liáng kuài)
+##514## (raiz - completo) Fresco y agradable. \n Es positivo. Se usa mucho en verano cuando sopla una brisa que te alivia del calor. Es la sensación de "¡qué a gusto se está aquí!".	凉 (liáng) / 凉快 (liáng kuài)
 
 ##515## s. armario, guardarropa	衣柜 (yī guì)
 
@@ -923,8 +889,6 @@ v. Descargar	下载 (xià zài)
 ##533## Cerrar / Apagar. \n Matiz: Acción de interrumpir el paso, una conexión o la corriente eléctrica.	关 (guān)
 
 ##534## Apagar (dispositivo). \n Matiz: Específicamente para dispositivos electrónicos (móvil, PC).	关机 (guān jī)
-
-##535## Cerrar (físicamente). \n Matiz: Acción común de cerrar una puerta, ventana o cajón.	关上 (guān shàng)
 
 ##536## Relación / Conexiones. \n Matiz: Vínculo entre personas o cosas; en China implica "influencia".	关系 (guān xì)
 
@@ -1002,13 +966,9 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##576## Bonito / Atractivo. \n Matiz: Visualmente agradable de ver (personas u objetos).	好看 (hǎo kàn)
 
-##578## Buena acción / Suceso positivo. \n Matiz: Algo bueno que ocurre o que uno realiza.	好事 (hǎo shì)
-
 ##579## Agradable al oído. \n Matiz: Sonido, música o voz que resulta placentera de escuchar.	好听 (hǎo tīng)
 
 ##580## Divertido / Entretenido. \n Matiz: Algo que produce diversión o dan ganas de jugar/participar.	好玩儿 (hǎo wán ér)
-
-##581## Buen amigo. \n Matiz: Persona con la que se tiene una amistad estrecha y leal.	好友 (hǎo yǒu)
 
 ##582## Beber. \n Matiz: Acción de ingerir líquidos.	喝 (hē)
 
@@ -1918,7 +1878,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1061## Cerveza.	啤酒 (pí jiǔ)
 
-##1062## Clasificador para artículos, capítulos o escritos. \n Ej: Este texto (lección) tiene algunos puntos que no entiendo, así que leí la primera lección dos veces de principio a fin.	篇 (piān) \n 这篇课文有几个不懂的地方，所以我把第一课读了两遍。(Zhè piān kèwén yǒu jǐ gè bù dǒng de dìfang, suǒyǐ wǒ bǎ dì-yī kè dú le liǎng biàn)
+##1062## Clasificador para artículos, capítulos o escritos.	篇 (piān)
 
 ##1063## Rebanada / Trozo plano. \n Matiz: Objetos delgados y planos (fotos, hojas, pastillas).	片 (piàn)
 
@@ -3480,8 +3440,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1888## v. abandonar, rendirse	放弃 (fàng qì)
 
 ##1889## Especialmente / Sobre todo. \n es estrictamente un adverbio. Se utiliza para resaltar un elemento específico dentro de un grupo o una situación general que acabas de mencionar.	尤其 (yóu qí). \n Casi siempre lo verás acompañado de 是 (shì) formando 尤其是 (yóu qí shì).
-
-##1891## fr. soplar (viento)	刮风 (guā fēng)
 
 ##1892## estimar, calcular. \n Matiz: Hacer una estimación basada en lo que crees (no 100% seguro)	估计 (gū jì)
 
