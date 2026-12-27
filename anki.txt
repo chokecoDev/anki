@@ -148,8 +148,6 @@ adj. servicial. \n Ej: Él es una persona muy servicial, a menudo ayuda a los ve
 
 ##82## Transformarse en / Convertirse en. \n Es el término más común y físico. Indica un cambio de forma, naturaleza o estado, a menudo de manera evidente o drástica.	变成 (biàn chéng) \n \n 水变成了冰。\n Shuǐ biàn chéng le bīng. \n El agua se convirtió en hielo.
 
-##83## Pasar a ser / Convertirse en (Formal). \n Se usa en textos científicos, noticias o informes técnicos. Es más preciso y menos coloquial.	变为 (biàn wèi) \n \n 液体变为气体。\n Yètǐ biàn wèi qìtǐ \n El líquido pasa a ser gas. (Lenguaje de manual de física).
-
 ##84## Convertirse en / Llegar a ser (Identidad). \n Este se usa principalmente para roles, profesiones o estatus sociales.	成为 (chéng wéi) \n Estructura: Persona/Entidad + 成为 + Profesión/Estatus
 
 ##85## v./s. Actuar, representar, dar una función (teatral, musical), show. \n Se refiere exclusivamente al mundo del espectáculo. No se usa para "demostrar" datos, sino para una ejecución artística frente a una audiencia. \n Se refiere al evento completo y organizado. Es un sustantivo o un verbo que implica que hay un escenario, luces, público y una hora de inicio.	演出 (yǎn chū)
@@ -904,8 +902,6 @@ v. Descargar	下载 (xià zài)
 
 ##498## Público / Común. \n Matiz: Que pertenece o es usado por toda la comunidad.	公共 (gōng gòng)
 
-##499## Autobús. \n Matiz: Vehículo de transporte colectivo de pasajeros.	公共汽车 (gōng gòng qì chē)
-
 ##501## Kilogramo. \n Matiz: Unidad de masa del sistema métrico.	公斤 (gōng jīn)
 
 ##502## Kilómetro. \n Matiz: Unidad de medida de longitud (distancia).	公里 (gōng lǐ)
@@ -1260,9 +1256,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##688## Persistir / Insistir. \n Matiz: Mantenerse firme en una acción o creencia a pesar de los obstáculos.	坚持 (jiān chí)
 
-##689## Restar / Disminuir. \n Matiz: Quitar una cantidad de un total o reducir la intensidad de algo.	减 (jiǎn)
-
-##690## Reducir / Disminuir. \n Matiz: Acción de bajar la cantidad, el número o el grado de algo.	减少 (jiǎn shǎo)
+##690## (2) (simple / completo) Reducir / Disminuir. \n Matiz: Acción de bajar la cantidad, el número o el grado de algo.	减 (jiǎn)/ 减少 (jiǎn shǎo)
 
 ##691## Revisar / Examinar. \n Matiz: Inspeccionar algo para verificar que esté bien o encontrar errores.	检查 (jiǎn chá)
 
@@ -1298,7 +1292,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##707## Bajar / Descender. \n Matiz: Caída o reducción de posición, nivel, precio o temperatura.	降 (jiàng)
 
-##708## Disminuir / Reducir. \n Matiz: Hacer que baje el nivel, la velocidad o el estándar de algo.	降低 (jiàng dī)
+##708## Disminuir / Reducir. \n Matiz: Estaba alto en una escala y ahora está bajo (temperaturas, costos/precios, velocidad, requisitos, riesgo, volumen).	降低 (jiàng dī)
 
 ##709## Rebaja de precio / Bajar el precio.	降价 (jiàng jià)
 
@@ -2034,8 +2028,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1095## Refresco / Gaseosa.	汽水 (qì shuǐ)
 
-##1096## Órgano (biológico).	器官 (qì guān)
-
 ##1097## Mil.	千 (qiān)
 
 ##1098## Kilogramo.	千克 (qiān kè)
@@ -2246,8 +2238,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1207## Prenda superior / Chaqueta.	上衣 (shàng yī)
 
-##1208## La semana pasada.	上周 (shàng zhōu)
-
 ##1209## Poco / Menos. \n Matiz: Escasa cantidad.	少 (shǎo)
 
 ##1210## Joven / Adolescente. \n Matiz: Etapa de la vida entre la infancia y la juventud.	少年 (shào nián)
@@ -2262,15 +2252,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1215## Estatura / Altura (persona).	身高 (shēn gāo)
 
-##1216## En el cuerpo / Encima. \n Matiz: Llevar algo puesto o consigo en ese momento.	身上 (shēn shàng)
-
 ##1217## Cuerpo / Salud.	身体 (shēn tǐ)
 
 ##1218## Profundo / Oscuro (color). \n Matiz: Gran distancia hacia el fondo o tono fuerte.	深 (shēn)
 
 ##1219## ¿Qué?	什么 (shén me)
-
-##1220## ¿De qué tipo? / ¿Cómo? Matiz: Pregunta por las características de algo.	什么样 (shén me yàng)
 
 ##1221## Incluso / Hasta. \n Matiz: Enfatiza un caso extremo que resulta sorprendente.	甚至 (shèn zhì)
 
@@ -3759,7 +3745,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##2010## Día festivo / vacaciones. \n Matiz: Día en que normalmente no se trabaja o estudia.	假日 (jià rì)
 
-##2011## Aliviar / reducir. \n Matiz: Hacer que algo negativo, como dolor, presión o carga, sea menor.	减轻 (jiǎn qīng)
+##2011## Aliviar. \n Matiz: Hacer que algo negativo, como dolor, presión o carga, sea menor.	减轻 (jiǎn qīng)
 
 ##2012## Gimnasio. \n Matiz: Lugar equipado para hacer ejercicio físico.	健身房 (jiàn shēn fáng)
 
@@ -3867,7 +3853,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##2066## Bosque. \n Matiz: Área extensa cubierta principalmente por árboles.	森林 (sēn lín)
 
-(2)[corta/completa] "un poco", "un tantito" o "levemente". Se utiliza para suavizar el tono de una petición, reducir la intensidad de una acción, un estado o un adjetivo. \n Rara vez se usa solo; casi siempre actúa en conjunto con palabras como 一点儿 (yìdiǎnr), 一下 (yíxià) o 有点儿 (yǒudiǎnr) para "enmarcar" el adjetivo o verbo.	稍微 (shāo wēi) / 稍 (shāo)
+(2)[corta/completa] "un poco", "un tantito" o "levemente". Se utiliza para suavizar el tono de una petición, reducir la intensidad de una acción, un estado o un adjetivo. \n Rara vez se usa solo; casi siempre actúa en conjunto con palabras como 一点儿 (yìdiǎnr), 一下 (yíxià) o 有点儿 (yǒudiǎnr) para "enmarcar" el adjetivo o verbo.	\n Ej: Por favor, espere un momento.	稍微 (shāo wēi) / 稍 (shāo) \n 请稍微等一下
 
 ##2069## Poco común / raro. \n Matiz: Algo que ocurre o se encuentra con poca frecuencia.	少见 (shǎo jiàn)
 
@@ -3915,7 +3901,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##2091## Cubo / barril / recipiente. \n Matiz: Recipiente, generalmente cilíndrico, utilizado para contener líquidos u otros materiales.	桶 (tǒng)
 
-##2092## Dolor de cabeza. \n Matiz: Dolor localizado en la cabeza.	头痛 (tóu tòng)
+##2092## (2~)Dolor de cabeza. \n Matiz: Dolor localizado en la cabeza.	头痛 (tóu tòng) / 头​疼 (tóu téng)
 
 ##2093## Lanzar / introducir / sacar al mercado. \n Matiz: Según el contexto puede significar proponer algo, lanzar un producto o introducir una nueva medida.	推出 (tuī chū)
 
