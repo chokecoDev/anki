@@ -1002,7 +1002,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##597## s. Color rojo	红色 (hóng sè)
 
-##598## de repente. \n Es solo adverbio. \n Es exclusivamente un adverbio. Su único trabajo es ir antes de un verbo para indicar que la acción ocurrió de forma rápida. Nunca puede usarse para describir un sustantivo ni puede ir acompañado de palabras de intensidad como 很 (muy) o 太 (demasiado).	忽然 (hū rán)
+##598## de repente. \n Es solo adverbio. \n Es exclusivamente un adverbio. Su único trabajo es ir antes de un verbo para indicar que la acción ocurrió de forma rápida. Nunca puede usarse para describir un sustantivo ni puede ir acompañado de palabras de intensidad como 很 (muy) o 太 (demasiado).	忽然 (hū rán) \n 天忽然下雨了。- Tiān hūrán xiàyǔ le.- De repente empezó a llover.
 
 ##599## Sobre rojo / Regalo monetario. \n Matiz: Regalo de dinero en un sobre rojo, tradicional en bodas o Año Nuevo Chino.	红包 (hóng bāo)
 
@@ -1022,9 +1022,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##609## Desventaja / Daño. \n Matiz: Aspecto negativo o perjuicio que algo puede causar.	坏处 (huài chù)
 
-##610## Mala persona. \n Matiz: Alguien que actúa con maldad o comete delitos.	坏人 (huài rén)
-
-##611## Protección ambiental. \n Matiz: Abreviatura de 环境保护 (protección del medio ambiente).	环保 (huán bǎo)
+##611## Protección ambiental.	环保 (huán bǎo)
 
 ##612## Cambiar / Canjear. \n Matiz: Sustituir una cosa por otra (dinero, ropa, lugar).	换 (huàn)
 
@@ -1036,13 +1034,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##616## Responder / Respuesta. \n Matiz: Reacción verbal a una pregunta o cuestionamiento.	回答 (huí dá)
 
-##617## Regresar a. \n Matiz: Volver a un lugar donde se estuvo previamente.	回到 (huí dào)
-
 ##618## Responder / Réplica. \n Matiz: Responder formalmente a un mensaje, correo o carta.	回复 (huí fù)
-
-##619## Regresar al país. \n Matiz: Volver al país de origen desde el extranjero.	回国 (huí guó)
-
-##620## Regresar a casa.	回家 (huí jiā)
 
 ##621## Regresar (aquí). \n Matiz: Volver hacia donde se encuentra el hablante.	回来 (huí lái)
 
@@ -1064,7 +1056,7 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##630## O / O bien. \n Matiz: Conjunción para afirmaciones; para preguntas se usa 还是.	或者 (huò zhě)
 
-##631## Mercancía / Productos. \n 1. Se enfoca en los bienes como objetos físicos, la carga o el inventario. Es un término más terrenal, coloquial y fundamental en el mundo de la logística, los almacenes y los envíos (La mercancía física o el inventario). \n 2. Es un término formal, económico y de marketing. Se refiere a la mercancía que ya tiene un valor de mercado, que está lista, empaquetada y exhibida para su venta al consumidor final. (El producto comercial formal)	货 (huò) / 商品 (shāng pǐn) \n 1. 发货 - Enviar la mercancía / Despachar. \n 2. 超市里有很多种 商品。- En el supermercado hay muchos tipos de productos.
+##631## (2) Mercancía / Productos. \n 1. Se enfoca en los bienes como objetos físicos, la carga o el inventario. Es un término más terrenal, coloquial y fundamental en el mundo de la logística, los almacenes y los envíos (La mercancía física o el inventario). \n 2. Es un término formal, económico y de marketing. Se refiere a la mercancía que ya tiene un valor de mercado, que está lista, empaquetada y exhibida para su venta al consumidor final. (El producto comercial formal)	货 (huò) / 商品 (shāng pǐn) \n 1. 发货 - Enviar la mercancía / Despachar. \n 2. 超市里有很多种 商品。- En el supermercado hay muchos tipos de productos.
 
 ##633## Obtener / Ganar. \n Matiz: Conseguir algo abstracto como experiencia, éxito o un premio.	获得 (huò dé)
 
@@ -1094,8 +1086,6 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##647## A tiempo / Oportuno. \n lit. Alcanzar el tiempo \n Matiz: Hacer algo en el momento justo o sin retraso.	及时 (jí shí) \n 谢谢你及时告诉我。- Gracias por decírmelo oportunamente / a tiempo (antes de que cometiera un error).
 
-##648## Extremadamente. \n Matiz: Sufijo que se coloca después del adjetivo para enfatizar.	极了 (jí le)
-
 ##649## Varios / Cuántos. \n Matiz: Para preguntar cantidades pequeñas (menos de 10) o decir "unos pocos".	几 (jǐ)
 
 ##650## (2) (adv.) Casi. \n Matiz: Por muy poco no sucede algo.	几乎 (jī hū) / 差不多 (chà bu duō - Funciona también como predicado) \n 这两个人长得差不多 。 - Son casi iguales.
@@ -1121,8 +1111,6 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 ##660## s. reportero, periodista	记者 (jì zhě)
 
 ##661## El "Valor" como Dato o Costo	值 (zhí)
-
-##662## Memorizar / Recordar. \n Matiz: Énfasis en el resultado de haber fijado algo con éxito en la memoria.	记住 (jì zhù)
 
 ##663## Tecnología / Técnica. \n Matiz: Conocimientos técnicos especializados o aplicaciones científicas.	技术 (jì shù)
 
@@ -1180,10 +1168,6 @@ Como Dirección ("Pasar / Ir hacia allá") \n En este caso, la palabra funciona 
 
 ##693## Ver. \n Matiz: Percibir con la vista. \n Caracter simple	见 (jiàn)
 
-##694## Llegar a ver. \n Matiz: Enfatiza el resultado de haber visto a alguien o algo.	见到 (jiàn dào)
-
-##695## Haber visto. \n Matiz: Indica la experiencia previa de haber conocido o visto algo antes.	见过 (jiàn guò) \n 我见过那个人。
-
 ##696## Verse / Reunirse. \n Matiz: El encuentro recíproco y físico entre dos o más personas.	见面 (jiàn miàn)
 
 ##697## Pieza / Clasificador. \n Matiz: Unidad para prendas de vestir superiores, regalos o asuntos.	件 (jiàn)
@@ -1206,7 +1190,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##706## Beca. \n Matiz: Ayuda económica concedida a estudiantes por sus méritos académicos.	奖学金 (jiǎng xué jīn)
 
-##707## Bajar / Descender. \n Matiz: Caída o reducción de posición, nivel, precio o temperatura.	降 (jiàng)
+##707## Bajar / Descender. \n Matiz: Caída o reducción de posición, nivel, precio o temperatura. Caracter base	降 (jiàng)
 
 ##708## Disminuir / Reducir. \n Matiz: Estaba alto en una escala y ahora está bajo (temperaturas, costos/precios, velocidad, requisitos, riesgo, volumen).	降低 (jiàng dī)
 
@@ -1232,7 +1216,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##721## Llamar / Gritar. \n Matiz: Nombrar a alguien, producir un sonido o pedir/ordenar algo.	叫 (jiào)
 
-##722## Ser llamado. \n Matiz: Se utiliza para dar el nombre oficial o la definición de algo.	叫作 (jiào zuò)
+##722## Ser llamado. \n Matiz: Se utiliza para dar el nombre oficial o la definición de algo.	叫作 (jiào zuò) \n 这家咖啡馆叫作“时光”。- Zhè jiā kāfēiguǎn jiàozuò “Shíguāng”.- Esta cafetería se llama «Tiempo». \n Igual que 叫 pero formal.
 
 ##723## Enseñar. \n Matiz: Acción de transmitir conocimientos, doctrinas o habilidades.	教 (jiào)
 
@@ -1248,13 +1232,9 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##730## Educación. \n Matiz: Proceso de formación intelectual, moral y afectiva de las personas.	教育 (jiào yù)
 
-##731## Terminar de construir, quedar construido. \n Se utiliza principalmente para infraestructuras, edificios, sistemas o grandes proyectos.	建成 (jiàn chéng)
-
 ##732## Paisaje, vista, escena (natural). \n Se refiere a la belleza visual de un lugar, generalmente natural o urbano. Es lo que ves cuando miras por una ventana o viajas.	景色 (jǐng sè)
 
 ##733## Significa "recoger", "recibir" o "contestar". Su enfoque principal es la recepción; describe la acción de ir al encuentro de alguien o algo que está llegando a un punto específico para esperarlo, "atraparlo" y luego llevarlo contigo (o contestar en el caso de llamadas).	接 (jiē) \n 去机场接朋友 - ir al aeropuerto a recoger a un amigo.
-
-##734## Recibir. \n Matiz: Enfatiza el hecho de haber obtenido algo enviado (mensaje, llamada).	接到 (jiē dào)
 
 ##735## Aceptar. \n Matiz: Admitir una propuesta, regalo, crítica o una realidad.	接受 (jiē shòu)
 
@@ -1348,8 +1328,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##780## Organizar / Realizar. \n Matiz: Llevar a cabo un evento, exposición o concurso.	举办 (jǔ bàn)
 
-##781## Levantar la mano.	举手 (jǔ shǒu)
-
 ##782## Celebrar / Tener lugar. \n Matiz: Acción formal de realizar una ceremonia o reunión.	举行 (jǔ xíng)
 
 ##783## Oración / Frase. \n Matiz: Unidad gramatical con sentido completo.	句子 (jù zi)
@@ -1388,11 +1366,9 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##800## Opinión, manera de ver algo. \n Se usa mucho en conversaciones cotidianas y suele sonar más personal o informal. \n Se enfoca en la perspectiva personal.	看法 (kàn fǎ) \n 你对这个电影有什么看法？
 
-##801## (2) Ver / Divisar. \n Se enfoca en el resultado	看见 (kàn jiàn) / 看到 (kàn dào)
+##801## Ver / Divisar. \n Se enfoca en el resultado	看见 (kàn jiàn)
 
 ##802## Por lo visto / Al parecer. \n Matiz: Conclusión lógica basada en lo que se observa.	看来 (kàn lái)
-
-##804## Parecer visualmente. \n Matiz: Muy similar a 看起来, centrado en la impresión óptica.	看上去 (kàn shàng qù)
 
 ##805## Examinar / Poner a prueba. \n Matiz: Raíz para evaluar conocimientos o resistencia.	考 (kǎo)
 
@@ -1418,7 +1394,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##817## Posible / Tal vez. \n Matiz: Indica probabilidad o una suposición sobre un hecho.	可能 (kě néng)
 
-##818## Pero (3). \n Matiz: Conector de contraste.	不过 (suave, ligera, conversacional) \n 可是 (contraste más fuerte o emocional) \n 我本来已经打算放弃了，可是他的话让我改变了主意。\n 但是 (más formal/directo)
+##818## Pero (3). \n Matiz: Conector de contraste.	不过 (bú guò) (suave, ligera, conversacional) \n 可是 (contraste más fuerte o emocional) \n 我本来已经打算放弃了，可是他的话让我改变了主意。\n 但是 (más formal/directo)
 
 ##819## Poder / Estar permitido. \n Matiz: Indica permiso o una posibilidad general de acción.	可以 (kě yǐ)
 
@@ -1484,8 +1460,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##851## Venir. \n Matiz: Movimiento hacia el lugar donde se encuentra el hablante.	来 (lái)
 
-##852## Llegar a. \n Matiz: Acción de arribar a un destino o punto específico.	来到 (lái dào)
-
 ##853## Estar a tiempo / Tener tiempo. \n Matiz: Indica que aún hay margen temporal para hacer algo.	来得及 (lái de jí)
 
 ##854## Provenir de / Venir de. \n Matiz: Indica el origen geográfico o la procedencia de algo. \n Ej: ¿De dónde vienes?	来自 (lái zì) \n 你来自哪里？(Nǐ láizì nǎlǐ?)
@@ -1505,10 +1479,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 ##862## Profesor / Maestro. \n Matiz: Título de respeto para quien enseña.	老师 (lǎo shī)
 
 ##863## Siempre / Todo el tiempo. \n Matiz: Adverbio que suele implicar queja por un hábito molesto.	老是 (lǎo shì)
-
-##864## Anciano / Viejo. \n Matiz: Forma coloquial (a veces algo informal) de llamar a un hombre mayor.	老头儿 (lǎo tou er)
-
-##865## Alegre / Música. \n Matiz: Sentimiento de alegría (lè) o arte sonoro (yuè).	乐 (lè)
 
 ##866## Partícula de cambio o finalización. \n Matiz: Indica que una acción ha concluido o que hay una nueva situación.	了 (le)
 
@@ -1535,10 +1505,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 ##878## s. Comida rápida	快餐 (kuài cān)
 
 ##879## s. comida china	中餐 (zhōng cān)
-
-##880## Vasto / Extenso (La Sensación). \n Esta palabra no se usa para medir con una regla, sino para describir algo que se pierde de vista.	宽广 (kuān guǎng)
-
-##881## paréntesis (3)	括号 (kuò hào)
 
 ##882## No llegar a tiempo \n Estructura: **了 \n \n Para indicar que no hay tiempo para una acción específica. \n Estructura: ** + Verbo / Frase. 	来不及 (lái bù jí). \n 估计来不及了，集合时间马上就到了。
 
@@ -1632,9 +1598,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##932## Desordenado / Caótico. \n Matiz: Falta de orden físico o conducta temeraria/sin lógica.	乱 (luàn)
 
-##933## Mamá (corto).	妈 (mā)
-
-##934## Mamá (estándar).	妈妈 (mā mā)
+##934## Mamá.	妈妈 (mā mā)
 
 ##935## Molesto / Problema. \n Matiz: Algo que causa inconvenientes o requiere mucho esfuerzo.	麻烦 (má fán)
 
@@ -1648,7 +1612,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##940## Vender.	卖 (mài)
 
-##941## Lleno / Completo. \n Matiz: Que ha alcanzado su capacidad máxima; también "totalmente".	满 (mǎn)
+##941## Lleno / Completo. \n Matiz: Que ha alcanzado su capacidad máxima; también "totalmente". Caracter base	满 (mǎn)
 
 ##942## Satisfecho. \n Matiz: Sentirse contento porque se han cumplido los deseos.	满意 (mǎn yì)
 
@@ -1660,23 +1624,13 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##946## Sombrero / Gorro.	帽子 (mào zi)
 
-##947## Correcto / Exacto. \n Matiz: Confirmar que una afirmación es verdadera.	没错 (méi cuò)
-
-##949## Inútil / Sin valor. \n Matiz: Algo que no sirve para nada o no tiene eficacia.	没用 (méi yòng)
-
 ##950## No tener / No haber. \n Matiz: Negación de existencia o posesión (tiempo pasado/presente).	没有 (méi yǒu)
 
 ##951## Cada. \n Matiz: Se refiere a los miembros de un grupo de uno en uno.	每 (měi)
 
 ##952## Bello, hermoso. \n Matiz: Raíz para la belleza o la bondad estética.	美 (měi)
 
-##953## Dólar (coloquial). \n Matiz: Literalmente "oro americano".	美金 (měi jīn)
-
 ##954## adj. Hermoso / Bello. \n Matiz: Belleza formal y elevada (paisajes, artes, personas). \n Palabra completa	美丽 (měi lì)
-
-##955## Mujer bella / "Guapa".	美女 (měi nǚ)
-
-##956## Dólar (término oficial).	美元 (měi yuán)
 
 ##957## Hermana menor.	妹妹 (mèi mèi)
 
@@ -1687,8 +1641,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 ##960## Boleto de entrada / Ticket. \n Matiz: Documento para entrar a museos, cines o parques.	门票 (mén piào)
 
 ##961## Sueño. \n Matiz: Actividad mental al dormir o una ilusión futura.	梦 (mèng)
-
-##962## Soñar con. \n Matiz: Ver o experimentar algo específicamente mientras se duerme.	梦见 (mèng jiàn)
 
 ##963## Sueño / Anhelo. \n Matiz: Una gran meta idealizada que se desea alcanzar.	梦想 (mèng xiǎng)
 
@@ -1706,7 +1658,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##970## adj. lento	慢 (màn)
 
-##971## s. gato	猫 (māo) \n 猫 (neko)
+##971## s. gato	猫 (māo)
 
 ##973## (2) abajo. \n Se usa para indicar la posición relativa de un objeto respecto a otro (debajo de...). \n Es puramente espacial.	下边 (xià biān) / 下面 (xià miàn)
 
@@ -1714,9 +1666,7 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 
 ##975## Está bien, no hay problema. \n Respuesta estándar / formal a una disculpa	没关系 (méi guān xì)
 
-##976## No es nada. \n se usa para restarle importancia a algo que hiciste o para ocultar lo que estas pensando/haciendo. 	没什么 (méi shén me)
-
-##977## Está bien, no es nada. \n Mucho más informal (Típico del norte de China)	没事儿 (méi shì ér)
+##976## (2) No es nada. \n se usa para restarle importancia a algo que hiciste o para ocultar lo que estas pensando/haciendo. 	没什么 (méi shén me) / 没事儿 (méi shì ér)
 
 ##978## Comida deliciosa, gastronomía, manjar, "gourmet". \n Mientras que la palabra comida en general es 食物 (shí wù), esta palabra implica calidad y placer. No es simplemente algo que comes para no tener hambre; es algo que destaca por su sabor, presentación o tradición. Es el término que usarías en un blog de viajes o al recomendar un restaurante excelente.	美食 (měi shí)
 
@@ -1735,8 +1685,6 @@ s. Futuro. \n Matiz: El tiempo o los sucesos que vendrán después del presente.
 ##985## Nombre / Clasificador para profesiones. \n Matiz: Unidad para personas (formal) o posición en un ranking. \n Ej: Nuestra empresa recibió tres ingenieros nuevos.	名 (míng) \n 我们公司新来了三名工程师。(Wǒmen gōngsī xīn láile sān míng gōngchéngshī.)
 
 ##986## Lista de nombres / Nómina. \n Matiz: Documento que enumera personas inscritas o invitadas.	名单 (míng dān)
-
-##987## Marca famosa. \n Matiz: Productos de marca reconocida y prestigio.	名牌儿 (míng pái er)
 
 ##988## Celebridad / Famoso. \n Matiz: Persona ampliamente conocida por el público.	名人 (míng rén)
 
@@ -1802,8 +1750,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1020## Usted. \n Matiz: Forma respetuosa de "tú".	您 (nín)
 
-##1021## Tranquilo / Sereno. \n Matiz: Paz ambiental o calma profunda del espíritu.	宁静 (níng jìng)
-
 ##1022## Vaca / Buey / Genial. \n Matiz: Animal o adjetivo coloquial para alguien muy talentoso.	牛 (niú)
 
 ##1023## Leche de vaca.	牛奶 (niú nǎi)
@@ -1822,7 +1768,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1030## Mujer (adulta).	女人 (nǚ rén)
 
-##1031## (JAP) Persona (de un país)~	人 (rén) \n ~人 (~jin)
+##1031## Persona. Caracter básico.	人 (rén)
 
 ##1032## Chica / Estudiante femenina.	女生 (nǚ shēng)
 
@@ -1832,7 +1778,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1035## Trepar / Gatear. \n Matiz: Subir una montaña o el movimiento de los bebés.	爬 (pá)
 
-##1036## Temer / Tener miedo. \n Matiz: Sentimiento de temor o "me temo que...".	怕 (pà)
+##1036## Temer / Tener miedo. \n Matiz: Sentimiento de temor o "me temo que...". Caracter base	怕 (pà)
 
 ##1037## Palmear / Tomar (fotos). \n Matiz: Golpear suavemente o capturar imágenes/videos.	拍 (pāi)
 
@@ -1874,8 +1820,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1059## Criticar. \n Matiz: Señalar fallos o errores de alguien.	批评 (pī píng)
 
-##1060## Bolso de cuero / Cartera.	皮包 (pí bāo)
-
 ##1061## Cerveza.	啤酒 (pí jiǔ)
 
 ##1062## Clasificador para artículos, capítulos o escritos.	篇 (piān)
@@ -1884,15 +1828,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1064## Boleto / Ticket / Entrada.	票 (piào)
 
-##1065## Precio del boleto / Tarifa.	票价 (piào jià)
-
 ##1066## Guapa / Hermoso / Bien hecho. \n Matiz: Belleza física o una acción ejecutada con maestría.	漂亮 (piào liàng)
 
 ##1067## Ordinario / Habitualmente. \n Matiz: Lo que sucede normalmente, sin nada especial.	平常 (píng cháng)
 
 ##1069## Manzana.	苹果 (píng guǒ)
-
-##1070## Botella / Clasificador. \n Matiz: Recipiente para líquidos.	瓶 (píng)
 
 ##1071## Botella / Frasco.	瓶子 (píng zi)
 
@@ -2004,8 +1944,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1127## Fanático / Hincha.	球迷 (qiú mí)
 
-##1128## Zapatillas de deporte.	球鞋 (qiú xié)
-
 ##1129## Área / Distrito / Zona. \n Caracter simple	区 (qū)
 
 ##1130## significa "diferencia" o el verbo "distinguir" / "diferenciar". \n Matiz: Lo que hace que algo sea distinto de otro.	区别 (qū bié) \n Estructura (noun): A 和 B 有什么区别？
@@ -2021,8 +1959,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1135## Todo / Totalidad. \n Matiz: El conjunto completo sin excepciones.	全部 (quán bù)
 
 ##1136## Nacional / Todo el país.	全国 (quán guó)
-
-##1138## Todo el año / Anual.	全年 (quán nián)
 
 ##1139## s. el mundo entero; global. \n El cambio climático global tiene un gran impacto.	全球 (quán qiú) \n 全球气候变化影响很大。- El cambio climático global tiene un gran impacto.
 
@@ -2048,8 +1984,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1151## Animado / Bullicioso. \n Matiz: Ambiente con mucha gente y actividad alegre.	热闹 (rè nào)
 
-##1152## Adolescente / Juventud. \n Esta palabra cubre un rango de edad que va aproximadamente desde los 12 hasta los 24 años. Es decir, incluye la pubertad, la adolescencia y los primeros años de la edad adulta.	青少年 (qīng shào nián)
-
 ##1153## s. otoño (2)	秋天 / 秋季 (qiū tiān / qiū jì)
 
 ##1154## Todo, completo, entero, total. \n Se usa principalmente como adjetivo para expresar totalidad. En algunos contextos puede funcionar como adverbio con el sentido de “completamente”, pero es más común que forme parte de palabras o expresiones. También puede actuar como prefijo indicando que algo abarca a todo un grupo o lugar.	全 (quán)
@@ -2061,8 +1995,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1157## Considerar, opinar, creer formalmente. \n Se usa para dar una opinión basada en el juicio o la lógica. \n Es una conclusión a la que has llegado tras analizar algo. Es más formal que "想". \n Uso: Cuando ya tienes una postura, conclusión o juicio formado.	认为 (rèn wéi) \n 我认为这个计划很好。- Opino / Creo que este plan es muy bueno.
 
 ##1158## Pensar, querer, extrañar. \n Es la palabra "comodín". Se usa para procesos mentales generales, deseos inmediatos o el sentimiento de echar de menos a alguien. Es menos formal que las demás.	想 (xiǎng)
-
-##1159## Acordarse de, venir a la mente, recordar de repente. \n Indica el resultado de una búsqueda mental. Es ese momento "Eureka" cuando algo que habías olvidado vuelve a tu memoria.	想起 (xiǎng qǐ)
 
 ##1160## Creer (erróneamente), pensar (y estar equivocado). \n ¡Cuidado aquí! Se usa exclusivamente cuando pensabas algo que resultó ser falso. En español equivale a: "Yo pensaba que... (pero resulta que no)".	以为 (yǐ wéi)
 
