@@ -2006,15 +2006,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1165## a la mano, cerca de uno, en el entorno cercano. \n Expresa ubicación física inmediata. \n Ejemplos: No tengo el celular a la mano (conmigo), Él está justo a mi lado.	身边 (shēn biān)
 
-##1166## La gente / Las personas. \n Matiz: Término general para referirse a un grupo indeterminado de personas.	人们 (rén men)
-
 ##1167## Vida humana / La vida. \n Matiz: Se refiere al transcurso de la existencia de una persona.	人生 (rén shēng)
 
 ##1168## Número de personas.	人数 (rén shù)
 
 ##1169## Personal / Staff. \n Matiz: Individuos que trabajan en una organización o tarea específica.	人员 (rén yuán)
-
-##1170## Reconocer / Identificar. \n Matiz: Lograr identificar a alguien o algo ya visto anteriormente.	认出 (rèn chū)
 
 ##1171## Reconocer. \n Matiz: Conocer o identificar algo/alguien por la vista (menos común que 认识).	认得 (rèn de)
 
@@ -2063,12 +2059,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1194## Arriba / Subir / Siguiente. \n Matiz: Posición, movimiento ascendente o tiempo previo.	上 (shàng)
 
 ##1195## Ir a trabajar. \n Matiz: Empezar la jornada laboral o dirigirse al puesto.	上班 (shàng bān)
-
-##1196## Arriba / Parte superior. \n Matiz: Ubicación física sobre algo.	上边 (shàng biān)
-
-##1197## La última vez. \n Matiz: Referirse a la ocasión inmediatamente anterior.	上次 (shàng cì)
-
-##1198## El mes pasado.	上个月 (shàng gè yuè)
 
 ##1199## Ir a clase / Dar clase. \n Matiz: Tanto para el alumno que asiste como para el profesor.	上课 (shàng kè)
 
@@ -2124,8 +2114,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1230## s. Voz / Sonido / Tono.	声音 (shēng yīn)
 
-##1231## v. ahorrar dinero	省钱 (shěng qián)
-
 ##1232## Fracasar / Derrota. \n Matiz: No lograr el objetivo o perder una competencia.	失败 (shī bài)
 
 ##1233## Perder. \n Matiz: Dejar de poseer algo importante (tiempo, oportunidad, vida).	失去 (shī qù)
@@ -2160,8 +2148,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1248## Mundo.	世界 (shì jiè)
 
-##1249## Copa del Mundo.	世界杯 (shì jiè bēi)
-
 ##1250## Mercado. \n Matiz: Lugar de compraventa o el sistema económico.	市场 (shì chǎng)
 
 ##1251## Zona urbana. \n Matiz: El área dentro de los límites de la ciudad.	市区 (shì qū)
@@ -2188,7 +2174,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1263## Hablar. \n Tono neutral	说话 (shuō huà)
 
-##1264## Especial. \n Puede ser adjetivo o adverbio. Se usa para dar énfasis (como "muy" o "especialmente"). \n Cuando funciona como adverbio puede ser intercambiable con 尤其.	特别 (tè bié)
+Especial. \n Puede ser adjetivo o adverbio. Se usa para dar énfasis (como "muy" o "especialmente"). \n Cuando funciona como adverbio puede ser intercambiable con 尤其.	特别 (tè bié)
 
 ##1265## Cargar o levantar. \n Se usa cuando llevas algo que tiene un asa o que cuelga de tu mano. \n Mencionar o Sacar un tema \n Este es el uso más común en la vida diaria. Imagina que "levantas" un tema para que otros lo vean. \n Aumentar, Extraer o Promover \n Se usa para elevar un nivel o sacar algo de un lugar. \n Caracter simple	提 (tí)
 
@@ -2202,9 +2188,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1270## escuchar, oir (el verbo base)	听 (tīng)
 
-##1271## Lograr oir (2)	听到 / 听见 (tīng dào / tīng jiàn)
-
-##1272## Atender a una explicación, escuchar una conferencia.	听讲 (tīng jiǎng)
+Lograr oir	听见 (tīng jiàn)
 
 ##1273## Sintonizar / Escuchar (radio, noticias o podcasts): Se refiere a recibir o captar (*) una señal invisible (frecuencia de radio/audio) para escucharla (*).	收听 (shōu tīng)
 
@@ -2216,15 +2200,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1277## Sala / Habitación. \n Matiz: Se usa frecuentemente como sufijo.	室 (shì)
 
-##1278## (JAP) Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì) \n です (desu)
-
-##1279## (Only JP)Su función principal es decirle a la persona que te escucha: "Oye, el tema del que voy a hablar en esta oración es este". En español, su equivalente más cercano sería decir "En cuanto a...", "Hablando de..." o "Sobre...".	は (wa)
-
-##1280## ¿Es o no es? / ¿Verdad? Matiz: Usado al final para confirmar o como pregunta directa.	是不是 (shì bú sǐ)
+Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1281## Si / Ya sea que. \n Matiz: Conector formal equivalente al "si o no".	是否 (shì fǒu)
 
-##1283## Su significado principal gira en torno a la idea de "guardar", "recoger", "juntar" o "recibir". \n Cuando usamos *, nos enfocamos en la idea física de concentración: tomar elementos que están expuestos o sueltos y guardarlos, ordenarlos o juntarlos para que no estén dispersos o desordenados. \n Caracter simple.	收 (shōu)
+##1283## Su significado principal gira en torno a la idea de "guardar", "recoger", "juntar" o "recibir". \n Cuando usamos *, nos enfocamos en la idea física de concentración: tomar elementos que e听众stán expuestos o sueltos y guardarlos, ordenarlos o juntarlos para que no estén dispersos o desordenados. \n Caracter simple.	收 (shōu)
 
 ##1284## Recibir (un mensaje, paquete o regalo) \n Combinas la acción base de recibir (*) con el complemento de resultado 到 (dào), el cual indica que la acción fue un éxito y el objeto ha llegado a tus manos.	收到 (shōu dào)
 
@@ -2238,8 +2218,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1291## Teléfono móvil / Celular.	手机 (shǒu jī)
 
-##1292## En la mano / A mano. \n Matiz: Tener algo físicamente en posesión en ese momento.	手里 (shǒu lǐ)
-
 ##1293## Capital (de un país).	首都 (shǒu dū)
 
 ##1294## En primer lugar / Primero que nada.	首先 (shǒu xiān) \n 首先 se coloca al principio de una oración o cláusula para presentar el primer punto de una serie de argumentos o pasos. \n 首先，我要感谢大家。- En primer lugar, quiero agradecer a todos.
@@ -2251,8 +2229,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1297## Recibir / Ser objeto de. \n Matiz: Se usa para cosas abstractas (ej. recibir elogios).	受到 (shòu dào)
 
 ##1298## Resultar herido / Lesionarse. \n Ej: Ayer, mientras jugaba baloncesto, me lastimé el brazo.	受伤 (shòu shāng) \n 昨天打篮球的时候,我的胳膊受伤了。(Zuótiān dǎ lánqiú de shíhou, wǒ de gēbo shòushāng le.)
-
-##1299## Vendedor / Dependiente de tienda.	售货员 (shòu huò yuán)
 
 ##1300## Libro (cualquier tipo de libro). \n Se refiere a todos los libros en general. Puede ser una novela, un cómic, un libro de cocina, ciencia ficción, o simplemente el acto de leer.	书 (shū)
 
@@ -2285,8 +2261,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1314## Cepillo (objeto).	刷子 (shuā zi)
 
 ##1315## Guapo / Atractivo (hombres).	帅 (shuài)
-
-##1316## Chico guapo.	帅哥 (shuài gē)
 
 ##1317## Par / Doble / Clasificador para cosas que vienen de dos en dos (zapatos, ojos).	双 (shuāng)
 
@@ -2330,8 +2304,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1338## Yogur.	酸奶 (suān nǎi)
 
-##1339## fr. error de cálculo, equivocarse al calcular	算错 (suàn cuò)
-
 ##1340## Aunque / Si bien. Conector concesivo. \n se utilizan para introducir un hecho real u objetivo que ya existe o se ha cumplido, donde la segunda parte de la oración muestra un contraste que no cambia ese resultado.	虽然 (suī rán) / 尽管 (jǐn guǎn)
 
 ##1341## Informal / Casual / Como quieras. \n Matiz: Puede ser relajado o denotar falta de interés.	随便 (suí biàn)
@@ -2364,8 +2336,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1356## Característica / Particularidad.	特点 (tè diǎn)
 
-##1357## Precio especial / Oferta.	特价 (tè jià)
-
 ##1358## Doler / Dolor / Amar profundamente.	疼 (téng)
 
 ##1359## Proponer / Presentar / Plantear. \n Matiz: Sacar a la luz una idea o queja.	提出 (tí chū)
@@ -2392,13 +2362,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1371## Bailar. \n Matiz: Moverse al ritmo de la música.	跳舞 (tiào wǔ)
 
-##1372## Hierro.	铁 (tiě)
-
 ##1373## Comprensión auditiva. \n Matiz: Habilidad de entender lo que se oye (común en exámenes).	听力 (tīng lì)
 
 ##1374## Oír decir / Según dicen. \n Matiz: Reportar algo que se sabe por rumores o terceros.	听说 (tīng shuō)
 
-##1376## Audiencia / Oyentes. \n Matiz: Personas que escuchan un discurso, radio o concierto.	听众 (tīng zhòng)
+##1376## Audiencia / Oyentes. \n Matiz: Personas que escuchan un discurso, radio o concierto.	 (tīng zhòng)
 
 ##1377## Parar / Detenerse / Estacionar.	停 (tíng)
 
@@ -2408,8 +2376,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1380## Playa de estacionamiento / Parking. \n Matiz: El recinto, edificio o zona completa.	停车场 (tíng chē chǎng)
 
-##1381## Detenerse / Parar. \n Matiz: Imperativo para que alguien deje de moverse.	停下 (tíng xià)
-
 ##1382## Cesar / Suspender. \n Matiz: Más formal, se usa para actividades o procesos que terminan.	停止 (tíng zhǐ)
 
 ##1384## Pasar / Conectar / Experto. \n Matiz: Indica que algo fluye o que se conoce a fondo.	通 (tōng)
@@ -2417,8 +2383,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1385## Pasar a través de / Por medio de. \n Matiz: Cruce físico o el método utilizado.	通过 (tōng guò)
 
 ##1386## Notificar / Aviso. \n Matiz: Informar formalmente de algo a alguien.	通知 (tōng zhī)
-
-##1387## Carta de notificación / Aviso oficial. (Ej. carta de admisión universitaria).	通知书 (tōng zhī shū)
 
 ##1388## Al mismo tiempo / Simultáneamente. \n Matiz: Coordinación de dos eventos.	同时 (tóng shí)
 
@@ -2464,8 +2428,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1411## Buenas noches. (Saludo de despedida antes de dormir).	晚安 (wǎn ān)
 
-##1412## Diario vespertino / Periódico de la tarde.	晚报 (wǎn bào)
-
 ##1413## Cena. (Término algo más formal).	晚餐 (wǎn cān)
 
 ##1414## Retrasarse (tren/avión). \n Matiz: Llegar tarde respecto al horario previsto.	晚点 (wǎn diǎn)
@@ -2479,8 +2441,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1418## Cuenco / Bol.	碗 (wǎn)
 
 ##1419## Diez mil.	万 (wàn)
-
-##1420## Rey / (Apellido muy común).	王 (wáng)
 
 ##1421## En internet / Online.	网上 (wǎng shàng)
 
@@ -2570,12 +2530,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1469## Medicina occidental.	西医 (xī yī)
 
-##1470## Bajarse del coche / vehículo.	下车 (xià chē)
-
-##1471## La próxima vez.	下次 (xià cì)
-
-##1472## El mes que viene.	下个月 (xià gè yuè)
-
 ##1473## Descender / Bajar / Caer. \n Matiz: Reducción de nivel, precio o temperatura.	下降 (xià jiàng)
 
 ##1474## Terminar la clase.	下课 (xià kè)
@@ -2587,8 +2541,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1479## Tarde / Por la tarde.	下午 (xià wǔ)
 
 ##1480## Nevar.	下雪 (xià xuě)
-
-##1481## La semana que viene.	下周 (xià zhōu)
 
 ##1482## Estación de verano. (2).	夏季 / 夏天 (xià jì / xià tiān)
 
@@ -2636,8 +2588,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1505## Niños / Pequeño amigo. \n Matiz: Forma cariñosa de dirigirse a los niños.	小朋友 (xiǎo péng yǒu)
 
-##1506## En voz baja / Murmullo.	小声 (xiǎo shēng)
-
 ##1507## Hora (unidad de tiempo).	小时 (xiǎo shí)
 
 ##1508## En la infancia / Cuando era pequeño.	小时候 (xiǎo shí hòu)
@@ -2660,8 +2610,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1517## Chiste / Broma.	笑话 (xiào huà)
 
-##1518## Chiste (forma coloquial con "er").	笑话儿 (xiào huà ér)
-
 ##1519## Algunos / Unos cuantos. \n Matiz: Indica una cantidad plural indeterminada.	些 (xiē)
 
 ##1520## Zapato / Calzado.	鞋 (xié)
@@ -2674,11 +2622,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1524## En el corazón / En la mente. \n Matiz: Sentimientos o pensamientos internos.	心里 (xīn lǐ)
 
-##1525## Psicología. Matiz: Estudio científico de la mente.	心理学 (xīn lǐ xué)
-
 ##1526## Estado de ánimo / Humor. \n Matiz: Cómo se siente uno emocionalmente en un momento.	心情 (xīn qíng)
-
-##1527## En el corazón / En el interior. (Más literario o profundo que 心里).	心中 (xīn zhōng)
 
 ##1528## Noticias / Prensa. \n Matiz: Información de actualidad en medios de comunicación.	新闻 (xīn wén)
 
@@ -2714,8 +2658,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1545## Hermanos.	兄弟 (xiōng dì)
 
-##1546## Pecho / Tórax.	胸部 (xiōng bù)
-
 ##1547## Tomar vacaciones / Estar de licencia.	休假 (xiū jià)
 
 ##1548## Descansar / Descanso.	休息 (xiū xī)
@@ -2740,7 +2682,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1558## Nieve.	雪 (xuě)
 
-##1559## Sangre. (Formal: xuè; Coloquial: xiě).	血 (xuè)
+##1559## Sangre.	血 (xiě)
 
 ##1560## Presión / Estrés. \n Matiz: Carga física o tensión psicológica.	压力 (yā lì) \n 我最近压力很大。- Últimamente estoy muy estresado. (Literalmente: Últimamente mi estrés es muy grande).
 
@@ -2764,8 +2706,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1570## Ojos.	眼睛 (yǎn jīng)
 
-##1571## A los ojos de... / Según la percepción de uno.	眼里 (yǎn lǐ)
-
 ##1572## Ante los ojos / En este momento / Presente.	眼前 (yǎn qián)
 
 ##1573## Actuar / Representar / Desarrollar. (Raíz de actuación).	演 (yǎn)
@@ -2785,8 +2725,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1581## Medicina / Medicamento / Fármaco.	药 (yào)
 
 ##1582## Farmacia / Botica.	药店 (yào diàn)
-
-##1584## Medicina líquida / Jarabe / Solución.	药水 (yào shuǐ)
 
 ##1585## Querer / Deber / Futuro próximo. \n Matiz: Indica voluntad, necesidad o futuro.	要 (yào)
 
@@ -2824,8 +2762,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1603## Juntos. (Literalmente: En un trozo). \n Matiz: Muy usado en el norte de China.	一块儿 (yī kuài ér)
 
-##1604## Buen viaje. (Literalmente: Paz en todo el camino).	一路平安 (yí lù píng ān)
-
 ##1605## Juntos. (Forma estándar más común).	一起 (yì qǐ)
 
 ##1606## Todo / Todas las cosas. \n Matiz: Carácter absoluto (ej. "lo he perdido todo").	一切 (yī qiè)
@@ -2837,8 +2773,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1610## Igual / De la misma manera.	一样 (yī yàng)
 
 ##1611## Todo recto / Continuamente / Siempre. \n Matiz: Continuidad en el espacio o tiempo.	一直 (yì zhí)
-
-##1612## Perchero / Colgador de ropa.	衣架 (yī jià)
 
 ##1613## Hospital.	医院 (yī yuàn)
 
@@ -2870,8 +2804,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1627## Música. \n Matiz: Arte de combinar sonidos de forma armoniosa. 	音乐 (yīn yuè)
 
-##1628## Concierto. \n Matiz: Evento o espectáculo público de ejecución musical. 	音乐会 (yīn yuè huì)
-
 ##1629## Banco. \n Matiz: Institución financiera donde se gestiona el dinero. 	银行 (yín háng)
 
 ##1630## Tarjeta bancaria. \n Matiz: Objeto de plástico usado para transacciones financieras. 	银行卡 (yín háng kǎ)
@@ -2880,15 +2812,9 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1632## Impresión. \n Matiz: Efecto o sensación que alguien o algo deja en la mente de otro. 	印象 (yìn xiàng)
 
-##1633## Deber / Responder. \n Matiz: Verbo que indica obligación o la acción de contestar. 	应 (yīng)
-
 ##1634## Debería. \n Matiz: Forma común de expresar necesidad, consejo o probabilidad. 	应该 (yīng gāi)
 
-##1635## Idioma inglés (escrito). \n Matiz: Se refiere específicamente a la lengua inglesa en su forma escrita. 	英文 (yīng wén)
-
-##1636## Heroico / Valiente. \n Matiz: Calidad de quien muestra gran valor en situaciones difíciles. 	英勇 (yīng yǒng)
-
-##1637## Idioma inglés (hablado). \n Matiz: Referencia general al idioma inglés como lengua de comunicación. 	英语 (yīng yǔ)
+##1635## (2) Idioma inglés. 	英语 (yīng yǔ) / 英文 (yīng wén)
 
 ##1638## Ganar / Vencer. \n Matiz: Resultar victorioso en una competencia o disputa. 	赢 (yíng)
 
@@ -2928,11 +2854,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1656## Algunos. \n Matiz: Se usa para referirse a una parte de un grupo. 	有的 (yǒu de)
 
-##1657## Tener de sobra / Haber en abundancia / "De eso hay un montón" \n Matiz: Esta expresión se usa a menudo para consolar a alguien, darle tranquilidad o simplemente exagerar que "no hay de qué preocuparse por la cantidad". \n Se coloca luego del sustantivo. 	有的是 (yǒu de shì) \n Estructura más común: [Sustantivo] + 有的是. => Literalmente suena como "De [sustantivo]... hay lo que es/hay de sobra". \n 别着急，时间有的是。- No te preocupes, hay tiempo de sobra.
-
 ##1658## Un poco. \n Matiz: Indica una cantidad pequeña, a menudo con matiz negativo. 	有点儿 (yǒu diǎn ér) \n Estructura: Sujeto + 有点儿 + Adjetivo \n 今天有点儿冷。- Hoy hace un poco de frío.
-
-##1659## Tener fuerza / Tener energía. \n Matiz: Estar vigoroso o tener potencia física. 	有劲儿 (yǒu jìn ér)
 
 ##1660## Famoso. \n Matiz: Alguien o algo muy conocido por el público. 	有名 (yǒu míng)
 
@@ -2945,8 +2867,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1665## Efectivo / Válido. \n Matiz: Que funciona correctamente o tiene vigencia legal. 	有效 (yǒu xiào)
 
 ##1666## Algunos. \n Matiz: Se refiere a una cantidad indeterminada de cosas o personas. 	有些 (yǒu xiē)
-
-##1668## Unos cuantos. \n Matiz: Variante para expresar "algunos" de forma leve. 	有一些 (yǒu yī xiē)
 
 ##1669## Interesante / Tener sentido. \n Matiz: Que resulta entretenido o tiene un significado profundo. 	有意思 (yǒu yì si)
 
@@ -2963,8 +2883,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1675## Gramática. \n Matiz: Conjunto de reglas que rigen un idioma. 	语法 (yǔ fǎ)
 
 ##1676## Lenguaje / Idioma. \n Matiz: Sistema de comunicación verbal de una comunidad. 	语言 (yǔ yán)
-
-##1677## Jade. \n Matiz: Piedra preciosa muy valorada en la cultura china. 	玉 (yù)
 
 ##1678## Preparar la lección. \n Matiz: Estudiar el contenido antes de que el profesor lo explique. 	预习 (yù xí)
 
@@ -3012,7 +2930,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1700## Estar en / En. \n Matiz: Indica ubicación física o que una acción está en progreso. 	在 (zài)
 
-##1703## Sucio. \n Matiz: Que tiene manchas o falta de higiene. 	脏 (zàng)
+##1703## Sucio. \n Matiz: Que tiene manchas o falta de higiene. 	脏 (zāng)
 
 ##1704## Temprano / Mañana. \n Matiz: Referente a las primeras horas del día. 	早 (zǎo)
 
@@ -3021,8 +2939,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1706## Mañana (temprano). \n Matiz: El periodo de tiempo justo después del amanecer. 	早晨 (zǎo chén)
 
 ##1707## Desayuno. \n Matiz: Primera comida del día (término cotidiano). 	早饭 (zǎo fàn)
-
-##1708## "hace mucho (que ya...)", "desde hace tiempo ya...". \n Matiz: Indica que algo ocurrió o se supo mucho antes del presente. 	早就 (zǎo jiù)
 
 ##1709## Responsabilidad / Deber. \n Matiz: Cargo u obligación de responder por algo. 	责任 (zé rèn)
 
@@ -3038,15 +2954,11 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1715## Crecer / Aumentar. \n Matiz: Proceso de incremento en valor, tamaño o cantidad. 	增长 (zēng zhǎng)
 
-##1717## Pararse / Detenerse. \n Matiz: Acción de ponerse de pie o cesar el movimiento. 	站住 (zhàn zhù)
-
 ##1718## Clasificador para objetos planos. 	张 (zhāng)
 
 ##1720## Esposo / Marido (Formal - Informal). \n Matiz: Hombre en relación de matrimonio. 	丈夫 (zhàng fu) - 老公 (lǎo gōng)
 
 ##1722## Buscar. \n Matiz: Acción de intentar localizar a alguien o algo. \n Caracter simple.	找 (zhǎo)
-
-##1723## Encontrar / Identificar. \n Matiz: Resultado exitoso de una búsqueda tras seleccionarlo. 	找出 (zhǎo chū)
 
 ##1724## Encontrar. \n Matiz: Haber localizado lo que se buscaba. 	找到 (zhǎo dào)
 
@@ -3063,10 +2975,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1730## Este lado / Por aquí. \n Matiz: Indica una dirección o zona cercana al hablante. 	这边 (zhè biān)
 
 ##1731## (2) Aquí / Acá. \n Matiz: Lugar exacto cercano al hablante. 	这儿 (zhèr) / 这里 (zhè lǐ)
-
-##1732## En este momento / Ahora. \n Matiz: Punto temporal actual o del relato. 	这时 (zhè shí)
-
-##1733## En este momento. \n Matiz: Forma extendida para referirse al tiempo presente. 	这时候 (zhè shí hòu)
 
 ##1734## Estos / Estas. \n Matiz: Plural del demostrativo de cercanía. 	这些 (zhè xiē)
 
@@ -3090,7 +2998,7 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 
 ##1744## v. lavar	洗 (xǐ)
 
-##1745## (JAP) Gustar (comida, hobbies, personas). Es más ligero.	喜欢 (xǐ huān) \n 好き (Suki)
+##1745## Gustar (comida, hobbies, personas). Es más ligero.	喜欢 (xǐ huān)
 
 ##1746## Oeste. \n Punto cardinal.	西 (xī)
 
@@ -3390,8 +3298,6 @@ s. fin de año. \n Ej: Nuestro jefe es muy estricto con los empleados, pero el b
 ##1902## el primer lugar / el número uno	第一名 (dì yī míng)
 
 ##1903## s. galleta	饼干 (bǐng gān)
-
-##1904## s. Nikola Tesla	特斯拉 (tè sī lā)
 
 ##1905## ¿Qué piensas sobre ...?	你觉得 + tema + 怎么样？
 
