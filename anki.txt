@@ -3032,8 +3032,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1761## p.med. noche	夜 (yè)
 
-##1762## por la noche (madrugada)	夜里 (yè lǐ)
-
 ##1764## Antes. \n En español tiene dos funciones principales según dónde se coloque: \n "Antes": Como un adverbio de tiempo general (hace tiempo). \n "Antes de...": Como una preposición para marcar que algo sucede antes que otra cosa.	以前 (yǐ qián) / 之前 (zhī qián)
 
 ##1765## Juegos deportivos, olimpiadas escolares	运动会 (yùn dòng huì)
@@ -3060,8 +3058,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1777## Pasar caminando por delante de algo o cruzar.	走过 (zǒu guò)
 
-##1778## entrar caminando.	走进 (zǒu jìn)
-
 ##1779## Es la forma completa para decir "caminar" como medio de transporte o ejercicio.	走路 (zǒu lù)
 
 ##1780## "En calidad de" / "Como...".	作为 (zuò wéi)
@@ -3080,13 +3076,9 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1787## Verdadero / genuino. \n Matiz: Enfatiza la esencia real de algo.	真正 (zhēn zhèng)
 
-##1788## Conquistar. \n Matiz: Someter o ganar control sobre algo o alguien.	征服 (zhēng fú)
-
 ##1789## Entero / completo. \n Matiz: Algo sin dividir o íntegro.	整 (zhěng)
 
 ##1790## Organizar / ordenar. \n Matiz: Cuando el desorden es físico o de datos. Recoger la ropa, acomodar la cama, organizar carpetas en la computadora.	整理 (zhěng lǐ)
-
-##1791## Todo el día. \n Matiz: Durante el día completo.	整天 (zhěng tiān)
 
 ##1792## Normal. \n Matiz: Dentro de lo habitual.	正常 (zhèng cháng)
 
@@ -3132,8 +3124,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1814## "al menos" o "por lo menos". \n Funciona como adverbio: Se coloca antes de números, cantidades, verbos o cláusulas para indicar un límite inferior o una cantidad mínima indispensable.	至少 (zhì shǎo) \n 你至少要学两年中文。- Tienes que estudiar chino al menos dos años.
 
-##1815## Voluntario (deseo). \n Matiz: Intención propia.	志愿 (zhì yuàn)
-
 ##1816## Calidad. \n Matiz: Nivel de excelencia.	质量 (zhì liàng)
 
 ##1817## Región central. \n Matiz: Parte media geográfica.	中部 (zhōng bù) \n Estructura: Lugar + 中部
@@ -3155,8 +3145,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 ##1825## Estudiante de secundaria. \n Matiz: Alumno de ese nivel.	中学生 (zhōng xué shēng)
 
 ##1826## Finalmente. \n Matiz: Resultado esperado.	终于 (zhōng yú) / 最终 (zuì zhōng)
-
-##1827## Reloj / campana. \n Matiz: Marca el tiempo.	钟 (zhōng)
 
 ##1828## Funciona principalmente como un clasificador (palabra de medida) que significa "tipo" o "clase", y siempre debe ir atrapado entre un número/demostrativo y un sustantivo.	种 (zhǒng) \n 两种水果 (liǎng zhǒng shuǐguǒ - dos tipos de frutas)
 
@@ -3196,8 +3184,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1847## Instalar / vestir. \n Matiz: Colocar o poner.	装 (zhuāng)
 
-##1848## Dispositivo. \n Matiz: Aparato técnico.	装置 (zhuāng zhì)
-
 ##1849## Preparar. \n Matiz: Dejar listo.	准备 (zhǔn bèi)
 
 ##1850## adj. Preciso. \n Matiz: Exacto.	准确 (zhǔn què)
@@ -3233,7 +3219,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 ##1865## Fútbol. \n Matiz: Deporte.	足球 (zú qiú)
 
 ##1865## fr. Jugar fútbol.	踢足球 (tī zú qiú)
-
 
 ##1866## Grupo. \n Matiz: Conjunto de personas.	组 (zǔ)
 
@@ -3305,8 +3290,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1907## s. río Changjiang o Yangtze	长江 (cháng jiāng)
 
-##1908## s. Asiento de primera clase. \n Matiz: Normalmente se usa más para asientos de trenes o transporte terrestre en China, no tanto para aviones	一等座 (yì děng zuò)
-
 ##1909## s. (carrera) maratón	马拉松 (mǎ lā sōng)
 
 ##1911## s. El Templo del Cielo	天坛 (tiān tán)
@@ -3314,10 +3297,6 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 ##1915## s. playa	海滩 (hǎi tān)
 
 ##1916## v. solicitar un trabajo	应聘 (yìng pìn)
-
-##1917## s. cable / cuerda / soga	绳子 (shéng zi)
-
-##1918## s. monstruo, persona extraña	怪物 (guài wù)
 
 ##1920## Grueso / Gordo. \n Matiz: Grosor de objetos planos (libros, ropa, paredes); no se usa para personas.	厚 (hòu)
 
@@ -3333,11 +3312,7 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1926## Jardín. \n Matiz: Espacio con plantas y flores destinado al recreo.	花园 (huā yuán)
 
-##1928## Remar. \n Matiz: Acción de mover un bote usando remos.	划船 (huá chuán)
-
 ##1929## Dibujar / Pintar / Cuadro. \n Matiz: Acción de crear arte visual o el resultado físico (pintura).	画 (huà)
-
-##1930## Pintura / Dibujo. \n Matiz: Forma sustantivada de 画 con el sufijo "er" típico del norte.	画儿 (huàr)
 
 ##1931## Pintor / Artista. \n Matiz: Persona que se dedica profesionalmente a la pintura.	画家 (huà jiā)
 
@@ -3353,15 +3328,13 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##1937## v. Tirar. \n Matiz: Impulsar algo con la mano para que se aleje o desprenderse de algo.	扔 (rēng) \n 别把垃圾扔在地上。(bié bǎ lājī rēng zài dì shàng) Español: No tires la basura en el suelo.
 
-##1938## (JP) América, Estados Unidos	美国 (měi guó) \n アメリカ (Amerika)
+América, Estados Unidos	美国 (měi guó)
 
-##1939## (JP) Japón	日本 (rì běn) \n 日本 (nihon)
+##1939## Japón	日本 (rì běn)
 
-##1940## (JP) pron. Él	他 (Tā) \n 彼 (kare)
+##1940## pron. Él	他 (Tā)
 
-##1941## (JP) pron. Ellos	他们 (Tā men) \n 彼ら (kare ra)
-
-##1942## Italia	意大利 (Yì dà lì)
+##1941## pron. Ellos	他们 (Tā men)
 
 ##1943## s. chequeo de seguridad, control de seguridad	安检 (ān jiǎn)
 
@@ -3519,9 +3492,7 @@ Ser / Sí / Cierto. Verbo copulativo básico.	是 (shì)
 
 ##2024## Asar / hornear. \n Matiz: Cocinar alimentos mediante calor, especialmente al horno o sobre una superficie caliente.	烤 (kǎo)
 
-##2025## Toser. \n Matiz: Expulsar aire bruscamente de los pulmones; verbo.	咳 (ké)
-
-##2026## Tos / toser. \n Matiz: Puede referirse al acto de toser; 咳嗽 es la forma habitual para "toser".	咳嗽 (ké sòu)
+##2025## (base-completo) Toser. \n Matiz: Expulsar aire bruscamente de los pulmones; verbo.	咳 (ké) / 咳嗽 (ké sòu)
 
 ##2027## Sala de estar. \n Matiz: Habitación de una vivienda destinada a estar, conversar o recibir visitas.	客厅 (kè tīng)
 
