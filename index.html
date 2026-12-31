@@ -377,6 +377,12 @@
             opacity: 0.75;
             font-weight: 500;
         }
+        .tag-empty-hint {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            align-self: center;
+            padding-left: 4px;
+        }
         .card-tags-row {
             display: flex;
             flex-wrap: wrap;
@@ -2072,16 +2078,11 @@
 
         function renderTagFilterBar() {
             const { counts, untagged } = getAllTagCounts();
-            if (counts.size === 0) {
-                tagFilterBar.classList.remove('visible');
-                tagChipsContainer.innerHTML = '';
-                return;
-            }
 
             // Eliminar de selectedTags cualquier tag que ya no exista tras editar el archivo
             for (const t of Array.from(selectedTags)) {
                 if (t !== UNTAGGED_TAG && !counts.has(t)) selectedTags.delete(t);
-                if (t === UNTAGGED_TAG && untagged === 0) selectedTags.delete(t);
+                if (t === UNTAGGED_TAG && (untagged === 0 || counts.size === 0)) selectedTags.delete(t);
             }
 
             const sortedTags = Array.from(counts.entries()).sort((a, b) => {
@@ -2090,6 +2091,19 @@
             });
 
             tagChipsContainer.innerHTML = '';
+
+            // Chip "Todas" siempre visible (activo cuando no hay tags seleccionados)
+            const allBtn = document.createElement('button');
+            allBtn.type = 'button';
+            allBtn.className = 'tag-chip' + (selectedTags.size === 0 ? ' active' : '');
+            allBtn.innerHTML = `Todas <span class="tag-chip-count">(${cards.length})</span>`;
+            allBtn.addEventListener('click', () => {
+                if (selectedTags.size > 0) {
+                    clearTagFilter();
+                }
+            });
+            tagChipsContainer.appendChild(allBtn);
+
             for (const [tag, count] of sortedTags) {
                 const btn = document.createElement('button');
                 btn.type = 'button';
@@ -2099,13 +2113,20 @@
                 tagChipsContainer.appendChild(btn);
             }
 
-            if (untagged > 0) {
+            if (counts.size > 0 && untagged > 0) {
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'tag-chip' + (selectedTags.has(UNTAGGED_TAG) ? ' active' : '');
                 btn.innerHTML = `Sin tags <span class="tag-chip-count">(${untagged})</span>`;
                 btn.addEventListener('click', () => toggleTagFilter(UNTAGGED_TAG));
                 tagChipsContainer.appendChild(btn);
+            }
+
+            if (counts.size === 0) {
+                const hint = document.createElement('span');
+                hint.className = 'tag-empty-hint';
+                hint.textContent = 'Agrega #tag al inicio de cada línea para filtrar por categoría.';
+                tagChipsContainer.appendChild(hint);
             }
 
             const filteredCount = getFilteredIndices().length;
@@ -2117,18 +2138,30 @@
                     ? 'Coincidir: Todos (AND)'
                     : 'Coincidir: Cualquiera (OR)';
             } else {
-                tagFilterSummary.textContent = `(${counts.size} ${counts.size === 1 ? 'tag' : 'tags'})`;
+                tagFilterSummary.textContent = counts.size > 0
+                    ? `(Todas • ${counts.size} ${counts.size === 1 ? 'tag' : 'tags'})`
+                    : `(Todas • ${cards.length} tarjetas)`;
                 btnTagClear.style.display = 'none';
                 btnTagMode.style.display = 'none';
             }
 
             const isPractice = editMode.style.display !== 'block';
-            tagFilterBar.classList.toggle('visible', isPractice);
+            tagFilterBar.classList.toggle('visible', isPractice && cards.length > 0);
         }
 
         function applyTagFilter() {
             if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-            activeQueue = buildQueueForCurrentFilter();
+
+            // Reiniciar el mazo cada vez que cambia alguna opción del filtro
+            cards.forEach(c => {
+                c.status = 'new';
+                c.streak = 0;
+            });
+            clearProgressFromStorage(activeDeckId);
+
+            activeQueue = getFilteredIndices();
+            shuffleArray(activeQueue);
+
             if (deckStates[activeDeckId]) {
                 deckStates[activeDeckId].activeQueue = activeQueue;
                 deckStates[activeDeckId].selectedTags = new Set(selectedTags);
