@@ -289,6 +289,116 @@
         .btn-accent { background-color: #D97706; color: #FFF; }
         .btn-accent:hover { background-color: #B45309; }
 
+        /* FILTRO POR TAGS */
+        .tag-filter-bar {
+            width: 100%;
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 12px 16px;
+            box-shadow: var(--shadow-sm);
+        }
+        .tag-filter-bar.visible { display: flex; }
+        .tag-filter-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+        .tag-filter-title {
+            font-weight: 700;
+            color: var(--text);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .tag-filter-actions {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .tag-mode-btn, .tag-clear-btn {
+            background: var(--surface-2);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            box-shadow: none;
+        }
+        .tag-mode-btn:hover, .tag-clear-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+        .tag-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            max-height: 120px;
+            overflow-y: auto;
+            padding-right: 2px;
+        }
+        .tag-chip {
+            background: var(--surface-2);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 5px 11px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            box-shadow: none;
+            transition: all 0.16s ease;
+        }
+        .tag-chip:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+        .tag-chip.active {
+            background: var(--accent);
+            color: #FFFFFF;
+            border-color: var(--accent);
+        }
+        .tag-chip-count {
+            font-size: 0.72rem;
+            opacity: 0.75;
+            font-weight: 500;
+        }
+        .card-tags-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+            margin-top: 2px;
+        }
+        .card-tag-pill {
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            border: 1px solid var(--accent-border);
+        }
+        .back-face .card-tag-pill {
+            background: rgba(255, 255, 255, 0.08);
+            color: #CBD5E1;
+            border-color: rgba(255, 255, 255, 0.14);
+        }
+
         /* ESTADÍSTICAS Y PROGRESO */
         .stats-container {
             width: 100%;
@@ -918,13 +1028,13 @@
                 <strong>💡 Formatos compatibles:</strong><br><br>
                 1. Texto plano (<code>.txt</code>) con columnas separadas por <strong>tabulación</strong> (<code>[Tab]</code>).<br>
                 2. Compatible tanto con tarjetas separadas por <strong>línea en blanco</strong> (formato <code>anki.txt</code>) como una tarjeta por línea (TSV).<br>
-                3. Soporta <code>\n</code> para saltos de línea dentro de una tarjeta y campos entrecomillados.<br>
+                3. Soporta <code>#tags</code> al inicio de cada línea (uno o varios) y <code>\n</code> para saltos de línea.<br>
 
                 <div class="example">
-                    <em>Ejemplo (formato anki.txt):</em><br>
-                    Hola <code>[Tab]</code> 你好 (nǐ hǎo)<br>
+                    <em>Ejemplo (formato anki.txt con tags):</em><br>
+                    #sustantivos #familia hermano mayor <code>[Tab]</code> 哥哥 (gē gē)<br>
                     <br>
-                    Adiós <code>[Tab]</code> 再见 (zàijiàn)
+                    #saludos Hola <code>[Tab]</code> 你好 (nǐ hǎo)
                 </div>
             </div>
 
@@ -938,6 +1048,22 @@
             <button type="button" class="btn-pill" onclick="reviewNotMastered()">📉 Repasar No Dominadas</button>
             <button type="button" class="btn-pill" onclick="reviewMastered()">🌟 Repasar Dominadas</button>
             <button type="button" class="btn-pill" onclick="promptRestart()">🔄 Reiniciar Mazo</button>
+        </div>
+
+        <!-- BARRA DE FILTRO POR TAGS -->
+        <div class="tag-filter-bar" id="tag-filter-bar">
+            <div class="tag-filter-header">
+                <span class="tag-filter-title">🏷️ Tags <span id="tag-filter-summary"></span></span>
+                <div class="tag-filter-actions">
+                    <button type="button" class="tag-mode-btn" id="btn-tag-mode" onclick="toggleTagFilterMode()" style="display:none;" title="Cambiar coincidencia entre cualquier tag (OR) o todos los tags (AND)">
+                        Coincidir: Cualquiera (OR)
+                    </button>
+                    <button type="button" class="tag-clear-btn" id="btn-tag-clear" onclick="clearTagFilter()" style="display:none;">
+                        ✕ Limpiar filtro
+                    </button>
+                </div>
+            </div>
+            <div class="tag-chips" id="tag-chips"></div>
         </div>
 
         <!-- BARRA DE ESTADÍSTICAS -->
@@ -964,6 +1090,7 @@
                     <div class="card-face front-face">
                         <div class="card-face-header">
                             <span class="card-pill" id="front-pill">Frente</span>
+                            <div class="card-tags-row" id="front-tags"></div>
                             <span class="card-id-badge" id="front-id-badge"></span>
                         </div>
                         <div class="card-body" id="card-content-front">Cargando...</div>
@@ -982,6 +1109,7 @@
                     <div class="card-face back-face">
                         <div class="card-face-header">
                             <span class="card-pill" id="back-pill">Respuesta</span>
+                            <div class="card-tags-row" id="back-tags"></div>
                             <span class="card-id-badge" id="back-id-badge"></span>
                         </div>
                         <div class="card-body" id="card-content-back">Cargando...</div>
@@ -1012,15 +1140,16 @@
 
         <!-- PANTALLA DE RESUMEN -->
         <div id="summary-screen">
-            <h2>¡Cola de estudio completada! 🎉</h2>
-            <p>Has dominado <strong><span id="final-mastered">0</span></strong> de <span id="final-total">0</span> tarjetas en este mazo.</p>
+            <h2 id="summary-title">¡Cola de estudio completada! 🎉</h2>
+            <p id="summary-main-msg">Has dominado <strong><span id="final-mastered">0</span></strong> de <span id="final-total">0</span> tarjetas en este mazo.</p>
             <p id="summary-learning-msg">Quedan <strong style="color: var(--color-learning);"><span id="final-learning">0</span></strong> tarjetas por reforzar.</p>
 
             <div class="summary-actions">
+                <button type="button" class="btn-primary" id="btn-clear-tags-summary" onclick="clearTagFilter()" style="display:none;">🏷️ Quitar filtro de tags</button>
                 <button type="button" class="btn-primary" id="btn-review-diff" onclick="reviewDifficult()">🤔 Repasar difíciles</button>
                 <button type="button" class="btn-success" id="btn-review-mastered-summary" onclick="reviewMastered()">🌟 Repasar dominadas</button>
                 <button type="button" class="btn-info" id="btn-review-not-mastered-summary" onclick="reviewNotMastered()">📉 Repasar no dominadas</button>
-                <button type="button" class="btn-secondary" onclick="restartAll()">🔄 Rebarajar todo</button>
+                <button type="button" class="btn-secondary" id="btn-restart-summary" onclick="restartAll()">🔄 Rebarajar todo</button>
             </div>
         </div>
 
@@ -1030,7 +1159,7 @@
                 <div class="editor-header">
                     <p class="editor-help">
                         Editando <strong id="editor-filename-label">anki.txt</strong> (<span id="editor-card-count">0</span> tarjetas).
-                        Usa <b>[Tabulador]</b> para separar frente y reverso. Soporta formato con línea en blanco (<code>anki.txt</code>) o una tarjeta por línea.<br>
+                        Usa <b>[Tabulador]</b> para separar frente y reverso y <code>#tag</code> al inicio de la línea (uno o varios, ej. <code>#sustantivos #familia hermano mayor</code>).<br>
                         Los cambios se aplican en tu navegador; descarga el archivo para actualizarlo en tu repositorio.
                     </p>
                 </div>
@@ -1087,12 +1216,15 @@
         let isReversed = false;
         let isCardFlipped = false;
 
-        // Caché por mazo en sesión (conserva tarjetas, cola y rawText al cambiar entre idiomas)
-        const deckStates = {}; // deckId -> { rawText, cards, activeQueue, config }
+        // Caché por mazo en sesión (conserva tarjetas, cola, tags y rawText al cambiar entre idiomas)
+        const deckStates = {}; // deckId -> { rawText, cards, activeQueue, config, selectedTags, tagFilterMode }
 
+        const UNTAGGED_TAG = '__UNTAGGED__';
         let cards = [];
         let activeQueue = [];
         let rawFileContent = '';
+        let selectedTags = new Set();
+        let tagFilterMode = 'or'; // 'or' (cualquiera) | 'and' (todos)
 
         // DOM Elements
         const pageTitle = document.getElementById('page-title');
@@ -1111,6 +1243,11 @@
         const controlsPanel = document.getElementById('controls-panel');
         const btnModePractice = document.getElementById('btn-mode-practice');
         const btnModeEdit = document.getElementById('btn-mode-edit');
+        const tagFilterBar = document.getElementById('tag-filter-bar');
+        const tagFilterSummary = document.getElementById('tag-filter-summary');
+        const btnTagMode = document.getElementById('btn-tag-mode');
+        const btnTagClear = document.getElementById('btn-tag-clear');
+        const tagChipsContainer = document.getElementById('tag-chips');
         const statsContainer = document.getElementById('stats-container');
         const practiceMode = document.getElementById('practice-mode');
         const editMode = document.getElementById('edit-mode');
@@ -1122,6 +1259,8 @@
         const cardContentBack = document.getElementById('card-content-back');
         const frontPill = document.getElementById('front-pill');
         const backPill = document.getElementById('back-pill');
+        const frontTagsEl = document.getElementById('front-tags');
+        const backTagsEl = document.getElementById('back-tags');
         const frontIdBadge = document.getElementById('front-id-badge');
         const backIdBadge = document.getElementById('back-id-badge');
         const btnAudioFront = document.getElementById('btn-audio-front');
@@ -1216,6 +1355,41 @@
             try { localStorage.removeItem(getProgressStorageKey(deckId)); } catch (_) {}
         }
 
+        // --- EXTRACCIÓN DE #TAGS AL INICIO DE CADA LÍNEA ---
+        function extractLeadingTags(rawFront) {
+            let rest = String(rawFront || '').trim();
+            const tags = [];
+            const seen = new Set();
+            let preservedIdPrefix = '';
+
+            // Permitir tanto "#tag1 #tag2 texto" como "##510## #tag1 #tag2 texto" o "#tag1 ##510## texto"
+            while (rest.length > 0) {
+                const idMatch = rest.match(/^##(\d+)##\s*/);
+                if (idMatch && !preservedIdPrefix) {
+                    preservedIdPrefix = `##${idMatch[1]}## `;
+                    rest = rest.slice(idMatch[0].length);
+                    continue;
+                }
+                // Tag simple: #palabra (NO ##numero##)
+                const tagMatch = rest.match(/^#(?!#)([^\s#]+)(?:\s+|$)/);
+                if (tagMatch) {
+                    const normalized = tagMatch[1].toLowerCase();
+                    if (!seen.has(normalized)) {
+                        seen.add(normalized);
+                        tags.push(normalized);
+                    }
+                    rest = rest.slice(tagMatch[0].length);
+                    continue;
+                }
+                break;
+            }
+
+            return {
+                tags,
+                cleanFront: (preservedIdPrefix + rest).trim()
+            };
+        }
+
         // --- PARSER UNIVERSAL DE ARCHIVOS .txt (formato anki.txt actual/futuro + TSV entrecomillado) ---
         function parseDeckText(rawText) {
             const text = String(rawText || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
@@ -1306,13 +1480,15 @@
                 }
 
                 if (row.length >= 2) {
-                    const front = row[0].trim();
+                    const rawFront = row[0].trim();
                     const back = row.slice(1).map(s => s.trim()).filter(Boolean).join(' ');
-                    if (front || back) {
+                    if (rawFront || back) {
+                        const { tags, cleanFront } = extractLeadingTags(rawFront);
                         const card = {
                             id: idCounter++,
-                            front,
+                            front: cleanFront || rawFront,
                             back,
+                            tags,
                             status: 'new',
                             streak: 0
                         };
@@ -1657,36 +1833,33 @@
             editorCardCount.textContent = cards.length;
         }
 
-        function activateLoadedDeck(deckId, config, rawText, parsedCards, existingQueue) {
+        function activateLoadedDeck(deckId, config, rawText, parsedCards, existingQueue, savedTagState) {
             activeDeckId = deckId;
             activeDeckConfig = config;
             rawFileContent = rawText;
             cards = parsedCards;
+            selectedTags = savedTagState && savedTagState.selectedTags ? new Set(savedTagState.selectedTags) : new Set();
+            tagFilterMode = (savedTagState && savedTagState.tagFilterMode) || 'or';
 
             if (existingQueue) {
                 activeQueue = existingQueue;
             } else {
-                // Poner en cola las tarjetas que todavía no están dominadas (si todas están dominadas, rebarajar todo)
-                activeQueue = [];
-                cards.forEach((c, idx) => {
-                    if (c.status !== 'mastered') activeQueue.push(idx);
-                });
-                if (activeQueue.length === 0 && cards.length > 0) {
-                    cards.forEach((_, idx) => activeQueue.push(idx));
-                }
-                shuffleArray(activeQueue);
+                activeQueue = buildQueueForCurrentFilter();
             }
 
             deckStates[deckId] = {
                 rawText: rawFileContent,
                 cards,
                 activeQueue,
-                config
+                config,
+                selectedTags,
+                tagFilterMode
             };
 
             editor.value = rawFileContent;
             updateDeckTabHighlight(deckId);
             updateHeaderUI();
+            renderTagFilterBar();
 
             loadingZone.style.display = 'none';
             dropZone.style.display = 'none';
@@ -1703,10 +1876,13 @@
 
             if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 
-            // Si ya lo cargamos en esta sesión, cambiar instantáneamente preservando la cola actual
+            // Si ya lo cargamos en esta sesión, cambiar instantáneamente preservando cola y filtros
             if (deckStates[deckId]) {
                 const st = deckStates[deckId];
-                activateLoadedDeck(deckId, st.config, st.rawText, st.cards, st.activeQueue);
+                activateLoadedDeck(deckId, st.config, st.rawText, st.cards, st.activeQueue, {
+                    selectedTags: st.selectedTags,
+                    tagFilterMode: st.tagFilterMode
+                });
                 return;
             }
 
@@ -1723,6 +1899,7 @@
             editMode.style.display = 'none';
             summaryScreen.style.display = 'none';
             controlsPanel.style.display = 'none';
+            tagFilterBar.classList.remove('visible');
             statsContainer.style.display = 'none';
 
             try {
@@ -1835,6 +2012,152 @@
             if (f) handleCustomFile(f);
         });
 
+        // --- FILTRADO POR TAGS ---
+        function getAllTagCounts() {
+            const counts = new Map();
+            let untagged = 0;
+            for (const c of cards) {
+                if (!c.tags || c.tags.length === 0) {
+                    untagged++;
+                } else {
+                    for (const t of c.tags) {
+                        counts.set(t, (counts.get(t) || 0) + 1);
+                    }
+                }
+            }
+            return { counts, untagged };
+        }
+
+        function cardMatchesTagFilter(card) {
+            if (selectedTags.size === 0) return true;
+            const cardTags = card.tags || [];
+
+            if (tagFilterMode === 'and') {
+                for (const t of selectedTags) {
+                    if (t === UNTAGGED_TAG) {
+                        if (cardTags.length > 0) return false;
+                    } else if (!cardTags.includes(t)) {
+                        return false;
+                    }
+                }
+                return true;
+            }
+
+            // Modo 'or' (cualquiera de los tags seleccionados)
+            for (const t of selectedTags) {
+                if (t === UNTAGGED_TAG) {
+                    if (cardTags.length === 0) return true;
+                } else if (cardTags.includes(t)) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        function getFilteredIndices() {
+            const indices = [];
+            cards.forEach((c, idx) => {
+                if (cardMatchesTagFilter(c)) indices.push(idx);
+            });
+            return indices;
+        }
+
+        function buildQueueForCurrentFilter() {
+            const filtered = getFilteredIndices();
+            const notMastered = filtered.filter(idx => cards[idx].status !== 'mastered');
+            const queue = notMastered.length > 0 ? notMastered : filtered.slice();
+            shuffleArray(queue);
+            return queue;
+        }
+
+        function renderTagFilterBar() {
+            const { counts, untagged } = getAllTagCounts();
+            if (counts.size === 0) {
+                tagFilterBar.classList.remove('visible');
+                tagChipsContainer.innerHTML = '';
+                return;
+            }
+
+            // Eliminar de selectedTags cualquier tag que ya no exista tras editar el archivo
+            for (const t of Array.from(selectedTags)) {
+                if (t !== UNTAGGED_TAG && !counts.has(t)) selectedTags.delete(t);
+                if (t === UNTAGGED_TAG && untagged === 0) selectedTags.delete(t);
+            }
+
+            const sortedTags = Array.from(counts.entries()).sort((a, b) => {
+                if (b[1] !== a[1]) return b[1] - a[1];
+                return a[0].localeCompare(b[0]);
+            });
+
+            tagChipsContainer.innerHTML = '';
+            for (const [tag, count] of sortedTags) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'tag-chip' + (selectedTags.has(tag) ? ' active' : '');
+                btn.innerHTML = `#${escapeHtml(tag)} <span class="tag-chip-count">(${count})</span>`;
+                btn.addEventListener('click', () => toggleTagFilter(tag));
+                tagChipsContainer.appendChild(btn);
+            }
+
+            if (untagged > 0) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'tag-chip' + (selectedTags.has(UNTAGGED_TAG) ? ' active' : '');
+                btn.innerHTML = `Sin tags <span class="tag-chip-count">(${untagged})</span>`;
+                btn.addEventListener('click', () => toggleTagFilter(UNTAGGED_TAG));
+                tagChipsContainer.appendChild(btn);
+            }
+
+            const filteredCount = getFilteredIndices().length;
+            if (selectedTags.size > 0) {
+                tagFilterSummary.textContent = `(${filteredCount} de ${cards.length} tarjetas)`;
+                btnTagClear.style.display = 'inline-flex';
+                btnTagMode.style.display = selectedTags.size >= 2 ? 'inline-flex' : 'none';
+                btnTagMode.textContent = tagFilterMode === 'and'
+                    ? 'Coincidir: Todos (AND)'
+                    : 'Coincidir: Cualquiera (OR)';
+            } else {
+                tagFilterSummary.textContent = `(${counts.size} ${counts.size === 1 ? 'tag' : 'tags'})`;
+                btnTagClear.style.display = 'none';
+                btnTagMode.style.display = 'none';
+            }
+
+            const isPractice = editMode.style.display !== 'block';
+            tagFilterBar.classList.toggle('visible', isPractice);
+        }
+
+        function applyTagFilter() {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            activeQueue = buildQueueForCurrentFilter();
+            if (deckStates[activeDeckId]) {
+                deckStates[activeDeckId].activeQueue = activeQueue;
+                deckStates[activeDeckId].selectedTags = new Set(selectedTags);
+                deckStates[activeDeckId].tagFilterMode = tagFilterMode;
+            }
+            renderTagFilterBar();
+            updateDisplayState();
+        }
+
+        function toggleTagFilter(tagKey) {
+            if (selectedTags.has(tagKey)) {
+                selectedTags.delete(tagKey);
+            } else {
+                selectedTags.add(tagKey);
+            }
+            applyTagFilter();
+        }
+
+        function toggleTagFilterMode() {
+            tagFilterMode = tagFilterMode === 'or' ? 'and' : 'or';
+            applyTagFilter();
+        }
+
+        function clearTagFilter() {
+            selectedTags.clear();
+            tagFilterMode = 'or';
+            applyTagFilter();
+        }
+
         // --- LÓGICA LEITNER ---
         function shuffleArray(array) {
             for (let i = array.length - 1; i > 0; i--) {
@@ -1844,10 +2167,12 @@
         }
 
         function getStats() {
-            return cards.reduce((acc, card) => {
-                acc[card.status]++;
-                return acc;
-            }, { new: 0, learning: 0, mastered: 0 });
+            const filtered = getFilteredIndices();
+            const acc = { new: 0, learning: 0, mastered: 0, total: filtered.length };
+            for (const idx of filtered) {
+                acc[cards[idx].status]++;
+            }
+            return acc;
         }
 
         function updateDisplayState() {
@@ -1857,7 +2182,7 @@
             document.getElementById('count-mastered').textContent = stats.mastered;
             document.getElementById('count-queue').textContent = activeQueue.length;
 
-            const total = cards.length;
+            const total = stats.total;
             const masteredPct = total === 0 ? 0 : (stats.mastered / total) * 100;
             const learningPct = total === 0 ? 0 : (stats.learning / total) * 100;
             document.getElementById('progress-bar-mastered').style.width = `${masteredPct}%`;
@@ -1883,6 +2208,12 @@
 
             frontPill.textContent = isReversed ? 'Reverso (Invertido)' : 'Pregunta';
             backPill.textContent = isReversed ? 'Frente (Invertido)' : 'Respuesta';
+
+            const tagsHtml = (currentCard.tags || [])
+                .map(t => `<span class="card-tag-pill">#${escapeHtml(t)}</span>`)
+                .join('');
+            frontTagsEl.innerHTML = tagsHtml;
+            backTagsEl.innerHTML = tagsHtml;
 
             const badge = frontRendered.badge || backRendered.badge || `#${currentCard.id + 1}`;
             frontIdBadge.textContent = badge;
@@ -1957,12 +2288,32 @@
             rateControls.classList.remove('visible');
             summaryScreen.style.display = 'block';
 
-            document.getElementById('final-mastered').textContent = stats.mastered;
-            document.getElementById('final-total').textContent = total;
-            document.getElementById('final-learning').textContent = stats.learning;
-
+            const summaryTitle = document.getElementById('summary-title');
+            const summaryMainMsg = document.getElementById('summary-main-msg');
+            const btnClearTagsSummary = document.getElementById('btn-clear-tags-summary');
+            const btnRestartSummary = document.getElementById('btn-restart-summary');
             const btnReviewDiff = document.getElementById('btn-review-diff');
             const msgLearning = document.getElementById('summary-learning-msg');
+
+            if (total === 0 && selectedTags.size > 0) {
+                summaryTitle.textContent = 'Sin tarjetas con estos tags 🔍';
+                summaryMainMsg.innerHTML = 'Ninguna tarjeta coincide con la combinación de tags seleccionada. Prueba cambiar a <strong>Cualquiera (OR)</strong> o limpiar el filtro.';
+                msgLearning.style.display = 'none';
+                btnClearTagsSummary.style.display = 'inline-flex';
+                btnReviewDiff.style.display = 'none';
+                document.getElementById('btn-review-mastered-summary').style.display = 'none';
+                document.getElementById('btn-review-not-mastered-summary').style.display = 'none';
+                btnRestartSummary.style.display = 'none';
+                return;
+            }
+
+            summaryTitle.textContent = '¡Cola de estudio completada! 🎉';
+            summaryMainMsg.innerHTML = `Has dominado <strong><span id="final-mastered">${stats.mastered}</span></strong> de <span id="final-total">${total}</span> tarjetas${selectedTags.size > 0 ? ' filtradas' : ' en este mazo'}.`;
+            document.getElementById('final-learning').textContent = stats.learning;
+
+            btnClearTagsSummary.style.display = selectedTags.size > 0 ? 'inline-flex' : 'none';
+            btnRestartSummary.style.display = 'inline-flex';
+
             if (stats.learning > 0) {
                 btnReviewDiff.style.display = 'inline-flex';
                 msgLearning.style.display = 'block';
@@ -1984,46 +2335,50 @@
         }
 
         function reviewDifficult() {
-            const list = [];
-            cards.forEach((c, i) => { if (c.status === 'learning') list.push(i); });
+            const list = getFilteredIndices().filter(i => cards[i].status === 'learning');
             if (list.length === 0) return;
             setQueueAndPractice(list);
         }
 
         function reviewMastered() {
-            const list = [];
-            cards.forEach((c, i) => { if (c.status === 'mastered') list.push(i); });
+            const list = getFilteredIndices().filter(i => cards[i].status === 'mastered');
             if (list.length === 0) {
-                alert('Aún no tienes tarjetas dominadas (en verde) para repasar.');
+                alert('Aún no tienes tarjetas dominadas (en verde) en esta selección para repasar.');
                 return;
             }
             setQueueAndPractice(list);
         }
 
         function reviewNotMastered() {
-            const list = [];
-            cards.forEach((c, i) => { if (c.status !== 'mastered') list.push(i); });
+            const list = getFilteredIndices().filter(i => cards[i].status !== 'mastered');
             if (list.length === 0) {
-                alert('¡Felicidades! Ya dominas todas las tarjetas de este mazo.');
+                alert('¡Felicidades! Ya dominas todas las tarjetas de esta selección.');
                 return;
             }
             setQueueAndPractice(list);
         }
 
         function restartAll() {
-            const list = [];
-            cards.forEach((card, i) => {
-                card.status = 'new';
-                card.streak = 0;
-                list.push(i);
+            const indices = getFilteredIndices();
+            indices.forEach(i => {
+                cards[i].status = 'new';
+                cards[i].streak = 0;
             });
-            clearProgressFromStorage(activeDeckId);
-            setQueueAndPractice(list);
+            if (selectedTags.size === 0) {
+                clearProgressFromStorage(activeDeckId);
+            } else {
+                saveProgressToStorage();
+            }
+            setQueueAndPractice(indices);
         }
 
         function promptRestart() {
-            if (cards.length === 0) return;
-            const confirmed = confirm(`¿Reiniciar todo tu progreso en "${activeDeckConfig.shortName}" y volver a barajar el mazo?`);
+            const indices = getFilteredIndices();
+            if (indices.length === 0) return;
+            const scopeMsg = selectedTags.size > 0
+                ? `las ${indices.length} tarjetas filtradas por tags`
+                : `todo tu progreso en "${activeDeckConfig.shortName}"`;
+            const confirmed = confirm(`¿Reiniciar ${scopeMsg} y volver a barajar?`);
             if (confirmed) {
                 restartAll();
             }
@@ -2080,6 +2435,11 @@
             statsContainer.style.display = isPractice ? 'flex' : 'none';
             btnModePractice.classList.toggle('active', isPractice);
             btnModeEdit.classList.toggle('active', !isPractice);
+            if (isPractice) {
+                renderTagFilterBar();
+            } else {
+                tagFilterBar.classList.remove('visible');
+            }
         }
 
         function saveChanges() {
