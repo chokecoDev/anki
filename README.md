@@ -4,17 +4,18 @@ Aplicación web estática de repetición espaciada (sistema Leitner) publicada e
 
 ## Mazos incluidos
 
-| Idioma | Archivo | Pronunciación TTS |
-| :--- | :--- | :--- |
-| 🇨🇳 Chino (por defecto) | `anki.txt` | `zh-CN` |
-| 🇯🇵 Japonés | `japanese.txt` | `ja-JP` |
-| 🇰🇷 Coreano | `korean.txt` | `ko-KR` |
+| Idioma                 | Archivo        | Pronunciación TTS |
+| :--------------------- | :------------- | :---------------- |
+| 🇨🇳 Chino (por defecto) | `anki.txt`     | `zh-CN`           |
+| 🇯🇵 Japonés             | `japanese.txt` | `ja-JP`           |
+| 🇰🇷 Coreano             | `korean.txt`   | `ko-KR`           |
 
 También puedes cargar cualquier archivo `.txt` / `.tsv` propio con **📤 Subir .txt** o arrastrándolo a la ventana.
 
 ## Formatos soportados
 
 El parser soporta simultáneamente:
+
 - **Formato `anki.txt` (actual y futuro)**: tarjetas separadas por línea en blanco, `Frente [Tab] Reverso`, etiquetas `##id##`, y `\n` para saltos de línea dentro de una tarjeta.
 - **Tags al inicio de cada línea**: puedes agregar uno o varios `#tags` al comienzo de cualquier tarjeta para filtrar por categoría (ej. `#sustantivos hermano mayor	哥哥 (gē gē)` o `#sustantivos #familia hermano mayor	哥哥 (gē gē)`).
 - **Formato TSV exportado (una tarjeta por línea)**: campos con o sin comillas dobles (`"..."`), comillas escapadas (`""`) y tabuladores internos dentro de campos entrecomillados.
@@ -30,9 +31,9 @@ El parser soporta simultáneamente:
 
 ## Atajos de teclado
 
-| Tecla | Acción |
-| :--- | :--- |
-| `Espacio` / `Enter` | Voltear tarjeta |
-| `1` / `2` / `3` | Calificar (`No lo sabía` / `Dudé` / `Lo sabía`) |
-| `A` | Escuchar pronunciación |
-| `I` | Invertir frente y reverso |
+| Tecla               | Acción                                          |
+| :------------------ | :---------------------------------------------- |
+| `Espacio` / `Enter` | Voltear tarjeta                                 |
+| `1` / `2` / `3`     | Calificar (`No lo sabía` / `Dudé` / `Lo sabía`) |
+| `A`                 | Escuchar pronunciación                          |
+| `I`                 | Invertir frente y reverso                       |

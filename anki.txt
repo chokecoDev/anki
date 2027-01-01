@@ -498,9 +498,9 @@ Camino / Carretera. \n Matiz: Ruta física, a menudo con un sentido más formal 
 
 Lugar. \n 1. Es un término general, informal y amplio. Se refiere a cualquier lugar, zona, región o sitio en el espacio. También se usa de forma abstracta para hablar de un "aspecto" o "punto" (ej. "un punto difícil"). \n 2. Literalmente es un "punto geográfico". Es un término específico, formal y preciso. Se refiere a la ubicación exacta o al punto de encuentro fijado para un evento o actividad.	地方 (dì fang) / 地点 (dì diǎn) \n 1. 这个地方很大。- Este lugar es muy grande. (Habla de un área o espacio en general). \n 2. 开会的地点在哪里？- ¿Cuál es la ubicación / punto de la reunión? (Pide el lugar específico donde se llevará a cabo la actividad). 
 
-Metro / Subterráneo. \n Matiz: Tren eléctrico de transporte masivo en ciudades.	地铁 (dì tiě)
+#s. Metro / Subterráneo. \n Matiz: Tren eléctrico de transporte masivo en ciudades.	地铁 (dì tiě)
 
-Estación de metro.	地铁站 (dì tiě zhàn)
+#s. Estación de metro.	地铁站 (dì tiě zhàn)
 
 Mapa. \n Matiz: Representación geográfica de un territorio.	地图 (dì tú)
 
@@ -646,7 +646,7 @@ Tener fiebre. \n Matiz: Aumento de la temperatura corporal por encima de lo norm
 
 Suceder / Ocurrir. \n Matiz: Se usa para eventos imprevistos, accidentes, cambios o problemas; casi siempre lleva 了.	发生 (fā shēng) \n Estructura: Sujeto / Lugar + 发生 +  Objeto \n 发生什么事了？- ¿Qué ocurrió? / ¿Qué pasó?
 
-Enviar. \n Matiz: Acción técnica de mandar un archivo, correo electrónico o paquete.	发送 (fā sòng)
+#v. Enviar. \n Matiz: Acción técnica de mandar un archivo, correo electrónico o paquete.	发送 (fā sòng)
 
 Descubrir. \n Matiz: Darse cuenta de algo que ya existía pero no se conocía.	发现 (fā xiàn)
 
@@ -2292,9 +2292,9 @@ Morir / Muerto.	死 (sǐ)
 
 Cuatro.	四 (sì)
 
-Significa "ir a dejar", "entregar", "despedir" o "regalar". Es el movimiento opuesto a 接, ya que implica acompañar a una persona o llevar un objeto a su destino final para dejarlo allí (tú te regresas sin él), o entregarle algo a alguien de forma definitiva como un obsequio.	送 (sòng) \n 送孩子去学校 (sòng háizi qù xuéxiào - ir a dejar a los niños a la escuela)
+#v. Significa "ir a dejar", "entregar", "despedir" o "regalar". Es el movimiento opuesto a 接, ya que implica acompañar a una persona o llevar un objeto a su destino final para dejarlo allí (tú te regresas sin él), o entregarle algo a alguien de forma definitiva como un obsequio.	送 (sòng) \n 送孩子去学校 (sòng háizi qù xuéxiào - ir a dejar a los niños a la escuela)
 
-Regalar a / Dar a.	送给 (sòng gěi)
+#v. Regalar a / Dar a.	送给 (sòng gěi)
 
 Velocidad.	速度 (sù dù)
 
