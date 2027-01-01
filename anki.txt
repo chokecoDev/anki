@@ -994,9 +994,9 @@ Código numérico, número de identificación. \n Es el conjunto de cifras que f
 
 Dígito, cifra, estadística, dato numérico. \n Se refiere al concepto matemático o al símbolo del 0 al 9. Si hablas de "la era digital" o de "datos y cifras", esta es tu palabra.	数字 (shù zì)
 
-s. pizarra	黑板 (hēi bǎn)
+#s. pizarra	黑板 (hēi bǎn)
 
-s. Color negro	黑色 (hēi sè)
+#s. Color negro	黑色 (hēi sè)
 
 adv. muy (simple)	很 (hěn)
 
@@ -2308,7 +2308,7 @@ Aunque / Si bien. Conector concesivo. \n se utilizan para introducir un hecho re
 
 Informal / Casual / Como quieras. \n Matiz: Puede ser relajado o denotar falta de interés.	随便 (suí biàn)
 
-Años de edad. Clasificador para la edad de las personas.	岁 (suì)
+Clasificador para la edad de las personas.	岁 (suì)
 
 Nieta (hija del hijo).	孙女 (sūn nǚ)
 
@@ -2548,9 +2548,7 @@ Primero / Antes / (Prefijo de respeto o antigüedad).	先 (xiān)
 
 Señor / Esposo.	先生 (xiān shēng)
 
-Fresco / Brillante (color). \n Matiz: Comida recién hecha o colores vivos.	鲜 (xiān)
-
-Flores frescas.	鲜花 (xiān huā)
+#s. Flores frescas.	鲜花 (xiān huā)
 
 Salado.	咸 (xián)
 
@@ -2626,7 +2624,7 @@ Estado de ánimo / Humor. \n Matiz: Cómo se siente uno emocionalmente en un mom
 
 Noticias / Prensa. \n Matiz: Información de actualidad en medios de comunicación.	新闻 (xīn wén)
 
-Fresco / Novedoso. \n Matiz: Alimentos recién hechos o ideas nuevas.	新鲜 (xīn xiān)
+#adj. (2)(simple - completo) Fresco / Novedoso. \n Matiz: Alimentos recién hechos o ideas nuevas.	鲜 (xiān) / 新鲜 (xīn xiān)
 
 Carta / Creer / Confianza. \n Caracter simple.	信 (xìn)
 
@@ -3530,7 +3528,7 @@ Poder o no / ser posible o no. \n Matiz: Forma de preguntar si algo es posible o
 
 Interjección. uh-huh, hmm.	嗯 (ǹg)
 
-Edad. \n Matiz: Número de años que ha vivido una persona.	年龄 (nián líng)
+#s. Edad. \n Matiz: Número de años que ha vivido una persona.	年龄 (nián líng)
 
 Femenino / mujer. \n Matiz: Se refiere al sexo femenino.	女性 (nǚ xìng)
 
